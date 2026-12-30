@@ -6,6 +6,8 @@ const Counter = @import("counter.zig").Counter;
 
 pub const dvui_app: dvui.App = .{
     .config = .{ .options = .{
+        .org = "zevui",
+        .app = "el-counter",
         .title = std.fmt.comptimePrint("{s}", .{config.title}),
         .size = dvui.Size.cast(.{ .w = config.window_width, .h = config.window_height }),
         .min_size = dvui.Size.cast(.{ .w = config.window_min_width, .h = config.window_min_height }),
