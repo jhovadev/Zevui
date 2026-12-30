@@ -51,3 +51,4 @@ zig-out/kit-isolation-results.txt
 # External sibling repos must never be vendored into zevui.
 /zstack/
 /zlucide/
+tests/kit-isolation-results.txt
