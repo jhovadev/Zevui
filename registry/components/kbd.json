@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kbd",
+  "name": "Kbd",
+  "category": "Actions",
+  "description": "Kbd (components.actions.kbd)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/actions/kbd.zig",
+      "target": "src/components/kit/components/actions/kbd.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const kbd = @import(\"components/kit/components/actions/kbd.zig\");"
+}

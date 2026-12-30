@@ -4,6 +4,23 @@
   "homepage": "https://zevui-initializr.vercel.app/components",
   "items": [
     {
+      "name": "accordion",
+      "title": "Accordion",
+      "description": "Accordion (components.layout.accordion)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-disclosure",
+        "kit-primitive-list-nav"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/layout/accordion.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/layout/accordion.zig"
+        }
+      ]
+    },
+    {
       "name": "action",
       "title": "Action Button",
       "description": "Semantic DVUI actions with primary, secondary and selected variants, plus an icon fallback.",
@@ -28,6 +45,170 @@
       ]
     },
     {
+      "name": "alert-dialog",
+      "title": "Alert Dialog",
+      "description": "Alert Dialog (components.overlays.alert_dialog)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-modal"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/overlays/alert_dialog.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/overlays/alert_dialog.zig"
+        }
+      ]
+    },
+    {
+      "name": "alert",
+      "title": "Alert",
+      "description": "Alert (components.feedback.alert)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/feedback/alert.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/feedback/alert.zig"
+        }
+      ]
+    },
+    {
+      "name": "aspect-ratio",
+      "title": "Aspect Ratio",
+      "description": "Aspect Ratio (components.layout.aspect_ratio)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/layout/aspect_ratio.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/layout/aspect_ratio.zig"
+        }
+      ]
+    },
+    {
+      "name": "attachment",
+      "title": "Attachment",
+      "description": "Attachment (components.data_display.attachment)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-format"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/attachment.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/attachment.zig"
+        }
+      ]
+    },
+    {
+      "name": "avatar",
+      "title": "Avatar",
+      "description": "Avatar (components.data_display.avatar)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-format",
+        "kit-core-tokens",
+        "kit-core-color"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/avatar.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/avatar.zig"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "title": "Badge",
+      "description": "Badge (components.data_display.badge)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/badge.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/badge.zig"
+        }
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "title": "Breadcrumb",
+      "description": "Breadcrumb (components.navigation.breadcrumb)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/navigation/breadcrumb.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/navigation/breadcrumb.zig"
+        }
+      ]
+    },
+    {
+      "name": "bubble",
+      "title": "Bubble",
+      "description": "Bubble (components.data_display.bubble)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/bubble.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/bubble.zig"
+        }
+      ]
+    },
+    {
+      "name": "button-group",
+      "title": "Button Group",
+      "description": "Button Group (components.actions.button_group)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/actions/button_group.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/actions/button_group.zig"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "title": "Button",
+      "description": "Button (components.actions.button)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/actions/button.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/actions/button.zig"
+        }
+      ]
+    },
+    {
       "name": "calendar",
       "title": "Calendar",
       "description": "Native month navigation and single-date selection; Gregorian rules tested without DVUI.",
@@ -47,6 +228,90 @@
       ]
     },
     {
+      "name": "card",
+      "title": "Card",
+      "description": "Card (components.layout.card)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style",
+        "kit-core-tokens",
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/layout/card.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/layout/card.zig"
+        }
+      ]
+    },
+    {
+      "name": "carousel",
+      "title": "Carousel",
+      "description": "Carousel (components.layout.carousel)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-motion"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/layout/carousel.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/layout/carousel.zig"
+        }
+      ]
+    },
+    {
+      "name": "chain-of-thought",
+      "title": "Chain Of Thought",
+      "description": "Chain Of Thought (components.ai.chain_of_thought)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-disclosure"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/chain_of_thought.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/chain_of_thought.zig"
+        }
+      ]
+    },
+    {
+      "name": "chart",
+      "title": "Chart",
+      "description": "Chart (components.data_display.chart)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/chart.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/chart.zig"
+        }
+      ]
+    },
+    {
+      "name": "chat",
+      "title": "Chat",
+      "description": "Chat (components.ai.chat)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "message",
+        "message-scroller",
+        "prompt-input"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/chat.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/chat.zig"
+        }
+      ]
+    },
+    {
       "name": "checkbox",
       "title": "Checkbox Field",
       "description": "Native checkbox with description and caller-owned boolean state.",
@@ -57,6 +322,288 @@
           "path": "framework/src/ui/checkbox_field.zig",
           "type": "registry:ui",
           "target": "src/components/checkbox_field.zig"
+        }
+      ]
+    },
+    {
+      "name": "checkpoint",
+      "title": "Checkpoint",
+      "description": "Checkpoint (components.ai.checkpoint)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/checkpoint.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/checkpoint.zig"
+        }
+      ]
+    },
+    {
+      "name": "code-block",
+      "title": "Code Block",
+      "description": "Code Block (components.data_display.code_block)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-ports"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/code_block.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/code_block.zig"
+        }
+      ]
+    },
+    {
+      "name": "collapsible",
+      "title": "Collapsible",
+      "description": "Collapsible (components.layout.collapsible)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-disclosure"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/layout/collapsible.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/layout/collapsible.zig"
+        }
+      ]
+    },
+    {
+      "name": "combobox",
+      "title": "Combobox",
+      "description": "Combobox (components.forms.combobox)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-fuzzy",
+        "kit-primitive-text-buffer",
+        "kit-primitive-list-nav"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/combobox.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/combobox.zig"
+        }
+      ]
+    },
+    {
+      "name": "command",
+      "title": "Command",
+      "description": "Command (components.navigation.command)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-fuzzy",
+        "kit-primitive-text-buffer",
+        "kit-primitive-list-nav"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/navigation/command.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/navigation/command.zig"
+        }
+      ]
+    },
+    {
+      "name": "confirmation",
+      "title": "Confirmation",
+      "description": "Confirmation (components.ai.confirmation)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/confirmation.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/confirmation.zig"
+        }
+      ]
+    },
+    {
+      "name": "context-menu",
+      "title": "Context Menu",
+      "description": "Context Menu (components.overlays.context_menu)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "dropdown-menu",
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/overlays/context_menu.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/overlays/context_menu.zig"
+        }
+      ]
+    },
+    {
+      "name": "context",
+      "title": "Context",
+      "description": "Context (components.ai.context)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style",
+        "kit-primitive-format"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/context.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/context.zig"
+        }
+      ]
+    },
+    {
+      "name": "data-table",
+      "title": "Data Table",
+      "description": "Data Table (components.data_display.data_table)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-selection",
+        "pagination",
+        "table"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/data_table.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/data_table.zig"
+        }
+      ]
+    },
+    {
+      "name": "date-picker",
+      "title": "Date Picker",
+      "description": "Date Picker (components.forms.date_picker)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-calendar",
+        "kit-primitive-date",
+        "kit-primitive-text-buffer"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/date_picker.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/date_picker.zig"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "title": "Dialog",
+      "description": "Dialog (components.overlays.dialog)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-modal",
+        "kit-core-geometry",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/overlays/dialog.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/overlays/dialog.zig"
+        }
+      ]
+    },
+    {
+      "name": "direction",
+      "title": "Direction",
+      "description": "Direction (components.utilities.direction)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/utilities/direction.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/utilities/direction.zig"
+        }
+      ]
+    },
+    {
+      "name": "drawer",
+      "title": "Drawer",
+      "description": "Drawer (components.overlays.drawer)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-modal"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/overlays/drawer.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/overlays/drawer.zig"
+        }
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "title": "Dropdown Menu",
+      "description": "Dropdown Menu (components.overlays.dropdown_menu)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-menu",
+        "kit-primitive-placement",
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/overlays/dropdown_menu.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/overlays/dropdown_menu.zig"
+        }
+      ]
+    },
+    {
+      "name": "empty",
+      "title": "Empty",
+      "description": "Empty (components.data_display.empty)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-geometry",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/empty.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/empty.zig"
+        }
+      ]
+    },
+    {
+      "name": "field",
+      "title": "Field",
+      "description": "Field (components.forms.field)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/field.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/field.zig"
+        }
+      ]
+    },
+    {
+      "name": "file-tree",
+      "title": "File Tree",
+      "description": "File Tree (components.ai.file_tree)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-tree",
+        "attachment"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/file_tree.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/file_tree.zig"
         }
       ]
     },
@@ -80,6 +627,70 @@
       ]
     },
     {
+      "name": "hover-card",
+      "title": "Hover Card",
+      "description": "Hover Card (components.overlays.hover_card)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-hover-intent",
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/overlays/hover_card.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/overlays/hover_card.zig"
+        }
+      ]
+    },
+    {
+      "name": "inline-citation",
+      "title": "Inline Citation",
+      "description": "Inline Citation (components.ai.inline_citation)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-hover-intent"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/inline_citation.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/inline_citation.zig"
+        }
+      ]
+    },
+    {
+      "name": "input-group",
+      "title": "Input Group",
+      "description": "Input Group (components.forms.input_group)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-geometry",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/input_group.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/input_group.zig"
+        }
+      ]
+    },
+    {
+      "name": "input-otp",
+      "title": "Input OTP",
+      "description": "Input OTP (components.forms.input_otp)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/input_otp.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/input_otp.zig"
+        }
+      ]
+    },
+    {
       "name": "input",
       "title": "Text Input",
       "description": "Single-line, multiline and password input using native DVUI text entry and caller-owned buffers.",
@@ -90,6 +701,1041 @@
           "path": "framework/src/ui/input.zig",
           "type": "registry:ui",
           "target": "src/components/input.zig"
+        }
+      ]
+    },
+    {
+      "name": "item",
+      "title": "Item",
+      "description": "Item (components.layout.item)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style",
+        "kit-core-tokens",
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/layout/item.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/layout/item.zig"
+        }
+      ]
+    },
+    {
+      "name": "kbd",
+      "title": "Kbd",
+      "description": "Kbd (components.actions.kbd)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/actions/kbd.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/actions/kbd.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-calendar",
+      "title": "Calendar",
+      "description": "Calendar (components.data_display.calendar)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-date"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/calendar.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/calendar.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-checkbox",
+      "title": "Checkbox",
+      "description": "Checkbox (components.forms.checkbox)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/checkbox.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/checkbox.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-core-color",
+      "title": "Kit Color",
+      "description": "Color (core.color)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/core/color.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/core/color.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-core-enums",
+      "title": "Kit Enums",
+      "description": "Enums (core.enums)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/core/enums.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/core/enums.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-core-geometry",
+      "title": "Kit Geometry",
+      "description": "Geometry (core.geometry)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/core/geometry.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/core/geometry.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-core-motion",
+      "title": "Kit Motion",
+      "description": "Motion (core.motion)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/core/motion.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/core/motion.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-core-ports",
+      "title": "Kit Ports",
+      "description": "Ports (core.ports)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/core/ports.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/core/ports.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-core-style",
+      "title": "Kit Style",
+      "description": "Style (core.style)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-color",
+        "kit-core-tokens",
+        "kit-core-enums"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/core/style.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/core/style.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-core-tokens",
+      "title": "Kit Tokens",
+      "description": "Tokens (core.tokens)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-color",
+        "kit-core-enums"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/core/tokens.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/core/tokens.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-core-zevui-bridge",
+      "title": "Kit Zevui Bridge",
+      "description": "Zevui Bridge (core.zevui_bridge)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "tokens",
+        "kit-core-tokens",
+        "kit-core-color"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/core/zevui_bridge.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/core/zevui_bridge.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-actions",
+      "title": "Kit Actions",
+      "description": "DVUI actions: Button (6 variants, 5 sizes, loading, disabled, full width), Button Group (attached),",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-dvui-ui",
+        "kit-core-tokens",
+        "kit-core-style",
+        "button",
+        "button-group",
+        "toggle",
+        "toggle-group",
+        "kbd",
+        "spinner"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/actions.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/actions.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-ai",
+      "title": "Kit Ai",
+      "description": "DVUI AI Elements, composed from the general adapters: Chat, Prompt Input, Model Selector,",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-dvui-ui",
+        "kit-core-color",
+        "kit-core-tokens",
+        "kit-core-style",
+        "message",
+        "chat",
+        "prompt-input",
+        "model-selector",
+        "chain-of-thought",
+        "reasoning",
+        "plan",
+        "task",
+        "tool",
+        "subagent",
+        "confirmation",
+        "context",
+        "sources",
+        "inline-citation",
+        "suggestion",
+        "terminal",
+        "test-results",
+        "stack-trace",
+        "attachment",
+        "kit-dvui-actions",
+        "kit-dvui-data",
+        "kit-dvui-feedback",
+        "kit-dvui-overlay"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/ai.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/ai.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-badge",
+      "title": "Kit Badge",
+      "description": "F10 Badge/Kbd entry points (signatures preserved) delegating to `data.zig` / `actions.zig`.",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "badge",
+        "kbd",
+        "kit-core-tokens",
+        "kit-dvui-data",
+        "kit-dvui-actions"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/badge.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/badge.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-button",
+      "title": "Kit Button",
+      "description": "F10 Button entry points (signatures preserved) delegating to `actions.zig`.",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "button",
+        "kit-core-tokens",
+        "kit-dvui-actions"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/button.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/button.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-data",
+      "title": "Kit Data",
+      "description": "DVUI data display: Table, Data Table, Calendar, Chart (bar/line/area/pie/sparkline), Badge, Avatar,",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-dvui-ui",
+        "kit-core-color",
+        "kit-core-tokens",
+        "kit-core-style",
+        "table",
+        "kit-calendar",
+        "kit-primitive-date",
+        "chart",
+        "badge",
+        "avatar",
+        "code-block",
+        "file-tree",
+        "item",
+        "typography",
+        "attachment",
+        "bubble",
+        "message",
+        "message-scroller",
+        "marker",
+        "trace",
+        "pagination",
+        "kit-dvui-actions"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/data.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/data.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-feedback",
+      "title": "Kit Feedback",
+      "description": "DVUI feedback: Alert, Toast viewport, Progress (determinate + indeterminate), Skeleton, Spinner,",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-dvui-ui",
+        "kit-core-color",
+        "kit-core-tokens",
+        "alert",
+        "toast",
+        "kit-progress",
+        "skeleton",
+        "spinner",
+        "empty",
+        "kit-dvui-actions"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/feedback.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/feedback.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-forms",
+      "title": "Kit Forms",
+      "description": "F10 form entry points (signatures preserved) delegating to `inputs.zig` / `actions.zig`.",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "field",
+        "switch",
+        "radio-group",
+        "toggle-group",
+        "kit-checkbox",
+        "kit-core-tokens",
+        "kit-dvui-inputs",
+        "kit-dvui-actions"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/forms.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/forms.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-inputs",
+      "title": "Kit Inputs",
+      "description": "DVUI forms & inputs: Input, Textarea, Input Group, Input OTP, Label, Field, Checkbox (tri-state),",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-dvui-ui",
+        "kit-core-color",
+        "kit-core-tokens",
+        "kit-input",
+        "textarea",
+        "input-otp",
+        "label",
+        "field",
+        "kit-checkbox",
+        "switch",
+        "radio-group",
+        "slider",
+        "select",
+        "native-select",
+        "questionnaire",
+        "date-picker",
+        "kit-calendar",
+        "kit-dvui-data",
+        "kit-dvui-actions"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/inputs.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/inputs.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-layout",
+      "title": "Kit Layout",
+      "description": "F10 layout entry points (signatures preserved) delegating to `navigation.zig` / `data.zig`.",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "tabs",
+        "pagination",
+        "typography",
+        "kit-core-tokens",
+        "kit-dvui-ui",
+        "kit-dvui-navigation",
+        "kit-dvui-data",
+        "kit-dvui-feedback"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/layout.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/layout.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-message",
+      "title": "Kit Message",
+      "description": "F10 Message entry point (signature preserved) delegating to `data.message`.",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "message",
+        "kit-core-tokens",
+        "kit-dvui-data"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/message.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/message.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-navigation",
+      "title": "Kit Navigation",
+      "description": "DVUI layout & navigation: Card, Separator, Aspect Ratio, Collapsible, Accordion, Tabs (pill/line),",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-dvui-ui",
+        "kit-core-color",
+        "kit-core-tokens",
+        "card",
+        "kit-separator",
+        "aspect-ratio",
+        "collapsible",
+        "tabs",
+        "breadcrumb",
+        "pagination",
+        "sidebar",
+        "resizable",
+        "carousel",
+        "direction",
+        "menubar",
+        "navigation-menu",
+        "kit-primitive-menu",
+        "kit-dvui-actions"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/navigation.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/navigation.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-overlay",
+      "title": "Kit Overlay",
+      "description": "DVUI overlays: Dialog, Alert Dialog, Sheet, Drawer, Popover, Tooltip, Hover Card, Dropdown Menu,",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-dvui-ui",
+        "kit-core-color",
+        "kit-core-tokens",
+        "kit-core-geometry",
+        "dialog",
+        "alert-dialog",
+        "sheet",
+        "drawer",
+        "popover",
+        "hover-card",
+        "dropdown-menu",
+        "context-menu",
+        "command",
+        "kit-primitive-menu",
+        "kit-dvui-navigation",
+        "kit-dvui-actions"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/overlay.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/overlay.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-paint",
+      "title": "Kit Paint",
+      "description": "F10 color helpers kept for existing callers; now honor `Paint.opacity` via the adapter kernel.",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-color",
+        "kit-core-tokens",
+        "kit-core-style",
+        "kit-dvui-ui"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/paint.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/paint.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-root",
+      "title": "Kit Root",
+      "description": "Zevui UI kit DVUI adapters. Every component of the kit (86/86) has an adapter here; the F10 module",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-dvui-ui",
+        "kit-dvui-actions",
+        "kit-dvui-inputs",
+        "kit-dvui-data",
+        "kit-dvui-navigation",
+        "kit-dvui-overlay",
+        "kit-dvui-feedback",
+        "kit-dvui-ai",
+        "kit-dvui-paint",
+        "kit-dvui-button",
+        "kit-dvui-badge",
+        "kit-dvui-forms",
+        "kit-dvui-layout",
+        "kit-dvui-message"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/root.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/root.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-ui",
+      "title": "Kit UI",
+      "description": "DVUI adapter kernel: boxes, labels, buttons, hairlines, dots and hover built ONLY from DVUI call",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-color",
+        "kit-core-tokens",
+        "kit-core-style"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/ui.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/ui.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-input",
+      "title": "Input",
+      "description": "Input (components.forms.input)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-text-buffer",
+        "kit-core-style",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/input.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/input.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-date",
+      "title": "Kit Date",
+      "description": "Date (primitives.date)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/date.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/date.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-disclosure",
+      "title": "Kit Disclosure",
+      "description": "Disclosure (primitives.disclosure)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-motion"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/disclosure.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/disclosure.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-format",
+      "title": "Kit Format",
+      "description": "Format (primitives.format)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/format.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/format.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-fuzzy",
+      "title": "Kit Fuzzy",
+      "description": "Fuzzy (primitives.fuzzy)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/fuzzy.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/fuzzy.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-hover-intent",
+      "title": "Kit Hover Intent",
+      "description": "Hover Intent (primitives.hover_intent)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/hover_intent.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/hover_intent.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-list-nav",
+      "title": "Kit List Nav",
+      "description": "List Nav (primitives.list_nav)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/list_nav.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/list_nav.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-menu",
+      "title": "Kit Menu",
+      "description": "Menu (primitives.menu)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-list-nav"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/menu.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/menu.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-modal",
+      "title": "Kit Modal",
+      "description": "Modal (primitives.modal)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-disclosure"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/modal.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/modal.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-placement",
+      "title": "Kit Placement",
+      "description": "Placement (primitives.placement)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/placement.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/placement.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-scroll",
+      "title": "Kit Scroll",
+      "description": "Scroll (primitives.scroll)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/scroll.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/scroll.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-selection",
+      "title": "Kit Selection",
+      "description": "Selection (primitives.selection)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/selection.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/selection.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-text-buffer",
+      "title": "Kit Text Buffer",
+      "description": "Text Buffer (primitives.text_buffer)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/text_buffer.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/text_buffer.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-primitive-tree",
+      "title": "Kit Tree",
+      "description": "Tree (primitives.tree)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/primitives/tree.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/primitives/tree.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-progress",
+      "title": "Progress",
+      "description": "Progress (components.feedback.progress)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-motion"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/feedback/progress.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/feedback/progress.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-render-display-list",
+      "title": "Kit Display List",
+      "description": "Display List (render.display_list)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-color",
+        "kit-core-geometry",
+        "kit-core-style",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/render/display_list.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/render/display_list.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-render-svg",
+      "title": "Kit SVG",
+      "description": "SVG (render.svg)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-render-display-list",
+        "kit-core-color"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/render/svg.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/render/svg.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-separator",
+      "title": "Separator",
+      "description": "Separator (components.layout.separator)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-geometry",
+        "kit-core-tokens",
+        "kit-core-color"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/layout/separator.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/layout/separator.zig"
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "title": "Label",
+      "description": "Label (components.forms.label)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-tokens",
+        "kit-core-color"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/label.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/label.zig"
+        }
+      ]
+    },
+    {
+      "name": "marker",
+      "title": "Marker",
+      "description": "Marker (components.data_display.marker)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/marker.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/marker.zig"
+        }
+      ]
+    },
+    {
+      "name": "menubar",
+      "title": "Menubar",
+      "description": "Menubar (components.navigation.menubar)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-menu"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/navigation/menubar.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/navigation/menubar.zig"
+        }
+      ]
+    },
+    {
+      "name": "message-scroller",
+      "title": "Message Scroller",
+      "description": "Message Scroller (components.data_display.message_scroller)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-scroll"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/message_scroller.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/message_scroller.zig"
+        }
+      ]
+    },
+    {
+      "name": "message",
+      "title": "Message",
+      "description": "Message (components.data_display.message)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/message.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/message.zig"
+        }
+      ]
+    },
+    {
+      "name": "model-selector",
+      "title": "Model Selector",
+      "description": "Model Selector (components.ai.model_selector)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "command",
+        "kit-primitive-format"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/model_selector.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/model_selector.zig"
+        }
+      ]
+    },
+    {
+      "name": "native-select",
+      "title": "Native Select",
+      "description": "Native Select (components.forms.native_select)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/native_select.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/native_select.zig"
+        }
+      ]
+    },
+    {
+      "name": "navigation-menu",
+      "title": "Navigation Menu",
+      "description": "Navigation Menu (components.navigation.navigation_menu)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-hover-intent",
+        "kit-core-motion"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/navigation/navigation_menu.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/navigation/navigation_menu.zig"
+        }
+      ]
+    },
+    {
+      "name": "pagination",
+      "title": "Pagination",
+      "description": "Pagination (components.navigation.pagination)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/navigation/pagination.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/navigation/pagination.zig"
+        }
+      ]
+    },
+    {
+      "name": "plan",
+      "title": "Plan",
+      "description": "Plan (components.ai.plan)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-disclosure"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/plan.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/plan.zig"
+        }
+      ]
+    },
+    {
+      "name": "popover",
+      "title": "Popover",
+      "description": "Popover (components.overlays.popover)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-placement",
+        "kit-core-geometry",
+        "kit-primitive-disclosure"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/overlays/popover.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/overlays/popover.zig"
         }
       ]
     },
@@ -108,6 +1754,132 @@
       ]
     },
     {
+      "name": "prompt-input",
+      "title": "Prompt Input",
+      "description": "Prompt Input (components.ai.prompt_input)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-text-buffer",
+        "attachment"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/prompt_input.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/prompt_input.zig"
+        }
+      ]
+    },
+    {
+      "name": "questionnaire",
+      "title": "Questionnaire",
+      "description": "Questionnaire (components.forms.questionnaire)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/questionnaire.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/questionnaire.zig"
+        }
+      ]
+    },
+    {
+      "name": "queue",
+      "title": "Queue",
+      "description": "Queue (components.ai.queue)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/queue.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/queue.zig"
+        }
+      ]
+    },
+    {
+      "name": "radio-group",
+      "title": "Radio Group",
+      "description": "Radio Group (components.forms.radio_group)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-list-nav",
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/radio_group.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/radio_group.zig"
+        }
+      ]
+    },
+    {
+      "name": "reasoning",
+      "title": "Reasoning",
+      "description": "Reasoning (components.ai.reasoning)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-disclosure"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/reasoning.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/reasoning.zig"
+        }
+      ]
+    },
+    {
+      "name": "resizable",
+      "title": "Resizable",
+      "description": "Resizable (components.layout.resizable)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/layout/resizable.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/layout/resizable.zig"
+        }
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "title": "Scroll Area",
+      "description": "Scroll Area (components.layout.scroll_area)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-scroll"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/layout/scroll_area.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/layout/scroll_area.zig"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "title": "Select",
+      "description": "Select (components.forms.select)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-list-nav",
+        "kit-primitive-placement",
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/select.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/select.zig"
+        }
+      ]
+    },
+    {
       "name": "separator",
       "title": "Separator",
       "description": "Lightweight horizontal or vertical DVUI separator with configurable thickness and color.",
@@ -122,6 +1894,316 @@
       ]
     },
     {
+      "name": "sheet",
+      "title": "Sheet",
+      "description": "Sheet (components.overlays.sheet)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-modal",
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/overlays/sheet.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/overlays/sheet.zig"
+        }
+      ]
+    },
+    {
+      "name": "sidebar",
+      "title": "Sidebar",
+      "description": "Sidebar (components.navigation.sidebar)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-motion"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/navigation/sidebar.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/navigation/sidebar.zig"
+        }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "title": "Skeleton",
+      "description": "Skeleton (components.feedback.skeleton)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-tokens",
+        "kit-core-color"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/feedback/skeleton.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/feedback/skeleton.zig"
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "title": "Slider",
+      "description": "Slider (components.forms.slider)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/slider.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/slider.zig"
+        }
+      ]
+    },
+    {
+      "name": "sources",
+      "title": "Sources",
+      "description": "Sources (components.ai.sources)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-disclosure",
+        "inline-citation"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/sources.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/sources.zig"
+        }
+      ]
+    },
+    {
+      "name": "spinner",
+      "title": "Spinner",
+      "description": "Spinner (components.feedback.spinner)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/feedback/spinner.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/feedback/spinner.zig"
+        }
+      ]
+    },
+    {
+      "name": "stack-trace",
+      "title": "Stack Trace",
+      "description": "Stack Trace (components.ai.stack_trace)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/stack_trace.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/stack_trace.zig"
+        }
+      ]
+    },
+    {
+      "name": "subagent",
+      "title": "Subagent",
+      "description": "Subagent (components.ai.subagent)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "tool",
+        "kit-primitive-disclosure",
+        "kit-primitive-format"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/subagent.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/subagent.zig"
+        }
+      ]
+    },
+    {
+      "name": "suggestion",
+      "title": "Suggestion",
+      "description": "Suggestion (components.ai.suggestion)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-list-nav",
+        "kit-primitive-scroll"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/suggestion.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/suggestion.zig"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "title": "Switch",
+      "description": "Switch (components.forms.switch)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-motion",
+        "kit-core-tokens",
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/switch.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/switch.zig"
+        }
+      ]
+    },
+    {
+      "name": "table",
+      "title": "Table",
+      "description": "Table (components.data_display.table)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-scroll"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/table.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/table.zig"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "title": "Tabs",
+      "description": "Tabs (components.navigation.tabs)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-list-nav",
+        "kit-core-motion"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/navigation/tabs.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/navigation/tabs.zig"
+        }
+      ]
+    },
+    {
+      "name": "task",
+      "title": "Task",
+      "description": "Task (components.ai.task)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-disclosure"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/task.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/task.zig"
+        }
+      ]
+    },
+    {
+      "name": "terminal",
+      "title": "Terminal",
+      "description": "Terminal (components.ai.terminal)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-scroll"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/terminal.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/terminal.zig"
+        }
+      ]
+    },
+    {
+      "name": "test-results",
+      "title": "Test Results",
+      "description": "Test Results (components.ai.test_results)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-format"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/test_results.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/test_results.zig"
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "title": "Textarea",
+      "description": "Textarea (components.forms.textarea)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-text-buffer"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/forms/textarea.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/forms/textarea.zig"
+        }
+      ]
+    },
+    {
+      "name": "toast",
+      "title": "Toast",
+      "description": "Toast (components.feedback.toast)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/feedback/toast.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/feedback/toast.zig"
+        }
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "title": "Toggle Group",
+      "description": "Toggle Group (components.actions.toggle_group)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-list-nav"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/actions/toggle_group.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/actions/toggle_group.zig"
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "title": "Toggle",
+      "description": "Toggle (components.actions.toggle)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/actions/toggle.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/actions/toggle.zig"
+        }
+      ]
+    },
+    {
       "name": "tokens",
       "title": "Design Tokens",
       "description": "Pure Zig semantic colors, modes, accents and density: renderer independent.",
@@ -132,6 +2214,73 @@
           "path": "framework/src/ui/tokens.zig",
           "type": "registry:ui",
           "target": "src/components/tokens.zig"
+        }
+      ]
+    },
+    {
+      "name": "tool",
+      "title": "Tool",
+      "description": "Tool (components.ai.tool)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-style",
+        "kit-primitive-disclosure",
+        "kit-primitive-format"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/ai/tool.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/ai/tool.zig"
+        }
+      ]
+    },
+    {
+      "name": "tooltip",
+      "title": "Tooltip",
+      "description": "Tooltip (components.overlays.tooltip)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-primitive-hover-intent",
+        "kit-primitive-placement",
+        "kit-core-geometry"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/overlays/tooltip.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/overlays/tooltip.zig"
+        }
+      ]
+    },
+    {
+      "name": "trace",
+      "title": "Trace",
+      "description": "Trace (components.data_display.trace)",
+      "type": "registry:ui",
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/trace.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/trace.zig"
+        }
+      ]
+    },
+    {
+      "name": "typography",
+      "title": "Typography",
+      "description": "Typography (components.data_display.typography)",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-tokens",
+        "kit-core-color"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/components/data_display/typography.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/components/data_display/typography.zig"
         }
       ]
     }

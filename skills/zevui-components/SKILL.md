@@ -69,3 +69,10 @@ Never use `--force` or silently overwrite modified user Zig files. If `doctor` o
 - `docs/components.md` — component API and installer details.
 - `https://ui.shadcn.com/docs/registry/registry-item-json` — inspiration for registry metadata. Zevui uses its own Zig-aware installer; the official shadcn CLI does not install these Zig files.
 - `https://github.com/david-vanderson/dvui` — DVUI API and source.
+
+## F10 native UI kit
+
+- 86 kit components are normal registry items: `zevui add button card field dialog chat`.
+- Legacy IDs keep their meaning; kit models for them are `kit-calendar`, `kit-input`, `kit-checkbox`, `kit-separator`, `kit-progress`.
+- DVUI adapters are opt-in: `zevui add kit-dvui-forms kit-dvui-layout` (needs the app's `dvui` module).
+- Dependencies are resolved by the CLI; never copy kit files by hand. Use `--dry-run` first and `doctor` after.

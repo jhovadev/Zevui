@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-primitive-hover-intent",
+  "name": "Kit Hover Intent",
+  "category": "Kit Primitives",
+  "description": "Hover Intent (primitives.hover_intent)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/primitives/hover_intent.zig",
+      "target": "src/components/kit/primitives/hover_intent.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const hover_intent = @import(\"components/kit/primitives/hover_intent.zig\");"
+}

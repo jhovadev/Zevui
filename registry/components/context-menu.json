@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "context-menu",
+  "name": "Context Menu",
+  "category": "Overlays",
+  "description": "Context Menu (components.overlays.context_menu)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/overlays/context_menu.zig",
+      "target": "src/components/kit/components/overlays/context_menu.zig"
+    }
+  ],
+  "registryDependencies": [
+    "dropdown-menu",
+    "kit-core-geometry"
+  ],
+  "usage": "const context_menu = @import(\"components/kit/components/overlays/context_menu.zig\");"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "direction",
+  "name": "Direction",
+  "category": "Utilities",
+  "description": "Direction (components.utilities.direction)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/utilities/direction.zig",
+      "target": "src/components/kit/components/utilities/direction.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-geometry"
+  ],
+  "usage": "const direction = @import(\"components/kit/components/utilities/direction.zig\");"
+}

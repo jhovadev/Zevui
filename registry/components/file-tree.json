@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "file-tree",
+  "name": "File Tree",
+  "category": "AI Elements",
+  "description": "File Tree (components.ai.file_tree)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/file_tree.zig",
+      "target": "src/components/kit/components/ai/file_tree.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-tree",
+    "attachment"
+  ],
+  "usage": "const file_tree = @import(\"components/kit/components/ai/file_tree.zig\");"
+}

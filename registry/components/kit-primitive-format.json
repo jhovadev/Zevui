@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-primitive-format",
+  "name": "Kit Format",
+  "category": "Kit Primitives",
+  "description": "Format (primitives.format)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/primitives/format.zig",
+      "target": "src/components/kit/primitives/format.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const format = @import(\"components/kit/primitives/format.zig\");"
+}

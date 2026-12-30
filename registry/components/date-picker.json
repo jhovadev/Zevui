@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "date-picker",
+  "name": "Date Picker",
+  "category": "Forms",
+  "description": "Date Picker (components.forms.date_picker)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/forms/date_picker.zig",
+      "target": "src/components/kit/components/forms/date_picker.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-calendar",
+    "kit-primitive-date",
+    "kit-primitive-text-buffer"
+  ],
+  "usage": "const date_picker = @import(\"components/kit/components/forms/date_picker.zig\");"
+}

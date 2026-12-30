@@ -56,8 +56,12 @@ pub fn addApp(b: *std.Build, cfg: Config, options: AppOptions) AppResult {
     const optimize = options.optimize;
     const dvui_dep = if (options.portable_gui)
         b.dependency("dvui", .{
-            .target = target, .optimize = optimize, .backend = .sdl3,
-            .freetype = false, .@"tiny-file-dialogs" = false, .@"tree-sitter" = false,
+            .target = target,
+            .optimize = optimize,
+            .backend = .sdl3,
+            .freetype = false,
+            .@"tiny-file-dialogs" = false,
+            .@"tree-sitter" = false,
         })
     else
         b.dependency("dvui", .{ .target = target, .optimize = optimize, .backend = .sdl3 });
@@ -123,8 +127,34 @@ pub fn build(b: *std.Build) void {
     const test_step = b.step("test", "Test Zevui's framework (without CSV/ZData)");
     inline for (.{ "src/config.zig", "src/ui/tokens.zig", "src/ui/hooks.zig", "src/ui/heatmap_model.zig", "src/ui/calendar_model.zig", "src/storage.zig" }) |source| {
         const test_artifact = b.addTest(.{ .root_module = b.createModule(.{
-            .root_source_file = b.path(source), .target = target, .optimize = optimize,
+            .root_source_file = b.path(source),
+            .target = target,
+            .optimize = optimize,
         }) });
         test_step.dependOn(&b.addRunArtifact(test_artifact).step);
     }
+
+    // Native UI kit (86 shadcn-inspired components): pure models + Zevui appearance bridge.
+    const kit_tests = b.addTest(.{ .root_module = b.createModule(.{
+        .root_source_file = b.path("src/ui/kit_test.zig"),
+        .target = target,
+        .optimize = optimize,
+    }) });
+    test_step.dependOn(&b.addRunArtifact(kit_tests).step);
+
+    // Offline DVUI API-shape gate. Uses testing/dvui_contract (never shipped, never a renderer).
+    const contract_dvui = b.createModule(.{
+        .root_source_file = b.path("testing/dvui_contract/dvui.zig"),
+        .target = target,
+        .optimize = optimize,
+    });
+    const contract = b.addTest(.{ .root_module = b.createModule(.{
+        .root_source_file = b.path("src/ui/dvui_contract_test.zig"),
+        .target = target,
+        .optimize = optimize,
+        .imports = &.{.{ .name = "dvui", .module = contract_dvui }},
+    }) });
+    const contract_step = b.step("dvui-contract", "Compile+run DVUI adapters against the pinned-API contract");
+    contract_step.dependOn(&b.addRunArtifact(contract).step);
+    test_step.dependOn(contract_step);
 }

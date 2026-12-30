@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "questionnaire",
+  "name": "Questionnaire",
+  "category": "Forms",
+  "description": "Questionnaire (components.forms.questionnaire)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/forms/questionnaire.zig",
+      "target": "src/components/kit/components/forms/questionnaire.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const questionnaire = @import(\"components/kit/components/forms/questionnaire.zig\");"
+}

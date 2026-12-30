@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kit-core-zevui-bridge",
+  "name": "Kit Zevui Bridge",
+  "category": "Kit Core",
+  "description": "Zevui Bridge (core.zevui_bridge)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/core/zevui_bridge.zig",
+      "target": "src/components/kit/core/zevui_bridge.zig"
+    }
+  ],
+  "registryDependencies": [
+    "tokens",
+    "kit-core-tokens",
+    "kit-core-color"
+  ],
+  "usage": "const zevui_bridge = @import(\"components/kit/core/zevui_bridge.zig\");"
+}

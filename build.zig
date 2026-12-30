@@ -49,4 +49,15 @@ pub fn build(b: *std.Build) void {
     minimal_step.dependOn(&minimal.executable.step);
     const minimal_run_step = b.step("minimal-run", "Run the independent Zevui DVUI app");
     minimal_run_step.dependOn(&b.addRunArtifact(minimal.executable).step);
+
+    // Native UI kit gallery: every DVUI kit adapter under all appearances (no ZData).
+    const gallery_config: zevui.Config = @import("examples/ui-kit-gallery/zevui.zon");
+    const gallery = zevui.addApp(b, gallery_config, .{
+        .target = target, .optimize = optimize,
+        .root_source_file = "examples/ui-kit-gallery/main.zig",
+        .portable_gui = portable, .install = false, .run_step = null,
+    });
+    gallery.executable.root_module.addImport("zevui", kit);
+    b.step("ui-kit-gallery-build", "Compile the native UI kit gallery").dependOn(&gallery.executable.step);
+    b.step("ui-kit-gallery", "Run the native UI kit gallery").dependOn(&b.addRunArtifact(gallery.executable).step);
 }

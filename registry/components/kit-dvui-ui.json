@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-ui",
+  "name": "Kit UI",
+  "category": "DVUI Adapters",
+  "description": "DVUI adapter kernel: boxes, labels, buttons, hairlines, dots and hover built ONLY from DVUI call",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/ui.zig",
+      "target": "src/components/kit/dvui/ui.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-color",
+    "kit-core-tokens",
+    "kit-core-style"
+  ],
+  "usage": "const ui = @import(\"components/kit/dvui/ui.zig\"); // needs the app's dvui module"
+}

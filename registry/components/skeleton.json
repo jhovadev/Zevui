@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "skeleton",
+  "name": "Skeleton",
+  "category": "Feedback",
+  "description": "Skeleton (components.feedback.skeleton)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/feedback/skeleton.zig",
+      "target": "src/components/kit/components/feedback/skeleton.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-tokens",
+    "kit-core-color"
+  ],
+  "usage": "const skeleton = @import(\"components/kit/components/feedback/skeleton.zig\");"
+}

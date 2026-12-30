@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-layout",
+  "name": "Kit Layout",
+  "category": "DVUI Adapters",
+  "description": "F10 layout entry points (signatures preserved) delegating to `navigation.zig` / `data.zig`.",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/layout.zig",
+      "target": "src/components/kit/dvui/layout.zig"
+    }
+  ],
+  "registryDependencies": [
+    "tabs",
+    "pagination",
+    "typography",
+    "kit-core-tokens",
+    "kit-dvui-ui",
+    "kit-dvui-navigation",
+    "kit-dvui-data",
+    "kit-dvui-feedback"
+  ],
+  "usage": "const layout = @import(\"components/kit/dvui/layout.zig\"); // needs the app's dvui module"
+}

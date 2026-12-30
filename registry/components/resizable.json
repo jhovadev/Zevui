@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "resizable",
+  "name": "Resizable",
+  "category": "Layout",
+  "description": "Resizable (components.layout.resizable)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/layout/resizable.zig",
+      "target": "src/components/kit/components/layout/resizable.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const resizable = @import(\"components/kit/components/layout/resizable.zig\");"
+}

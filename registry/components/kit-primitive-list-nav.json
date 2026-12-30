@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-primitive-list-nav",
+  "name": "Kit List Nav",
+  "category": "Kit Primitives",
+  "description": "List Nav (primitives.list_nav)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/primitives/list_nav.zig",
+      "target": "src/components/kit/primitives/list_nav.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const list_nav = @import(\"components/kit/primitives/list_nav.zig\");"
+}

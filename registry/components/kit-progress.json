@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "kit-progress",
+  "name": "Progress",
+  "category": "Feedback",
+  "description": "Progress (components.feedback.progress)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/feedback/progress.zig",
+      "target": "src/components/kit/components/feedback/progress.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-motion"
+  ],
+  "usage": "const progress = @import(\"components/kit/components/feedback/progress.zig\");"
+}

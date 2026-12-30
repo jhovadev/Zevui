@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-core-color",
+  "name": "Kit Color",
+  "category": "Kit Core",
+  "description": "Color (core.color)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/core/color.zig",
+      "target": "src/components/kit/core/color.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const color = @import(\"components/kit/core/color.zig\");"
+}

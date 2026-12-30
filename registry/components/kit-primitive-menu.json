@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "kit-primitive-menu",
+  "name": "Kit Menu",
+  "category": "Kit Primitives",
+  "description": "Menu (primitives.menu)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/primitives/menu.zig",
+      "target": "src/components/kit/primitives/menu.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-list-nav"
+  ],
+  "usage": "const menu = @import(\"components/kit/primitives/menu.zig\");"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "inline-citation",
+  "name": "Inline Citation",
+  "category": "AI Elements",
+  "description": "Inline Citation (components.ai.inline_citation)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/inline_citation.zig",
+      "target": "src/components/kit/components/ai/inline_citation.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-hover-intent"
+  ],
+  "usage": "const inline_citation = @import(\"components/kit/components/ai/inline_citation.zig\");"
+}

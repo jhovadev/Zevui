@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "reasoning",
+  "name": "Reasoning",
+  "category": "AI Elements",
+  "description": "Reasoning (components.ai.reasoning)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/reasoning.zig",
+      "target": "src/components/kit/components/ai/reasoning.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-disclosure"
+  ],
+  "usage": "const reasoning = @import(\"components/kit/components/ai/reasoning.zig\");"
+}

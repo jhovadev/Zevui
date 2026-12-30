@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kit-render-display-list",
+  "name": "Kit Display List",
+  "category": "Kit Render",
+  "description": "Display List (render.display_list)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/render/display_list.zig",
+      "target": "src/components/kit/render/display_list.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-color",
+    "kit-core-geometry",
+    "kit-core-style",
+    "kit-core-tokens"
+  ],
+  "usage": "const display_list = @import(\"components/kit/render/display_list.zig\");"
+}

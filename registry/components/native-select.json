@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "native-select",
+  "name": "Native Select",
+  "category": "Forms",
+  "description": "Native Select (components.forms.native_select)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/forms/native_select.zig",
+      "target": "src/components/kit/components/forms/native_select.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const native_select = @import(\"components/kit/components/forms/native_select.zig\");"
+}

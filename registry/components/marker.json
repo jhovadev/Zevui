@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "marker",
+  "name": "Marker",
+  "category": "Data Display",
+  "description": "Marker (components.data_display.marker)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/data_display/marker.zig",
+      "target": "src/components/kit/components/data_display/marker.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-style"
+  ],
+  "usage": "const marker = @import(\"components/kit/components/data_display/marker.zig\");"
+}

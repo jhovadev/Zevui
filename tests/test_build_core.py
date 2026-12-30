@@ -9,7 +9,9 @@ class BuildCoreContracts(unittest.TestCase):
     def test_two_consumers_share_same_add_app(self):
         build = (ROOT / "build.zig").read_text()
         helper = (ROOT / "framework/build.zig").read_text()
-        self.assertEqual(build.count("zevui.addApp(b,"), 2)
+        # CSV Explorer, minimal and the UI kit gallery all reuse the same helper.
+        self.assertEqual(build.count("zevui.addApp(b,"), 3)
+        self.assertIn('"examples/ui-kit-gallery/main.zig"', build)
         self.assertIn('pub fn addApp(b: *std.Build', helper)
         self.assertIn('minimal_step.dependOn(&minimal.executable.step)', build)
         self.assertIn('b.step("minimal-run"', build)

@@ -282,6 +282,16 @@ just component-add heatmap /path/to/generated-app
 See [Zevui Components documentation](docs/components.md).
 
 
+### Zevui Components F10 — native UI kit
+
+86 shadcn-inspired components (66 general + 21 AI Elements; `message` is shared) as
+pure-Zig models in `framework/src/ui/kit/`, a bridge from the existing Appearance to
+semantic tokens, DVUI adapters for all 86 components ([docs/dvui-coverage.md](docs/dvui-coverage.md)) and a native gallery
+(`just ui-kit-gallery`). All are installable with the same CLI (`zevui add dialog`).
+Status: **experimental** — adapters are compile/run-checked offline against a DVUI
+API-shape contract; real-window verification is pending. See
+[component-api.md](docs/component-api.md) and [component-testing.md](docs/component-testing.md).
+
 ### Zevui Components F9 — source-owned native library
 
 The `/components` catalog alongside Initializr now includes **eight** DVUI

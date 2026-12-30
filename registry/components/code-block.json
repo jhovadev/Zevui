@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "code-block",
+  "name": "Code Block",
+  "category": "Data Display",
+  "description": "Code Block (components.data_display.code_block)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/data_display/code_block.zig",
+      "target": "src/components/kit/components/data_display/code_block.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-ports"
+  ],
+  "usage": "const code_block = @import(\"components/kit/components/data_display/code_block.zig\");"
+}

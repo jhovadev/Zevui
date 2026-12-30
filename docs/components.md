@@ -1,4 +1,11 @@
-# Zevui Components (F9 / source-owned UI)
+# Zevui Components (F9 / source-owned UI, F10 native UI kit)
+
+> **F10:** the registry now also contains the native UI kit — 86 shadcn-inspired
+> components (66 general + 21 AI Elements, `message` shared) as pure-Zig models plus
+> DVUI adapters for all 86 of them ([dvui-coverage.md](dvui-coverage.md)). See [component-api.md](component-api.md) (generated matrix),
+> [component-architecture.md](component-architecture.md),
+> [component-distribution.md](component-distribution.md) and
+> [component-testing.md](component-testing.md). The F9 contract below still applies to every item.
 
 Native component sources, independent of Initializr's additive project plan and
 of the addon registry. The web catalog lives at **`/components`** in the same

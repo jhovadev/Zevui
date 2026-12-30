@@ -20,4 +20,10 @@ pub const ui = struct {
     pub const input = @import("ui/input.zig");
     pub const checkbox_field = @import("ui/checkbox_field.zig");
     pub const separator = @import("ui/separator.zig");
+    /// Native shadcn-inspired kit: 86 pure-Zig component models (no DVUI import).
+    pub const kit = @import("ui/kit/kit.zig");
+    /// Maps the existing Appearance (mode/accent/density) to kit semantic tokens.
+    pub const kit_bridge = @import("ui/kit/core/zevui_bridge.zig");
+    /// DVUI adapters for the kit. Importing them requires the consumer's `dvui` module.
+    pub const kit_dvui = @import("ui/kit/dvui/root.zig");
 };

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-feedback",
+  "name": "Kit Feedback",
+  "category": "DVUI Adapters",
+  "description": "DVUI feedback: Alert, Toast viewport, Progress (determinate + indeterminate), Skeleton, Spinner,",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/feedback.zig",
+      "target": "src/components/kit/dvui/feedback.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-dvui-ui",
+    "kit-core-color",
+    "kit-core-tokens",
+    "alert",
+    "toast",
+    "kit-progress",
+    "skeleton",
+    "spinner",
+    "empty",
+    "kit-dvui-actions"
+  ],
+  "usage": "const feedback = @import(\"components/kit/dvui/feedback.zig\"); // needs the app's dvui module"
+}

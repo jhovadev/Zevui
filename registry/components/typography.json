@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "typography",
+  "name": "Typography",
+  "category": "Data Display",
+  "description": "Typography (components.data_display.typography)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/data_display/typography.zig",
+      "target": "src/components/kit/components/data_display/typography.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-tokens",
+    "kit-core-color"
+  ],
+  "usage": "const typography = @import(\"components/kit/components/data_display/typography.zig\");"
+}

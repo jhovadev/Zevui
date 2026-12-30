@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-paint",
+  "name": "Kit Paint",
+  "category": "DVUI Adapters",
+  "description": "F10 color helpers kept for existing callers; now honor `Paint.opacity` via the adapter kernel.",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/paint.zig",
+      "target": "src/components/kit/dvui/paint.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-color",
+    "kit-core-tokens",
+    "kit-core-style",
+    "kit-dvui-ui"
+  ],
+  "usage": "const paint = @import(\"components/kit/dvui/paint.zig\"); // needs the app's dvui module"
+}

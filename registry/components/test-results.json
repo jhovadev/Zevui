@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "test-results",
+  "name": "Test Results",
+  "category": "AI Elements",
+  "description": "Test Results (components.ai.test_results)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/test_results.zig",
+      "target": "src/components/kit/components/ai/test_results.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-format"
+  ],
+  "usage": "const test_results = @import(\"components/kit/components/ai/test_results.zig\");"
+}

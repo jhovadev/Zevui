@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "toggle-group",
+  "name": "Toggle Group",
+  "category": "Actions",
+  "description": "Toggle Group (components.actions.toggle_group)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/actions/toggle_group.zig",
+      "target": "src/components/kit/components/actions/toggle_group.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-list-nav"
+  ],
+  "usage": "const toggle_group = @import(\"components/kit/components/actions/toggle_group.zig\");"
+}

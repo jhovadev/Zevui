@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-primitive-text-buffer",
+  "name": "Kit Text Buffer",
+  "category": "Kit Primitives",
+  "description": "Text Buffer (primitives.text_buffer)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/primitives/text_buffer.zig",
+      "target": "src/components/kit/primitives/text_buffer.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const text_buffer = @import(\"components/kit/primitives/text_buffer.zig\");"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-core-motion",
+  "name": "Kit Motion",
+  "category": "Kit Core",
+  "description": "Motion (core.motion)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/core/motion.zig",
+      "target": "src/components/kit/core/motion.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const motion = @import(\"components/kit/core/motion.zig\");"
+}

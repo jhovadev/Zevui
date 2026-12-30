@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "tooltip",
+  "name": "Tooltip",
+  "category": "Overlays",
+  "description": "Tooltip (components.overlays.tooltip)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/overlays/tooltip.zig",
+      "target": "src/components/kit/components/overlays/tooltip.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-hover-intent",
+    "kit-primitive-placement",
+    "kit-core-geometry"
+  ],
+  "usage": "const tooltip = @import(\"components/kit/components/overlays/tooltip.zig\");"
+}

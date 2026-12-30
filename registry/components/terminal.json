@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "terminal",
+  "name": "Terminal",
+  "category": "AI Elements",
+  "description": "Terminal (components.ai.terminal)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/terminal.zig",
+      "target": "src/components/kit/components/ai/terminal.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-scroll"
+  ],
+  "usage": "const terminal = @import(\"components/kit/components/ai/terminal.zig\");"
+}

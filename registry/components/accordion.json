@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "accordion",
+  "name": "Accordion",
+  "category": "Layout",
+  "description": "Accordion (components.layout.accordion)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/layout/accordion.zig",
+      "target": "src/components/kit/components/layout/accordion.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-disclosure",
+    "kit-primitive-list-nav"
+  ],
+  "usage": "const accordion = @import(\"components/kit/components/layout/accordion.zig\");"
+}

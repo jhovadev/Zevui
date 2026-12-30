@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "alert-dialog",
+  "name": "Alert Dialog",
+  "category": "Overlays",
+  "description": "Alert Dialog (components.overlays.alert_dialog)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/overlays/alert_dialog.zig",
+      "target": "src/components/kit/components/overlays/alert_dialog.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-modal"
+  ],
+  "usage": "const alert_dialog = @import(\"components/kit/components/overlays/alert_dialog.zig\");"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "field",
+  "name": "Field",
+  "category": "Forms",
+  "description": "Field (components.forms.field)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/forms/field.zig",
+      "target": "src/components/kit/components/forms/field.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const field = @import(\"components/kit/components/forms/field.zig\");"
+}

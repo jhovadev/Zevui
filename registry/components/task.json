@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "task",
+  "name": "Task",
+  "category": "AI Elements",
+  "description": "Task (components.ai.task)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/task.zig",
+      "target": "src/components/kit/components/ai/task.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-disclosure"
+  ],
+  "usage": "const task = @import(\"components/kit/components/ai/task.zig\");"
+}

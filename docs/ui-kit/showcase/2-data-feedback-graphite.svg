@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700">
+<rect width="100%" height="100%" fill="rgba(17,17,19,1.000)"/>
+<text x="24.0" y="40.0" font-size="24.0" font-weight="600" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Data Display &amp; Feedback</text>
+<rect x="24.0" y="60.0" width="300.0" height="300.0" rx="8.0" fill="rgba(24,24,27,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<text x="36.0" y="80.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Calendar · range mode</text>
+<text x="174.0" y="104.2" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">December 2026</text>
+<polyline points="46.0,96.0 42.0,100.0 46.0,104.0 " fill="none" stroke="rgba(161,161,170,1.000)" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="302.0,96.0 306.0,100.0 302.0,104.0 " fill="none" stroke="rgba(161,161,170,1.000)" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="55.7" y="127.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Mo</text>
+<text x="95.1" y="127.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Tu</text>
+<text x="134.6" y="127.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">We</text>
+<text x="174.0" y="127.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Th</text>
+<text x="213.4" y="127.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Fr</text>
+<text x="252.9" y="127.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Sa</text>
+<text x="292.3" y="127.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Su</text>
+<text x="55.7" y="156.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">30</text>
+<text x="95.1" y="156.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">1</text>
+<text x="134.6" y="156.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">2</text>
+<text x="174.0" y="156.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">3</text>
+<text x="213.4" y="156.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">4</text>
+<text x="252.9" y="156.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">5</text>
+<text x="292.3" y="156.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">6</text>
+<text x="55.7" y="192.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">7</text>
+<text x="95.1" y="192.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">8</text>
+<text x="134.6" y="192.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">9</text>
+<text x="174.0" y="192.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">10</text>
+<text x="213.4" y="192.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">11</text>
+<text x="252.9" y="192.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">12</text>
+<text x="292.3" y="192.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">13</text>
+<rect x="38.0" y="208.0" width="35.4" height="32.0" rx="6.0" fill="rgba(250,250,250,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="55.7" y="228.6" font-size="13.0" font-weight="400" fill="rgba(24,24,27,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">14</text>
+<rect x="75.4" y="208.0" width="39.4" height="32.0" rx="0.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="95.1" y="228.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">15</text>
+<rect x="114.9" y="208.0" width="39.4" height="32.0" rx="0.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="134.6" y="228.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">16</text>
+<rect x="154.3" y="208.0" width="39.4" height="32.0" rx="0.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="174.0" y="228.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">17</text>
+<rect x="193.7" y="208.0" width="39.4" height="32.0" rx="0.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="213.4" y="228.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">18</text>
+<rect x="233.1" y="208.0" width="39.4" height="32.0" rx="0.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="252.9" y="228.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">19</text>
+<rect x="272.6" y="208.0" width="39.4" height="32.0" rx="0.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="292.3" y="228.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">20</text>
+<rect x="36.0" y="244.0" width="39.4" height="32.0" rx="0.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="55.7" y="264.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">21</text>
+<rect x="75.4" y="244.0" width="39.4" height="32.0" rx="0.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="95.1" y="264.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">22</text>
+<rect x="114.9" y="244.0" width="39.4" height="32.0" rx="0.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="134.6" y="264.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">23</text>
+<rect x="156.3" y="244.0" width="35.4" height="32.0" rx="6.0" fill="rgba(250,250,250,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="174.0" y="264.6" font-size="13.0" font-weight="400" fill="rgba(24,24,27,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">24</text>
+<text x="213.4" y="264.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">25</text>
+<rect x="235.1" y="244.0" width="35.4" height="32.0" rx="6.0" fill="none" stroke="rgba(212,212,216,1.000)" stroke-width="1.0"/>
+<text x="252.9" y="264.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">26</text>
+<text x="292.3" y="264.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">27</text>
+<text x="55.7" y="300.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">28</text>
+<text x="95.1" y="300.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">29</text>
+<text x="134.6" y="300.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">30</text>
+<text x="174.0" y="300.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">31</text>
+<text x="213.4" y="300.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">1</text>
+<text x="252.9" y="300.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">2</text>
+<text x="292.3" y="300.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">3</text>
+<text x="55.7" y="336.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">4</text>
+<text x="95.1" y="336.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">5</text>
+<text x="134.6" y="336.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">6</text>
+<text x="174.0" y="336.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">7</text>
+<text x="213.4" y="336.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">8</text>
+<text x="252.9" y="336.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">9</text>
+<text x="292.3" y="336.6" font-size="13.0" font-weight="400" fill="rgba(161,161,170,0.471)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">10</text>
+<rect x="338.0" y="60.0" width="560.0" height="300.0" rx="8.0" fill="rgba(24,24,27,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<text x="350.0" y="80.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Data Table · Table · Pagination</text>
+<rect x="356.0" y="97.0" width="14.0" height="14.0" rx="3.0" fill="rgba(250,250,250,1.000)" stroke="rgba(250,250,250,1.000)" stroke-width="1.0"/>
+<line x1="359.0" y1="104.0" x2="367.0" y2="104.0" stroke="rgba(24,24,27,1.000)" stroke-width="2.0"/>
+<text x="384.0" y="108.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Name</text>
+<text x="597.3" y="108.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Role</text>
+<text x="773.3" y="108.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">Age ↓</text>
+<text x="785.3" y="108.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Status</text>
+<line x1="350.0" y1="118.0" x2="886.0" y2="118.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<rect x="356.0" y="125.0" width="14.0" height="14.0" rx="3.0" fill="none" stroke="rgba(52,52,58,1.000)" stroke-width="1.0"/>
+<text x="384.0" y="136.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Gonzalo Quijano</text>
+<text x="597.3" y="136.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">QA</text>
+<text x="773.3" y="136.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">41</text>
+<rect x="785.3" y="122.0" width="52.9" height="20.0" rx="10.0" fill="rgba(34,197,94,0.110)" stroke="rgba(34,197,94,0.353)" stroke-width="1.0"/>
+<text x="811.8" y="136.2" font-size="12.0" font-weight="500" fill="rgba(34,197,94,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Active</text>
+<line x1="350.0" y1="146.0" x2="886.0" y2="146.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<rect x="350.0" y="146.0" width="536.0" height="28.0" rx="0.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="356.0" y="153.0" width="14.0" height="14.0" rx="3.0" fill="rgba(250,250,250,1.000)" stroke="rgba(250,250,250,1.000)" stroke-width="1.0"/>
+<polyline points="359.5,160.0 362.0,162.5 366.5,157.5 " fill="none" stroke="rgba(24,24,27,1.000)" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="384.0" y="164.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Ronald Hidalgo</text>
+<text x="597.3" y="164.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Engineer</text>
+<text x="773.3" y="164.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">38</text>
+<rect x="785.3" y="150.0" width="59.4" height="20.0" rx="10.0" fill="rgba(96,165,250,0.110)" stroke="rgba(96,165,250,0.353)" stroke-width="1.0"/>
+<text x="815.0" y="164.2" font-size="12.0" font-weight="500" fill="rgba(96,165,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Invited</text>
+<line x1="350.0" y1="174.0" x2="886.0" y2="174.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<rect x="356.0" y="181.0" width="14.0" height="14.0" rx="3.0" fill="none" stroke="rgba(52,52,58,1.000)" stroke-width="1.0"/>
+<text x="384.0" y="192.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Carolina Almestar</text>
+<text x="597.3" y="192.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">PM</text>
+<text x="773.3" y="192.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">35</text>
+<rect x="785.3" y="178.0" width="52.9" height="20.0" rx="10.0" fill="rgba(34,197,94,0.110)" stroke="rgba(34,197,94,0.353)" stroke-width="1.0"/>
+<text x="811.8" y="192.2" font-size="12.0" font-weight="500" fill="rgba(34,197,94,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Active</text>
+<line x1="350.0" y1="202.0" x2="886.0" y2="202.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<rect x="356.0" y="209.0" width="14.0" height="14.0" rx="3.0" fill="none" stroke="rgba(52,52,58,1.000)" stroke-width="1.0"/>
+<text x="384.0" y="220.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Alida Muro</text>
+<text x="597.3" y="220.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Engineer</text>
+<text x="773.3" y="220.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">31</text>
+<rect x="785.3" y="206.0" width="52.9" height="20.0" rx="10.0" fill="rgba(34,197,94,0.110)" stroke="rgba(34,197,94,0.353)" stroke-width="1.0"/>
+<text x="811.8" y="220.2" font-size="12.0" font-weight="500" fill="rgba(34,197,94,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Active</text>
+<line x1="350.0" y1="230.0" x2="886.0" y2="230.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<rect x="356.0" y="237.0" width="14.0" height="14.0" rx="3.0" fill="none" stroke="rgba(52,52,58,1.000)" stroke-width="1.0"/>
+<text x="384.0" y="248.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Mauricio Flores</text>
+<text x="597.3" y="248.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Engineer</text>
+<text x="773.3" y="248.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">29</text>
+<rect x="785.3" y="234.0" width="72.3" height="20.0" rx="10.0" fill="rgba(245,158,11,0.110)" stroke="rgba(245,158,11,0.353)" stroke-width="1.0"/>
+<text x="821.5" y="248.2" font-size="12.0" font-weight="500" fill="rgba(245,158,11,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Suspended</text>
+<line x1="350.0" y1="258.0" x2="886.0" y2="258.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<text x="350.0" y="290.0" font-size="12.0" font-weight="400" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Rows 1–5 of 7 · 1 selected</text>
+<rect x="846.0" y="272.0" width="28.0" height="28.0" rx="6.0" fill="none" stroke="none" stroke-width="1.0"/>
+<text x="860.0" y="290.6" font-size="13.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">2</text>
+<rect x="814.0" y="272.0" width="28.0" height="28.0" rx="6.0" fill="rgba(17,17,19,1.000)" stroke="rgba(52,52,58,1.000)" stroke-width="1.0"/>
+<text x="828.0" y="290.6" font-size="13.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">1</text>
+<rect x="734.0" y="272.0" width="66.1" height="28.0" rx="6.0" fill="none" stroke="none" stroke-width="1.0"/>
+<text x="767.1" y="290.6" font-size="13.0" font-weight="500" fill="rgba(250,250,250,0.502)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">‹ Prev</text>
+<rect x="912.0" y="60.0" width="464.0" height="300.0" rx="8.0" fill="rgba(24,24,27,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<text x="924.0" y="80.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Chart · bar (grouped) + line + donut</text>
+<line x1="958.0" y1="300.0" x2="1218.0" y2="300.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="952.0" y="304.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">0</text>
+<line x1="958.0" y1="250.0" x2="1218.0" y2="250.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="952.0" y="254.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">100</text>
+<line x1="958.0" y1="200.0" x2="1218.0" y2="200.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="952.0" y="204.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">200</text>
+<line x1="958.0" y1="150.0" x2="1218.0" y2="150.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="952.0" y="154.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">300</text>
+<line x1="958.0" y1="100.0" x2="1218.0" y2="100.0" stroke="rgba(46,46,51,1.000)" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="952.0" y="104.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans, Segoe UI, sans-serif">400</text>
+<rect x="964.5" y="207.0" width="15.2" height="93.0" rx="3.0" fill="rgba(38,98,217,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="979.7" y="260.0" width="15.2" height="40.0" rx="3.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1007.8" y="147.5" width="15.2" height="152.5" rx="3.0" fill="rgba(38,98,217,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1023.0" y="200.0" width="15.2" height="100.0" rx="3.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1051.2" y="181.5" width="15.2" height="118.5" rx="3.0" fill="rgba(38,98,217,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1066.3" y="240.0" width="15.2" height="60.0" rx="3.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1094.5" y="263.5" width="15.2" height="36.5" rx="3.0" fill="rgba(38,98,217,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1109.7" y="205.0" width="15.2" height="95.0" rx="3.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1137.8" y="195.5" width="15.2" height="104.5" rx="3.0" fill="rgba(38,98,217,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1153.0" y="235.0" width="15.2" height="65.0" rx="3.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1181.2" y="193.0" width="15.2" height="107.0" rx="3.0" fill="rgba(38,98,217,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1196.3" y="230.0" width="15.2" height="70.0" rx="3.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="979.7" y="315.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Jan</text>
+<text x="1023.0" y="315.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Feb</text>
+<text x="1066.3" y="315.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Mar</text>
+<text x="1109.7" y="315.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Apr</text>
+<text x="1153.0" y="315.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">May</text>
+<text x="1196.3" y="315.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Jun</text>
+<polyline points="979.7,233.5 1023.0,173.8 1066.3,210.8 1109.7,234.3 1153.0,215.3 1196.3,211.5 " fill="none" stroke="rgba(237,173,109,1.000)" stroke-width="2.0" stroke-linejoin="round"/>
+<circle cx="979.7" cy="233.5" r="3.0" fill="rgba(237,173,109,1.000)" stroke="none" stroke-width="1.0"/>
+<circle cx="1023.0" cy="173.8" r="3.0" fill="rgba(237,173,109,1.000)" stroke="none" stroke-width="1.0"/>
+<circle cx="1066.3" cy="210.8" r="3.0" fill="rgba(237,173,109,1.000)" stroke="none" stroke-width="1.0"/>
+<circle cx="1109.7" cy="234.3" r="3.0" fill="rgba(237,173,109,1.000)" stroke="none" stroke-width="1.0"/>
+<circle cx="1153.0" cy="215.3" r="3.0" fill="rgba(237,173,109,1.000)" stroke="none" stroke-width="1.0"/>
+<circle cx="1196.3" cy="211.5" r="3.0" fill="rgba(237,173,109,1.000)" stroke="none" stroke-width="1.0"/>
+<path d="M1294.00 170.00 L1294.00 118.00 A52.00 52.00 0 0 1 1339.67 194.86 Z" fill="rgba(38,98,217,1.000)"/>
+<path d="M1294.00 170.00 L1339.67 194.86 A52.00 52.00 0 0 1 1272.20 217.21 Z" fill="rgba(46,184,138,1.000)"/>
+<path d="M1294.00 170.00 L1272.20 217.21 A52.00 52.00 0 0 1 1243.87 156.18 Z" fill="rgba(232,140,48,1.000)"/>
+<path d="M1294.00 170.00 L1243.87 156.18 A52.00 52.00 0 0 1 1294.00 118.00 Z" fill="rgba(175,87,219,1.000)"/>
+<circle cx="1294.0" cy="170.0" r="30.0" fill="rgba(24,24,27,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="1294.0" y="172.6" font-size="16.0" font-weight="600" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">835</text>
+<text x="1294.0" y="186.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">visitors</text>
+<rect x="1244.0" y="242.0" width="10.0" height="10.0" rx="2.0" fill="rgba(38,98,217,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="1260.0" y="250.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Desktop</text>
+<rect x="1244.0" y="262.0" width="10.0" height="10.0" rx="2.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="1260.0" y="270.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Mobile</text>
+<rect x="24.0" y="374.0" width="440.0" height="312.0" rx="8.0" fill="rgba(24,24,27,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<text x="36.0" y="394.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Alert · Progress · Skeleton · Spinner · Avatar</text>
+<rect x="36.0" y="404.0" width="416.0" height="34.0" rx="6.0" fill="rgba(96,165,250,0.110)" stroke="rgba(96,165,250,0.353)" stroke-width="1.0"/>
+<circle cx="50.0" cy="421.0" r="4.0" fill="rgba(96,165,250,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="64.0" y="425.6" font-size="13.0" font-weight="400" fill="rgba(96,165,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Heads up! Registry snapshot regenerated.</text>
+<rect x="36.0" y="444.0" width="416.0" height="34.0" rx="6.0" fill="rgba(34,197,94,0.110)" stroke="rgba(34,197,94,0.353)" stroke-width="1.0"/>
+<circle cx="50.0" cy="461.0" r="4.0" fill="rgba(34,197,94,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="64.0" y="465.6" font-size="13.0" font-weight="400" fill="rgba(34,197,94,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Installed 12 components (offline).</text>
+<rect x="36.0" y="484.0" width="416.0" height="34.0" rx="6.0" fill="rgba(24,24,27,1.000)" stroke="rgba(239,68,68,0.431)" stroke-width="1.0"/>
+<circle cx="50.0" cy="501.0" r="4.0" fill="rgba(239,68,68,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="64.0" y="505.6" font-size="13.0" font-weight="400" fill="rgba(239,68,68,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Checksum mismatch in button.zig.</text>
+<rect x="36.0" y="536.0" width="330.0" height="8.0" rx="4.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="36.0" y="536.0" width="204.6" height="8.0" rx="4.0" fill="rgba(250,250,250,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="376.0" y="544.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">62%</text>
+<circle cx="56.0" cy="582.0" r="20.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="88.0" y="566.0" width="220.0" height="9.0" rx="4.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="88.0" y="580.0" width="206.8" height="9.0" rx="4.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="88.0" y="594.0" width="132.0" height="9.0" rx="4.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<path d="M339.00 582.00 A7.00 7.00 0 1 1 346.00 589.00" fill="none" stroke="rgba(250,250,250,1.000)" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M380.00 574.00 A8.00 8.00 0 1 1 372.00 582.00" fill="none" stroke="rgba(250,250,250,1.000)" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M426.00 582.00 A12.00 12.00 0 1 1 414.00 570.00" fill="none" stroke="rgba(250,250,250,1.000)" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="52.0" cy="644.0" r="16.0" fill="rgba(232,140,48,1.000)" stroke="rgba(24,24,27,1.000)" stroke-width="2.0"/>
+<text x="52.0" y="648.2" font-size="12.0" font-weight="500" fill="rgba(255,255,255,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">AA</text>
+<circle cx="76.0" cy="644.0" r="16.0" fill="rgba(38,98,217,1.000)" stroke="rgba(24,24,27,1.000)" stroke-width="2.0"/>
+<text x="76.0" y="648.2" font-size="12.0" font-weight="500" fill="rgba(255,255,255,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">KT</text>
+<circle cx="100.0" cy="644.0" r="16.0" fill="rgba(226,54,112,1.000)" stroke="rgba(24,24,27,1.000)" stroke-width="2.0"/>
+<text x="100.0" y="648.2" font-size="12.0" font-weight="500" fill="rgba(255,255,255,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">JV</text>
+<circle cx="124.0" cy="644.0" r="16.0" fill="rgba(38,98,217,1.000)" stroke="rgba(24,24,27,1.000)" stroke-width="2.0"/>
+<text x="124.0" y="648.2" font-size="12.0" font-weight="500" fill="rgba(255,255,255,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">LM</text>
+<circle cx="148.0" cy="644.0" r="16.0" fill="rgba(39,39,42,1.000)" stroke="rgba(24,24,27,1.000)" stroke-width="2.0"/>
+<text x="148.0" y="648.2" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">+2</text>
+<circle cx="63.0" cy="655.0" r="4.0" fill="rgba(34,197,94,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="478.0" y="374.0" width="470.0" height="312.0" rx="8.0" fill="rgba(24,24,27,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<text x="490.0" y="394.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Code Block · Marker · Trace</text>
+<rect x="490.0" y="404.0" width="446.0" height="116.0" rx="6.0" fill="rgba(30,30,33,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<text x="512.0" y="426.0" font-size="12.0" font-weight="400" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="524.0" y="426.0" font-size="12.0" font-weight="400" fill="rgba(226,54,112,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="36.0" lengthAdjust="spacingAndGlyphs">const</text>
+<text x="560.0" y="426.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="36.0" lengthAdjust="spacingAndGlyphs"> kit </text>
+<text x="596.0" y="426.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">=</text>
+<text x="603.2" y="426.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs"> </text>
+<text x="610.4" y="426.0" font-size="12.0" font-weight="400" fill="rgba(96,165,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="50.4" lengthAdjust="spacingAndGlyphs">@import</text>
+<text x="660.8" y="426.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">(</text>
+<text x="668.0" y="426.0" font-size="12.0" font-weight="400" fill="rgba(34,197,94,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="100.8" lengthAdjust="spacingAndGlyphs">&quot;zevui_ui_kit&quot;</text>
+<text x="768.8" y="426.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">)</text>
+<text x="776.0" y="426.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">;</text>
+<text x="512.0" y="444.0" font-size="12.0" font-weight="400" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="524.0" y="444.0" font-size="12.0" font-weight="400" fill="rgba(226,54,112,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="21.6" lengthAdjust="spacingAndGlyphs">pub</text>
+<text x="545.6" y="444.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs"> </text>
+<text x="552.8" y="444.0" font-size="12.0" font-weight="400" fill="rgba(226,54,112,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="14.4" lengthAdjust="spacingAndGlyphs">fn</text>
+<text x="567.2" y="444.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="36.0" lengthAdjust="spacingAndGlyphs"> main</text>
+<text x="603.2" y="444.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">(</text>
+<text x="610.4" y="444.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">)</text>
+<text x="617.6" y="444.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs"> </text>
+<text x="624.8" y="444.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">!</text>
+<text x="632.0" y="444.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="36.0" lengthAdjust="spacingAndGlyphs">void </text>
+<text x="668.0" y="444.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">{</text>
+<text x="512.0" y="462.0" font-size="12.0" font-weight="400" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="524.0" y="462.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="28.8" lengthAdjust="spacingAndGlyphs">    </text>
+<text x="552.8" y="462.0" font-size="12.0" font-weight="400" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="136.8" lengthAdjust="spacingAndGlyphs">// compose a dialog</text>
+<rect x="491.0" y="467.0" width="444.0" height="18.0" rx="0.0" fill="rgba(96,165,250,0.157)" stroke="none" stroke-width="1.0"/>
+<text x="512.0" y="480.0" font-size="12.0" font-weight="400" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">4</text>
+<text x="524.0" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="28.8" lengthAdjust="spacingAndGlyphs">    </text>
+<text x="552.8" y="480.0" font-size="12.0" font-weight="400" fill="rgba(226,54,112,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="21.6" lengthAdjust="spacingAndGlyphs">var</text>
+<text x="574.4" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="21.6" lengthAdjust="spacingAndGlyphs"> s </text>
+<text x="596.0" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">=</text>
+<text x="603.2" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="28.8" lengthAdjust="spacingAndGlyphs"> kit</text>
+<text x="632.0" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">.</text>
+<text x="639.2" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="57.6" lengthAdjust="spacingAndGlyphs">overlays</text>
+<text x="696.8" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">.</text>
+<text x="704.0" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="43.2" lengthAdjust="spacingAndGlyphs">dialog</text>
+<text x="747.2" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">.</text>
+<text x="754.4" y="480.0" font-size="12.0" font-weight="400" fill="rgba(175,87,219,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="36.0" lengthAdjust="spacingAndGlyphs">State</text>
+<text x="790.4" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">{</text>
+<text x="797.6" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">}</text>
+<text x="804.8" y="480.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">;</text>
+<text x="512.0" y="498.0" font-size="12.0" font-weight="400" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">5</text>
+<text x="524.0" y="498.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="36.0" lengthAdjust="spacingAndGlyphs">    s</text>
+<text x="560.0" y="498.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">.</text>
+<text x="567.2" y="498.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="28.8" lengthAdjust="spacingAndGlyphs">open</text>
+<text x="596.0" y="498.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">(</text>
+<text x="603.2" y="498.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">)</text>
+<text x="610.4" y="498.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">;</text>
+<text x="617.6" y="498.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="21.6" lengthAdjust="spacingAndGlyphs"> _ </text>
+<text x="639.2" y="498.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">=</text>
+<text x="646.4" y="498.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs"> </text>
+<text x="653.6" y="498.0" font-size="12.0" font-weight="400" fill="rgba(245,158,11,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="14.4" lengthAdjust="spacingAndGlyphs">42</text>
+<text x="668.0" y="498.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">;</text>
+<text x="512.0" y="516.0" font-size="12.0" font-weight="400" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="end" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">6</text>
+<text x="524.0" y="516.0" font-size="12.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans Mono, Consolas, monospace" textLength="7.2" lengthAdjust="spacingAndGlyphs">}</text>
+<text x="490.0" y="550.0" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Zevui keeps </text>
+<rect x="573.2" y="537.0" width="23.1" height="18.0" rx="3.0" fill="rgba(245,158,11,0.667)" stroke="none" stroke-width="1.0"/>
+<text x="574.2" y="550.0" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Zig</text>
+<text x="595.3" y="550.0" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif"> components native; </text>
+<rect x="734.7" y="537.0" width="23.1" height="18.0" rx="3.0" fill="rgba(245,158,11,0.275)" stroke="none" stroke-width="1.0"/>
+<text x="735.7" y="550.0" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">zig</text>
+<text x="756.8" y="550.0" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif"> code stays editable.</text>
+<text x="490.0" y="584.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">POST /chat</text>
+<rect x="640.0" y="574.0" width="296.0" height="14.0" rx="3.0" fill="rgba(38,98,217,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="500.0" y="606.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">auth.verify</text>
+<rect x="646.6" y="596.0" width="19.7" height="14.0" rx="3.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="500.0" y="628.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">retrieval.search</text>
+<rect x="672.9" y="618.0" width="85.5" height="14.0" rx="3.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="500.0" y="650.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">llm.generate</text>
+<rect x="765.0" y="640.0" width="161.2" height="14.0" rx="3.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="510.0" y="672.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">tool.read_file</text>
+<rect x="788.0" y="662.0" width="26.3" height="14.0" rx="3.0" fill="rgba(239,68,68,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="962.0" y="374.0" width="414.0" height="312.0" rx="8.0" fill="rgba(24,24,27,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<text x="974.0" y="394.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Attachment · Empty · Toast · Item</text>
+<rect x="974.0" y="404.0" width="188.0" height="42.0" rx="6.0" fill="rgba(24,24,27,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<rect x="980.0" y="410.0" width="30.0" height="30.0" rx="4.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="995.0" y="429.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">XLSX</text>
+<text x="1018.0" y="422.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">report.xlsx</text>
+<text x="1018.0" y="438.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">242.2 KB</text>
+<rect x="1170.0" y="404.0" width="188.0" height="42.0" rx="6.0" fill="rgba(24,24,27,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<rect x="1176.0" y="410.0" width="30.0" height="30.0" rx="4.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="1191.0" y="429.2" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">PNG</text>
+<text x="1214.0" y="422.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">diagram.png</text>
+<text x="1214.0" y="438.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">1.3 MB</text>
+<rect x="1280.0" y="433.0" width="70.0" height="4.0" rx="2.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="1280.0" y="433.0" width="31.5" height="4.0" rx="2.0" fill="rgba(250,250,250,1.000)" stroke="none" stroke-width="1.0"/>
+<rect x="974.0" y="454.0" width="390.0" height="104.0" rx="8.0" fill="none" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<rect x="1155.0" y="460.0" width="28.0" height="28.0" rx="6.0" fill="rgba(39,39,42,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="1169.0" y="518.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">No components installed</text>
+<text x="1169.0" y="542.7" font-size="12.0" font-weight="400" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Run zevui add button card</text>
+<rect x="982.0" y="568.0" width="374.0" height="44.0" rx="8.0" fill="rgba(28,28,31,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<circle cx="998.0" cy="590.0" r="4.0" fill="rgba(34,197,94,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="1012.0" y="594.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Event created</text>
+<rect x="974.0" y="576.0" width="390.0" height="44.0" rx="8.0" fill="rgba(28,28,31,1.000)" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<circle cx="990.0" cy="598.0" r="4.0" fill="rgba(250,250,250,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="1004.0" y="602.6" font-size="13.0" font-weight="400" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Uploading diagram.png</text>
+<rect x="1294.0" y="584.0" width="52.1" height="28.0" rx="6.0" fill="rgba(17,17,19,1.000)" stroke="rgba(52,52,58,1.000)" stroke-width="1.0"/>
+<text x="1320.0" y="602.6" font-size="13.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Undo</text>
+<rect x="974.0" y="632.0" width="390.0" height="44.0" rx="6.0" fill="none" stroke="rgba(46,46,51,1.000)" stroke-width="1.0"/>
+<rect x="984.0" y="640.0" width="28.0" height="28.0" rx="4.0" fill="rgba(46,184,138,1.000)" stroke="none" stroke-width="1.0"/>
+<text x="1021.0" y="651.0" font-size="12.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Two-factor authentication</text>
+<text x="1021.0" y="667.0" font-size="12.0" font-weight="500" fill="rgba(161,161,170,1.000)" xml:space="preserve" text-anchor="start" font-family="DejaVu Sans, Segoe UI, sans-serif">Verify via email or phone.</text>
+<rect x="1290.0" y="640.0" width="64.0" height="28.0" rx="6.0" fill="rgba(17,17,19,1.000)" stroke="rgba(52,52,58,1.000)" stroke-width="1.0"/>
+<text x="1322.0" y="658.6" font-size="13.0" font-weight="500" fill="rgba(250,250,250,1.000)" xml:space="preserve" text-anchor="middle" font-family="DejaVu Sans, Segoe UI, sans-serif">Enable</text>
+</svg>

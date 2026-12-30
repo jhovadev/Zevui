@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "suggestion",
+  "name": "Suggestion",
+  "category": "AI Elements",
+  "description": "Suggestion (components.ai.suggestion)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/suggestion.zig",
+      "target": "src/components/kit/components/ai/suggestion.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-list-nav",
+    "kit-primitive-scroll"
+  ],
+  "usage": "const suggestion = @import(\"components/kit/components/ai/suggestion.zig\");"
+}

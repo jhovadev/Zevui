@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "kit-primitive-modal",
+  "name": "Kit Modal",
+  "category": "Kit Primitives",
+  "description": "Modal (primitives.modal)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/primitives/modal.zig",
+      "target": "src/components/kit/primitives/modal.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-disclosure"
+  ],
+  "usage": "const modal = @import(\"components/kit/primitives/modal.zig\");"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-core-enums",
+  "name": "Kit Enums",
+  "category": "Kit Core",
+  "description": "Enums (core.enums)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/core/enums.zig",
+      "target": "src/components/kit/core/enums.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const enums = @import(\"components/kit/core/enums.zig\");"
+}

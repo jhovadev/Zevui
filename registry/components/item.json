@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "item",
+  "name": "Item",
+  "category": "Layout",
+  "description": "Item (components.layout.item)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/layout/item.zig",
+      "target": "src/components/kit/components/layout/item.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-style",
+    "kit-core-tokens",
+    "kit-core-geometry"
+  ],
+  "usage": "const item = @import(\"components/kit/components/layout/item.zig\");"
+}

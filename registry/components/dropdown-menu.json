@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dropdown-menu",
+  "name": "Dropdown Menu",
+  "category": "Overlays",
+  "description": "Dropdown Menu (components.overlays.dropdown_menu)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/overlays/dropdown_menu.zig",
+      "target": "src/components/kit/components/overlays/dropdown_menu.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-menu",
+    "kit-primitive-placement",
+    "kit-core-geometry"
+  ],
+  "usage": "const dropdown_menu = @import(\"components/kit/components/overlays/dropdown_menu.zig\");"
+}

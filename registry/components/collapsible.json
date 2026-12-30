@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "collapsible",
+  "name": "Collapsible",
+  "category": "Layout",
+  "description": "Collapsible (components.layout.collapsible)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/layout/collapsible.zig",
+      "target": "src/components/kit/components/layout/collapsible.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-disclosure"
+  ],
+  "usage": "const collapsible = @import(\"components/kit/components/layout/collapsible.zig\");"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "hover-card",
+  "name": "Hover Card",
+  "category": "Overlays",
+  "description": "Hover Card (components.overlays.hover_card)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/overlays/hover_card.zig",
+      "target": "src/components/kit/components/overlays/hover_card.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-hover-intent",
+    "kit-core-geometry"
+  ],
+  "usage": "const hover_card = @import(\"components/kit/components/overlays/hover_card.zig\");"
+}

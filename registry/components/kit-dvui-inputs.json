@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-inputs",
+  "name": "Kit Inputs",
+  "category": "DVUI Adapters",
+  "description": "DVUI forms & inputs: Input, Textarea, Input Group, Input OTP, Label, Field, Checkbox (tri-state),",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/inputs.zig",
+      "target": "src/components/kit/dvui/inputs.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-dvui-ui",
+    "kit-core-color",
+    "kit-core-tokens",
+    "kit-input",
+    "textarea",
+    "input-otp",
+    "label",
+    "field",
+    "kit-checkbox",
+    "switch",
+    "radio-group",
+    "slider",
+    "select",
+    "native-select",
+    "questionnaire",
+    "date-picker",
+    "kit-calendar",
+    "kit-dvui-data",
+    "kit-dvui-actions"
+  ],
+  "usage": "const inputs = @import(\"components/kit/dvui/inputs.zig\"); // needs the app's dvui module"
+}

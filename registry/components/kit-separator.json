@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kit-separator",
+  "name": "Separator",
+  "category": "Layout",
+  "description": "Separator (components.layout.separator)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/layout/separator.zig",
+      "target": "src/components/kit/components/layout/separator.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-geometry",
+    "kit-core-tokens",
+    "kit-core-color"
+  ],
+  "usage": "const separator = @import(\"components/kit/components/layout/separator.zig\");"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kit-render-svg",
+  "name": "Kit SVG",
+  "category": "Kit Render",
+  "description": "SVG (render.svg)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/render/svg.zig",
+      "target": "src/components/kit/render/svg.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-render-display-list",
+    "kit-core-color"
+  ],
+  "usage": "const svg = @import(\"components/kit/render/svg.zig\");"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "attachment",
+  "name": "Attachment",
+  "category": "Data Display",
+  "description": "Attachment (components.data_display.attachment)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/data_display/attachment.zig",
+      "target": "src/components/kit/components/data_display/attachment.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-format"
+  ],
+  "usage": "const attachment = @import(\"components/kit/components/data_display/attachment.zig\");"
+}

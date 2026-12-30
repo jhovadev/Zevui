@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-ai",
+  "name": "Kit Ai",
+  "category": "DVUI Adapters",
+  "description": "DVUI AI Elements, composed from the general adapters: Chat, Prompt Input, Model Selector,",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/ai.zig",
+      "target": "src/components/kit/dvui/ai.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-dvui-ui",
+    "kit-core-color",
+    "kit-core-tokens",
+    "kit-core-style",
+    "message",
+    "chat",
+    "prompt-input",
+    "model-selector",
+    "chain-of-thought",
+    "reasoning",
+    "plan",
+    "task",
+    "tool",
+    "subagent",
+    "confirmation",
+    "context",
+    "sources",
+    "inline-citation",
+    "suggestion",
+    "terminal",
+    "test-results",
+    "stack-trace",
+    "attachment",
+    "kit-dvui-actions",
+    "kit-dvui-data",
+    "kit-dvui-feedback",
+    "kit-dvui-overlay"
+  ],
+  "usage": "const ai = @import(\"components/kit/dvui/ai.zig\"); // needs the app's dvui module"
+}

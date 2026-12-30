@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-data",
+  "name": "Kit Data",
+  "category": "DVUI Adapters",
+  "description": "DVUI data display: Table, Data Table, Calendar, Chart (bar/line/area/pie/sparkline), Badge, Avatar,",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/data.zig",
+      "target": "src/components/kit/dvui/data.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-dvui-ui",
+    "kit-core-color",
+    "kit-core-tokens",
+    "kit-core-style",
+    "table",
+    "kit-calendar",
+    "kit-primitive-date",
+    "chart",
+    "badge",
+    "avatar",
+    "code-block",
+    "file-tree",
+    "item",
+    "typography",
+    "attachment",
+    "bubble",
+    "message",
+    "message-scroller",
+    "marker",
+    "trace",
+    "pagination",
+    "kit-dvui-actions"
+  ],
+  "usage": "const data = @import(\"components/kit/dvui/data.zig\"); // needs the app's dvui module"
+}

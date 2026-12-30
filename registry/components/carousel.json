@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "carousel",
+  "name": "Carousel",
+  "category": "Layout",
+  "description": "Carousel (components.layout.carousel)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/layout/carousel.zig",
+      "target": "src/components/kit/components/layout/carousel.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-motion"
+  ],
+  "usage": "const carousel = @import(\"components/kit/components/layout/carousel.zig\");"
+}

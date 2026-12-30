@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "dialog",
+  "name": "Dialog",
+  "category": "Overlays",
+  "description": "Dialog (components.overlays.dialog)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/overlays/dialog.zig",
+      "target": "src/components/kit/components/overlays/dialog.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-modal",
+    "kit-core-geometry",
+    "kit-core-tokens"
+  ],
+  "usage": "const dialog = @import(\"components/kit/components/overlays/dialog.zig\");"
+}

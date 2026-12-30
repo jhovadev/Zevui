@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "avatar",
+  "name": "Avatar",
+  "category": "Data Display",
+  "description": "Avatar (components.data_display.avatar)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/data_display/avatar.zig",
+      "target": "src/components/kit/components/data_display/avatar.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-format",
+    "kit-core-tokens",
+    "kit-core-color"
+  ],
+  "usage": "const avatar = @import(\"components/kit/components/data_display/avatar.zig\");"
+}

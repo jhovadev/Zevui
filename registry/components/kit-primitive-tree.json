@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-primitive-tree",
+  "name": "Kit Tree",
+  "category": "Kit Primitives",
+  "description": "Tree (primitives.tree)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/primitives/tree.zig",
+      "target": "src/components/kit/primitives/tree.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const tree = @import(\"components/kit/primitives/tree.zig\");"
+}

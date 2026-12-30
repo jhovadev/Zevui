@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "drawer",
+  "name": "Drawer",
+  "category": "Overlays",
+  "description": "Drawer (components.overlays.drawer)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/overlays/drawer.zig",
+      "target": "src/components/kit/components/overlays/drawer.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-modal"
+  ],
+  "usage": "const drawer = @import(\"components/kit/components/overlays/drawer.zig\");"
+}

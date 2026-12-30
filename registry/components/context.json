@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "context",
+  "name": "Context",
+  "category": "AI Elements",
+  "description": "Context (components.ai.context)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/context.zig",
+      "target": "src/components/kit/components/ai/context.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-style",
+    "kit-primitive-format"
+  ],
+  "usage": "const context = @import(\"components/kit/components/ai/context.zig\");"
+}

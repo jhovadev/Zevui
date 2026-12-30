@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kit-checkbox",
+  "name": "Checkbox",
+  "category": "Forms",
+  "description": "Checkbox (components.forms.checkbox)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/forms/checkbox.zig",
+      "target": "src/components/kit/components/forms/checkbox.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-style",
+    "kit-core-tokens"
+  ],
+  "usage": "const checkbox = @import(\"components/kit/components/forms/checkbox.zig\");"
+}

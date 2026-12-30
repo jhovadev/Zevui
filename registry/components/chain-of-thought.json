@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "chain-of-thought",
+  "name": "Chain Of Thought",
+  "category": "AI Elements",
+  "description": "Chain Of Thought (components.ai.chain_of_thought)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/chain_of_thought.zig",
+      "target": "src/components/kit/components/ai/chain_of_thought.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-disclosure"
+  ],
+  "usage": "const chain_of_thought = @import(\"components/kit/components/ai/chain_of_thought.zig\");"
+}

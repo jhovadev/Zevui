@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "spinner",
+  "name": "Spinner",
+  "category": "Feedback",
+  "description": "Spinner (components.feedback.spinner)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/feedback/spinner.zig",
+      "target": "src/components/kit/components/feedback/spinner.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-tokens"
+  ],
+  "usage": "const spinner = @import(\"components/kit/components/feedback/spinner.zig\");"
+}

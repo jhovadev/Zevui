@@ -249,6 +249,7 @@ set positional-arguments := true
     cd apps/initializr && bun run dev
 
 @components-check:
+    python3 tools/kit_registry.py check
     python3 tools/components.py verify
     python3 -m unittest tests.test_components_registry tests.test_components_f9 tests.test_components_f93 -v
     node packages/zevui-cli/scripts/build-registry.mjs --check
@@ -292,3 +293,31 @@ set positional-arguments := true
 @components-cli-doctor project:
     just zig-preflight
     zig run packages/zevui-cli/src/main.zig -O ReleaseSafe -- doctor --project "$1"
+
+# Native UI kit: models + bridge + offline DVUI contract (framework), gallery contract, registry.
+@kit-check:
+    just zig-preflight
+    python3 tools/kit_registry.py check
+    python3 tools/components.py verify
+    cd framework && zig build test -Doptimize=ReleaseSafe
+    zig test --dep zevui --dep dvui -Mroot=examples/ui-kit-gallery/contract_test.zig --dep dvui -Mzevui=framework/src/root.zig -Mdvui=framework/testing/dvui_contract/dvui.zig
+    zig test --dep zevui_ui_kit -Mroot=examples/ui-kit/compose.zig -Mzevui_ui_kit=framework/src/ui/kit/kit.zig
+    python3 tools/kit_docs.py --check
+    python3 -m unittest tests.test_ui_kit -v
+
+# Install every kit item alone with the native CLI and test it (slow; ~116 zig test runs).
+@kit-isolation:
+    just components-cli-check
+    python3 tools/kit_isolation.py --cli packages/zevui-cli/zig-out/bin/zevui
+
+# Regenerate kit manifests and every derived registry snapshot after editing kit sources.
+@kit-registry:
+    python3 tools/kit_gen_root.py
+    python3 tools/kit_registry.py generate
+    python3 tools/components.py catalog --write
+    cd packages/zevui-cli && node scripts/build-registry.mjs
+
+# Run the native DVUI/SDL3 UI kit gallery (requires a graphical session).
+@ui-kit-gallery:
+    just zig-preflight
+    zig build ui-kit-gallery -Doptimize=ReleaseFast

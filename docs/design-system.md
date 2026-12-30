@@ -1,7 +1,10 @@
 # Zevui Design System (DVUI)
 
-**Status: M0.4, experimental.** This is an adapter-specific component library
-for the CSV Reader, not part of the Zig Data Engine runtime.
+**Status: F10 — native UI kit (experimental).** The original M0.4 layers below
+remain the appearance source of truth. The shadcn-inspired kit (86 components,
+semantic tokens `background … chart-1..5`, `success/warning/error/info`) derives its
+tokens from this Appearance through `framework/src/ui/kit/core/zevui_bridge.zig`;
+see [component-architecture.md](component-architecture.md). Not part of ZData.
 
 ## Layers and import rules
 
@@ -22,7 +25,9 @@ DVUI, fonts, OS windowing and SDL3.
 
 ## Themes, accents and density
 
-- Themes: `graphite` (default), `light`, `contrast`. Color pairs are checked for
+- Themes: `graphite` (default), `light`, `contrast`. The UI kit (`kit.core.tokens.ThemeName`) adds
+  `mowa_obsidian`, `mowa_slate`, `mowa_paper` and `mowa_terminal`; their contrast gates live in
+  `framework/src/ui/kit/core/tokens.zig` tests. Color pairs are checked for
   a minimum 4.5:1 contrast ratio on the main text, muted text and accent text.
   These are token-level checks; keyboard focus and actual rendered contrast
   still require GUI and accessibility testing.

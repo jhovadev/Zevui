@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "menubar",
+  "name": "Menubar",
+  "category": "Navigation",
+  "description": "Menubar (components.navigation.menubar)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/navigation/menubar.zig",
+      "target": "src/components/kit/components/navigation/menubar.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-menu"
+  ],
+  "usage": "const menubar = @import(\"components/kit/components/navigation/menubar.zig\");"
+}

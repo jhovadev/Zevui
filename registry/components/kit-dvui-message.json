@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-message",
+  "name": "Kit Message",
+  "category": "DVUI Adapters",
+  "description": "F10 Message entry point (signature preserved) delegating to `data.message`.",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/message.zig",
+      "target": "src/components/kit/dvui/message.zig"
+    }
+  ],
+  "registryDependencies": [
+    "message",
+    "kit-core-tokens",
+    "kit-dvui-data"
+  ],
+  "usage": "const message = @import(\"components/kit/dvui/message.zig\"); // needs the app's dvui module"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-core-geometry",
+  "name": "Kit Geometry",
+  "category": "Kit Core",
+  "description": "Geometry (core.geometry)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/core/geometry.zig",
+      "target": "src/components/kit/core/geometry.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const geometry = @import(\"components/kit/core/geometry.zig\");"
+}

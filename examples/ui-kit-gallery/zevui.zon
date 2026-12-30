@@ -1,0 +1,14 @@
+.{
+    .identity = .{
+        .name = "zevui-ui-kit-gallery",
+        .title = "Zevui | UI Kit Gallery",
+        .display_name = "Zevui UI Kit Gallery",
+        .short_name = "ZEVUI",
+        .screen_name = "UI Kit",
+        .version = "0.6.0-dev",
+        .organization = "dev.jhovadev",
+        .application = "zevui-ui-kit-gallery",
+    },
+    .window = .{ .width = 1120, .height = 760, .min_width = 720, .min_height = 480 },
+    .modules = .{ .zdata = false },
+}

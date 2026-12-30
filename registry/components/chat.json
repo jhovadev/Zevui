@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "chat",
+  "name": "Chat",
+  "category": "AI Elements",
+  "description": "Chat (components.ai.chat)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/chat.zig",
+      "target": "src/components/kit/components/ai/chat.zig"
+    }
+  ],
+  "registryDependencies": [
+    "message",
+    "message-scroller",
+    "prompt-input"
+  ],
+  "usage": "const chat = @import(\"components/kit/components/ai/chat.zig\");"
+}

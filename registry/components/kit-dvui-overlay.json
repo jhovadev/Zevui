@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-overlay",
+  "name": "Kit Overlay",
+  "category": "DVUI Adapters",
+  "description": "DVUI overlays: Dialog, Alert Dialog, Sheet, Drawer, Popover, Tooltip, Hover Card, Dropdown Menu,",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/overlay.zig",
+      "target": "src/components/kit/dvui/overlay.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-dvui-ui",
+    "kit-core-color",
+    "kit-core-tokens",
+    "kit-core-geometry",
+    "dialog",
+    "alert-dialog",
+    "sheet",
+    "drawer",
+    "popover",
+    "hover-card",
+    "dropdown-menu",
+    "context-menu",
+    "command",
+    "kit-primitive-menu",
+    "kit-dvui-navigation",
+    "kit-dvui-actions"
+  ],
+  "usage": "const overlay = @import(\"components/kit/dvui/overlay.zig\"); // needs the app's dvui module"
+}

@@ -81,7 +81,58 @@ def read_registry(repo: Path = REPO) -> list[dict]:
         manifests.append(obj)
     if not manifests:
         raise ComponentError("No component manifests")
+    validate_dependencies(manifests, repo)
     return manifests
+
+
+IMPORT = re.compile(r'@import\("([^"]+\.zig)"\)')
+
+
+def validate_dependencies(manifests: list[dict], repo: Path = REPO) -> None:
+    """registryDependencies must exist, be acyclic and cover every relative @import of the
+    installed files, so `add X` always yields a closure that compiles on its own."""
+    by_id = {m["id"]: m for m in manifests}
+    for m in manifests:
+        deps = m.get("registryDependencies", [])
+        if not isinstance(deps, list) or not all(isinstance(d, str) and ID.fullmatch(d) for d in deps):
+            raise ComponentError(f"Invalid registryDependencies: {m['id']}")
+        for d in deps:
+            if d not in by_id:
+                raise ComponentError(f"{m['id']} depends on unknown component {d}")
+    for m in manifests:
+        targets = {f["target"] for item in closure(manifests, m["id"]) for f in item["files"]}
+        for f in m["files"]:
+            src = (repo / f["source"]).read_text(encoding="utf8")
+            base = Path(f["target"]).parent
+            for imp in IMPORT.findall(src):
+                resolved = os.path.normpath((base / imp).as_posix()).replace(os.sep, "/")
+                if resolved not in targets:
+                    raise ComponentError(f"{m['id']}: import {imp} is not provided by its dependency closure")
+
+
+def closure(manifests: list[dict], component_id: str) -> list[dict]:
+    """Dependencies first (post-order), each component once; rejects cycles."""
+    by_id = {m["id"]: m for m in manifests}
+    order: list[dict] = []
+    done: set[str] = set()
+    active: list[str] = []
+
+    def visit(cid: str) -> None:
+        if cid in done:
+            return
+        if cid in active:
+            raise ComponentError(f"Registry dependency cycle: {' -> '.join(active + [cid])}")
+        if cid not in by_id:
+            raise ComponentError(f"Unknown component: {cid}")
+        active.append(cid)
+        for dep in by_id[cid].get("registryDependencies", []):
+            visit(dep)
+        active.pop()
+        done.add(cid)
+        order.append(by_id[cid])
+
+    visit(component_id)
+    return order
 
 
 def catalog_bytes(manifests: list[dict], repo: Path = REPO) -> bytes:
@@ -245,10 +296,16 @@ def main(argv: list[str] | None = None) -> int:
             if args.command == "status":
                 print(f"{m['id']}: {status(m, args.project)}")
             else:
-                touched = install(m, args.project, args.command == "update", args.dry_run)
-                print(f"{args.command} {m['id']}: {'dry-run' if args.dry_run else 'done'}; {len(touched)} file(s) to write")
-                for item in touched:
-                    print(f"  {item}")
+                # Dependencies are installed first; each item keeps its own lock record.
+                chain = closure(manifests, m["id"]) if args.command == "add" else [m]
+                lock = load_lock(args.project) if args.project.is_dir() else {"components": {}}
+                for item in chain:
+                    if item is not m and item["id"] in lock["components"]:
+                        continue
+                    touched = install(item, args.project, args.command == "update", args.dry_run)
+                    print(f"{args.command} {item['id']}: {'dry-run' if args.dry_run else 'done'}; {len(touched)} file(s) to write")
+                    for path in touched:
+                        print(f"  {path}")
         return 0
     except (ComponentError, OSError, ValueError, KeyError, json.JSONDecodeError) as error:
         print(f"zevui components: {error}", file=sys.stderr)

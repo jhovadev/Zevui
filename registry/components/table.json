@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "table",
+  "name": "Table",
+  "category": "Data Display",
+  "description": "Table (components.data_display.table)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/data_display/table.zig",
+      "target": "src/components/kit/components/data_display/table.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-scroll"
+  ],
+  "usage": "const table = @import(\"components/kit/components/data_display/table.zig\");"
+}

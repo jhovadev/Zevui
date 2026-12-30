@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "kit-core-style",
+  "name": "Kit Style",
+  "category": "Kit Core",
+  "description": "Style (core.style)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/core/style.zig",
+      "target": "src/components/kit/core/style.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-color",
+    "kit-core-tokens",
+    "kit-core-enums"
+  ],
+  "usage": "const style = @import(\"components/kit/core/style.zig\");"
+}

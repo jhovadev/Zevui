@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-primitive-selection",
+  "name": "Kit Selection",
+  "category": "Kit Primitives",
+  "description": "Selection (primitives.selection)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/primitives/selection.zig",
+      "target": "src/components/kit/primitives/selection.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const selection = @import(\"components/kit/primitives/selection.zig\");"
+}

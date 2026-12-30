@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "button-group",
+  "name": "Button Group",
+  "category": "Actions",
+  "description": "Button Group (components.actions.button_group)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/actions/button_group.zig",
+      "target": "src/components/kit/components/actions/button_group.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-geometry"
+  ],
+  "usage": "const button_group = @import(\"components/kit/components/actions/button_group.zig\");"
+}

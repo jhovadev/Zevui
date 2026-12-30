@@ -17,6 +17,10 @@
             .url = "git+https://github.com/jhovadev/zigdataengine.git#05d123cd4707a20e036234cb4184a027409beaf3",
             .hash = "zig_data_engine-0.1.0-lZlI_dLgBgA9ymVJUScsfjsf6ugqAFnsPTocOlHeZODE",
         },
+        .zlucide = .{
+            .url = "../zlucide",
+            .hash = "zlucide-0.1.0-rTDBbK6eFwBypYC9S4LzqZhsgCMJ6xUhSq01HiorY01J",
+        },
     },
     .paths = .{""},
 }

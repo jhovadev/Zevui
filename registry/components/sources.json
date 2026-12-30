@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "sources",
+  "name": "Sources",
+  "category": "AI Elements",
+  "description": "Sources (components.ai.sources)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/ai/sources.zig",
+      "target": "src/components/kit/components/ai/sources.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-disclosure",
+    "inline-citation"
+  ],
+  "usage": "const sources = @import(\"components/kit/components/ai/sources.zig\");"
+}

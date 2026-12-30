@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "toast",
+  "name": "Toast",
+  "category": "Feedback",
+  "description": "Toast (components.feedback.toast)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/feedback/toast.zig",
+      "target": "src/components/kit/components/feedback/toast.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-style"
+  ],
+  "usage": "const toast = @import(\"components/kit/components/feedback/toast.zig\");"
+}

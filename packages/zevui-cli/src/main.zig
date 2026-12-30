@@ -79,7 +79,7 @@ fn correctHash(bytes: []const u8, expected: []const u8) bool {
     return eq(&actual, expected);
 }
 fn validateRegistry(reg: Registry) !void {
-    if (reg.items.len == 0 or reg.items.len > 128) return fail("Empty/oversized registry");
+    if (reg.items.len == 0 or reg.items.len > 512) return fail("Empty/oversized registry");
     for (reg.items, 0..) |item, i| {
         if (!validName(item.name) or item.files.len == 0 or item.files.len > 20) return fail("Invalid registry component");
         for (reg.items[0..i]) |earlier| if (eq(earlier.name, item.name)) return fail("Duplicate registry component");
@@ -354,4 +354,17 @@ test "source registry digests and dependency resolver" {
     defer visiting.deinit(a);
     try resolve(parsed.value, "calendar", &order, &visiting, a);
     try std.testing.expectEqual(@as(usize, 1), order.items.len);
+    // Kit components pull shared core/primitive sources exactly once, dependencies first.
+    order.clearRetainingCapacity();
+    try resolve(parsed.value, "dialog", &order, &visiting, a);
+    try resolve(parsed.value, "alert-dialog", &order, &visiting, a);
+    try std.testing.expectEqualStrings("alert-dialog", order.items[order.items.len - 1].name);
+    for (order.items, 0..) |item, i| {
+        for (order.items[0..i]) |earlier| try std.testing.expect(!eq(earlier.name, item.name));
+        for (item.registryDependencies) |dep| {
+            var seen = false;
+            for (order.items[0..i]) |earlier| seen = seen or eq(earlier.name, dep);
+            try std.testing.expect(seen);
+        }
+    }
 }

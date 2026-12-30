@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-primitive-fuzzy",
+  "name": "Kit Fuzzy",
+  "category": "Kit Primitives",
+  "description": "Fuzzy (primitives.fuzzy)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/primitives/fuzzy.zig",
+      "target": "src/components/kit/primitives/fuzzy.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const fuzzy = @import(\"components/kit/primitives/fuzzy.zig\");"
+}

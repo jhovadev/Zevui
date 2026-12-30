@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-actions",
+  "name": "Kit Actions",
+  "category": "DVUI Adapters",
+  "description": "DVUI actions: Button (6 variants, 5 sizes, loading, disabled, full width), Button Group (attached),",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/actions.zig",
+      "target": "src/components/kit/dvui/actions.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-dvui-ui",
+    "kit-core-tokens",
+    "kit-core-style",
+    "button",
+    "button-group",
+    "toggle",
+    "toggle-group",
+    "kbd",
+    "spinner"
+  ],
+  "usage": "const actions = @import(\"components/kit/dvui/actions.zig\"); // needs the app's dvui module"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "kit-core-ports",
+  "name": "Kit Ports",
+  "category": "Kit Core",
+  "description": "Ports (core.ports)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/core/ports.zig",
+      "target": "src/components/kit/core/ports.zig"
+    }
+  ],
+  "registryDependencies": [],
+  "usage": "const ports = @import(\"components/kit/core/ports.zig\");"
+}

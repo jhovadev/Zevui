@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "radio-group",
+  "name": "Radio Group",
+  "category": "Forms",
+  "description": "Radio Group (components.forms.radio_group)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/forms/radio_group.zig",
+      "target": "src/components/kit/components/forms/radio_group.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-list-nav",
+    "kit-core-geometry"
+  ],
+  "usage": "const radio_group = @import(\"components/kit/components/forms/radio_group.zig\");"
+}

@@ -12,7 +12,8 @@ class ComponentsF9Tests(unittest.TestCase):
         index = json.loads((cli / 'registry.json').read_text())
         bundle = json.loads((cli / 'registry-bundle.json').read_text())
         self.assertEqual(index['name'], 'zevui')
-        self.assertEqual(len(index['items']), 8)
+        self.assertEqual(len(index['items']), len(list((ROOT / 'registry/components').glob('*.json'))))
+        self.assertTrue({'action', 'calendar', 'checkbox', 'heatmap', 'input', 'progress', 'separator', 'tokens'} <= {i['name'] for i in index['items']})
         self.assertEqual([item['name'] for item in index['items']], [i['name'] for i in bundle['items']])
         for item in index['items']:
             self.assertEqual(item['type'], 'registry:ui')

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "select",
+  "name": "Select",
+  "category": "Forms",
+  "description": "Select (components.forms.select)",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/components/forms/select.zig",
+      "target": "src/components/kit/components/forms/select.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-primitive-list-nav",
+    "kit-primitive-placement",
+    "kit-core-geometry"
+  ],
+  "usage": "const select = @import(\"components/kit/components/forms/select.zig\");"
+}

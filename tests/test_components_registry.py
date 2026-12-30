@@ -29,7 +29,9 @@ class ComponentsRegistryTests(unittest.TestCase):
         data = components.catalog_bytes(self.manifests)
         self.assertEqual(data, components.CATALOG.read_bytes())
         catalog = json.loads(data)
-        self.assertEqual([c["id"] for c in catalog["components"]], ["action", "calendar", "checkbox", "heatmap", "input", "progress", "separator", "tokens"])
+        ids = [c["id"] for c in catalog["components"]]
+        legacy = ["action", "calendar", "checkbox", "heatmap", "input", "progress", "separator", "tokens"]
+        self.assertEqual([i for i in ids if i in legacy], legacy)
         for component in catalog["components"]:
             for file in component["files"]:
                 self.assertEqual(file["sha256"], components.digest(file["source"].encode()))

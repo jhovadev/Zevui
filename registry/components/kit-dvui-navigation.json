@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "kit-dvui-navigation",
+  "name": "Kit Navigation",
+  "category": "DVUI Adapters",
+  "description": "DVUI layout & navigation: Card, Separator, Aspect Ratio, Collapsible, Accordion, Tabs (pill/line),",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "DVUI",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/dvui/navigation.zig",
+      "target": "src/components/kit/dvui/navigation.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-dvui-ui",
+    "kit-core-color",
+    "kit-core-tokens",
+    "card",
+    "kit-separator",
+    "aspect-ratio",
+    "collapsible",
+    "tabs",
+    "breadcrumb",
+    "pagination",
+    "sidebar",
+    "resizable",
+    "carousel",
+    "direction",
+    "menubar",
+    "navigation-menu",
+    "kit-primitive-menu",
+    "kit-dvui-actions"
+  ],
+  "usage": "const navigation = @import(\"components/kit/dvui/navigation.zig\"); // needs the app's dvui module"
+}
