@@ -3,7 +3,7 @@
   "id": "context-menu",
   "name": "Context Menu",
   "category": "Overlays",
-  "description": "Context Menu (components.overlays.context_menu)",
+  "description": "Context Menu — right-click / Shift+F10 / Menu-key menu at the pointer; clamps into the",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

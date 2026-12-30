@@ -3,7 +3,7 @@
   "id": "tabs",
   "name": "Tabs",
   "category": "Navigation",
-  "description": "Tabs (components.navigation.tabs)",
+  "description": "Tabs — tab list with automatic or manual activation, disabled tabs, orientation and",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

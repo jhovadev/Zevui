@@ -3,7 +3,7 @@
   "id": "menubar",
   "name": "Menubar",
   "category": "Navigation",
-  "description": "Menubar (components.navigation.menubar)",
+  "description": "Menubar — horizontal row of menus (File, Edit…). Left/Right move between menus while open;",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

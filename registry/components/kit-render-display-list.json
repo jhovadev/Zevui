@@ -3,7 +3,7 @@
   "id": "kit-render-display-list",
   "name": "Kit Display List",
   "category": "Kit Render",
-  "description": "Display List (render.display_list)",
+  "description": "Display list — backend-neutral draw commands produced by component painters.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

@@ -16,6 +16,7 @@
   ],
   "registryDependencies": [
     "kit-dvui-ui",
+    "kit-dvui-el",
     "kit-dvui-actions",
     "kit-dvui-inputs",
     "kit-dvui-data",

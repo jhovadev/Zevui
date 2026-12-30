@@ -3,7 +3,7 @@
   "id": "inline-citation",
   "name": "Inline Citation",
   "category": "AI Elements",
-  "description": "Inline Citation (components.ai.inline_citation)",
+  "description": "Inline Citation — numbered citation pill inside text; hover card with a pager over the",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -44,13 +44,19 @@ set positional-arguments := true
 @check:
     just zig-preflight
     just registry-check
+    python3 tools/sync_skills.py --check
+    cd framework && zig build fmt-check && zig build test gallery-contract && zig build test gallery-contract -Denable_zstack=false -Denable_zlucide=false
     python3 scripts/check_layout.py
     python3 -m unittest discover -s tests -v
     zig build test -Doptimize=ReleaseSafe
 
-# Format Zig sources. Changes files, so review git diff afterward.
+# Format framework + examples (zig fmt via the framework build step)
 @fmt:
-    zig fmt build.zig framework examples
+    cd framework && zig build fmt
+
+# Fail if any Zig file is not zig-fmt clean
+@fmt-check:
+    cd framework && zig build fmt-check
 
 # Compile the native SDL3 app into zig-out/bin.
 @build:
@@ -300,7 +306,7 @@ set positional-arguments := true
     python3 tools/kit_registry.py check
     python3 tools/components.py verify
     cd framework && zig build test -Doptimize=ReleaseSafe
-    zig test --dep zevui --dep dvui -Mroot=examples/ui-kit-gallery/contract_test.zig --dep dvui -Mzevui=framework/src/root.zig -Mdvui=framework/testing/dvui_contract/dvui.zig
+    cd framework && zig build gallery-contract
     zig test --dep zevui_ui_kit -Mroot=examples/ui-kit/compose.zig -Mzevui_ui_kit=framework/src/ui/kit/kit.zig
     python3 tools/kit_docs.py --check
     python3 -m unittest tests.test_ui_kit -v
@@ -321,3 +327,82 @@ set positional-arguments := true
 @ui-kit-gallery:
     just zig-preflight
     zig build ui-kit-gallery -Doptimize=ReleaseFast
+
+# --- UI kit: ZStack (../zstack) + ZLucide (../zlucide) ---------------------------------
+# Default build/test enable both adapters; `*-min` proves the dependency-free build.
+
+# Framework tests: core, DVUI contract, kit, ZStack + ZLucide adapters.
+@kit-test:
+    cd framework && zig build test --summary all
+
+# Minimal build: no ZStack, no ZLucide (text icon fallbacks).
+@build-min:
+    cd framework && zig build test --summary all -Denable_zstack=false -Denable_zlucide=false
+
+# Adapter matrix (each flag on/off) — all must pass.
+@adapters:
+    cd framework && zig build adapters --summary all
+    cd framework && zig build adapters --summary all -Denable_zstack=false
+    cd framework && zig build adapters --summary all -Denable_zlucide=false
+    cd framework && zig build adapters --summary all -Denable_zstack=false -Denable_zlucide=false
+
+# Headless gallery + workbench render against the DVUI contract (no SDL needed).
+@gallery-check:
+    cd framework && zig build gallery-contract --summary all
+
+# Run the native gallery / workbench (needs DVUI + SDL3).
+@gallery:
+    zig build ui-kit-gallery
+
+# Binary-size probe for -Denable_zlucide=true|false (ReleaseSmall).
+@size:
+    cd framework && zig build size-probe -Doptimize=ReleaseSmall -Denable_zlucide=true && ls -l zig-out/bin/kit-size-probe
+    cd framework && zig build size-probe -Doptimize=ReleaseSmall -Denable_zlucide=false && ls -l zig-out/bin/kit-size-probe
+
+# Per-component install isolation through the native CLI (report -> zig-out/).
+@isolation:
+    cd packages/zevui-cli && zig build
+    python3 tools/kit_isolation.py --cli packages/zevui-cli/zig-out/bin/zevui
+
+# Regenerate kit manifests, the single CLI bundle and the web catalog.
+@sync-registry:
+    python3 tools/kit_gen_root.py
+    python3 tools/kit_registry.py generate
+    node packages/zevui-cli/scripts/build-registry.mjs
+    python3 tools/components.py verify
+
+# Canonical SKILL.md -> .agents symlink + npm copy.
+@sync-skills:
+    python3 tools/sync_skills.py --write
+
+# Regenerate docs/ui-kit from sources.
+@docs:
+    python3 tools/kit_docs.py
+
+# Evidence-first dedup of stale copies (dry run; pass --apply to execute).
+@cleanup *args:
+    bash tools/repo_cleanup.sh {{args}}
+
+# --- Developer experience -------------------------------------------------------------
+# Inner loop: recompile every test/example on save (Zig's --watch), without running them
+@dev:
+    cd framework && zig build check --watch -fincremental --summary new
+
+# Fast inner loop: only the dependency-free core (tokens, sx, icons, models); `just test-fast sx`
+@test-fast *filter:
+    cd framework && zig build test-core {{ if filter != "" { "-Dtest-filter=" + filter } else { "" } }} --summary all
+
+# Run one test by name substring across every suite: `just test-one "counter"`
+@test-one name:
+    cd framework && zig build test -Dtest-filter="$1" --summary all
+
+# GPUI-style `el` layer: headless contract tests, then the native counter window
+@el:
+    cd framework && zig build el-contract --summary all
+
+@el-run:
+    zig build el-counter
+
+# Print the cold/edit/warm timings of the main build steps
+@bench-build:
+    python3 tools/bench_build.py

@@ -3,7 +3,7 @@
   "id": "message-scroller",
   "name": "Message Scroller",
   "category": "Data Display",
-  "description": "Message Scroller (components.data_display.message_scroller)",
+  "description": "Message Scroller — variable-height virtualized message list with stick-to-bottom,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "kit-primitive-tree",
   "name": "Kit Tree",
   "category": "Kit Primitives",
-  "description": "Tree (primitives.tree)",
+  "description": "Flat pre-order tree with expansion state (File Tree, Sidebar groups, nested menus).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

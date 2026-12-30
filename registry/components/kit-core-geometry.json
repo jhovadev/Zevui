@@ -3,7 +3,7 @@
   "id": "kit-core-geometry",
   "name": "Kit Geometry",
   "category": "Kit Core",
-  "description": "Geometry (core.geometry)",
+  "description": "Pure geometry used by component models (placement, aspect ratio, hit testing).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

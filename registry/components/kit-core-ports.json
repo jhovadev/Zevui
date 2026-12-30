@@ -3,7 +3,7 @@
   "id": "kit-core-ports",
   "name": "Kit Ports",
   "category": "Kit Core",
-  "description": "Ports (core.ports)",
+  "description": "Ports: the only external capabilities component models need. Adapters provide them.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

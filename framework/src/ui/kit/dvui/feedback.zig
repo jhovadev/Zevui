@@ -42,7 +42,7 @@ pub fn alert(src: Src, t: *const Tokens, id: usize, state: *alert_m.State, o: al
         ui.text(@src(), t, 0, title, if (o.variant == .default) t.colors.foreground else p.text, .body, false);
         if (body.len > 0) ui.muted(@src(), t, 1, body, false);
     }
-    if (o.dismissible and ui.ghost(@src(), t, 2, "x", t.colors.muted_foreground, true)) state.dismiss(o);
+    if (o.dismissible and ui.iconButton(@src(), t, 2, .x, "Dismiss", t.colors.muted_foreground, true)) state.dismiss(o);
     return !state.dismissed;
 }
 
@@ -72,7 +72,7 @@ pub fn toaster(src: Src, t: *const Tokens, id: usize, s: anytype, now_ms: u64) ?
         if (toast.action) |a| if (actions.button(@src(), t, 3, a, .{ .variant = .outline, .size = .sm }, true)) {
             acted = toast.id;
         };
-        if (ui.ghost(@src(), t, 4, "x", t.colors.muted_foreground, true)) dismiss = toast.id;
+        if (ui.iconButton(@src(), t, 4, .x, "Dismiss notification", t.colors.muted_foreground, true)) dismiss = toast.id;
     }
     if (dismiss) |d| _ = s.dismiss(d);
     ui.refresh(); // keep frames coming so timers expire

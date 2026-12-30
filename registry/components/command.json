@@ -3,7 +3,7 @@
   "id": "command",
   "name": "Command",
   "category": "Navigation",
-  "description": "Command (components.navigation.command)",
+  "description": "Command — command palette: fuzzy-ranked items across groups, keyboard navigation,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

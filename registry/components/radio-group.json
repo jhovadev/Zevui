@@ -3,7 +3,7 @@
   "id": "radio-group",
   "name": "Radio Group",
   "category": "Forms",
-  "description": "Radio Group (components.forms.radio_group)",
+  "description": "Radio Group — single choice; arrow keys move AND select (WAI-ARIA), skipping disabled.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

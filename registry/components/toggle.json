@@ -3,7 +3,7 @@
   "id": "toggle",
   "name": "Toggle",
   "category": "Actions",
-  "description": "Toggle (components.actions.toggle)",
+  "description": "Toggle — two-state pressed button (e.g. Bold). Variants: default (ghost), outline.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

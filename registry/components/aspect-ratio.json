@@ -3,7 +3,7 @@
   "id": "aspect-ratio",
   "name": "Aspect Ratio",
   "category": "Layout",
-  "description": "Aspect Ratio (components.layout.aspect_ratio)",
+  "description": "Aspect Ratio — computes a content rect of a fixed ratio inside available space.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

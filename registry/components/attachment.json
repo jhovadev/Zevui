@@ -3,7 +3,7 @@
   "id": "attachment",
   "name": "Attachment",
   "category": "Data Display",
-  "description": "Attachment (components.data_display.attachment)",
+  "description": "Attachment — file chip: kind detection, size label, upload progress/error, removal.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

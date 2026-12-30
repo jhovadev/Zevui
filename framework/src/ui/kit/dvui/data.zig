@@ -259,9 +259,12 @@ pub fn dataTable(src: Src, t: *const Tokens, id: usize, dt: anytype, gpa: std.me
             const h = g.colHeader(.{ .col = vc }, ui.opts(t, 0, .{ .fill = t.colors.muted, .border = t.colors.border, .bw = .{ .b = 1 }, .pad = ui.Pad.xy(8, 5) }));
             defer h.deinit();
             var lb: [64]u8 = undefined;
-            const arrow: []const u8 = if (dt.sortDir(@intCast(ci))) |d| (if (d == .asc) "  ^" else "  v") else "";
+            const sort_icon: ?ui.IconId = if (dt.sortDir(@intCast(ci))) |d| (if (d == .asc) .arrow_up else .arrow_down) else null;
             if (cdef.sortable) {
-                if (ui.ghost(@src(), t, ci, ui.fmt(&lb, "{s}{s}", .{ cdef.header, arrow }), t.colors.foreground, false)) try dt.toggleSort(gpa, @intCast(ci), false);
+                var hr = ui.row(@src(), t, ci, .{ .pad = .{} });
+                defer hr.deinit();
+                if (ui.ghost(@src(), t, 0, ui.fmt(&lb, "{s}", .{cdef.header}), t.colors.foreground, true)) try dt.toggleSort(gpa, @intCast(ci), false);
+                if (sort_icon) |si| ui.icon(@src(), t, 1, si, .xs, t.colors.muted_foreground, true) else ui.gap(@src(), t, 1, 12, 12);
             } else ui.text(@src(), t, ci, cdef.header, t.colors.muted_foreground, .body, false);
             vc += 1;
         }
@@ -312,14 +315,14 @@ pub fn calendar(src: Src, t: *const Tokens, id: usize, s: *cal_m.State, o: cal_m
     {
         var h = ui.row(@src(), t, 0, .{ .expand = .horizontal });
         defer h.deinit();
-        if (ui.ghost(@src(), t, 0, "<<", t.colors.muted_foreground, true)) s.month = s.month.addMonths(-12);
-        if (ui.ghost(@src(), t, 1, "<", t.colors.foreground, true)) s.prevMonth();
+        if (ui.iconButton(@src(), t, 0, .chevrons_left, "Previous year", t.colors.muted_foreground, true)) s.month = s.month.addMonths(-12);
+        if (ui.iconButton(@src(), t, 1, .chevron_left, "Previous month", t.colors.foreground, true)) s.prevMonth();
         ui.spacer(@src(), t, 2, .horizontal);
         var mb: [32]u8 = undefined;
         ui.text(@src(), t, 3, ui.fmt(&mb, "{s} {d}", .{ month_names[s.month.month - 1], s.month.year }), t.colors.foreground, .heading, true);
         ui.spacer(@src(), t, 4, .horizontal);
-        if (ui.ghost(@src(), t, 5, ">", t.colors.foreground, true)) s.nextMonth();
-        if (ui.ghost(@src(), t, 6, ">>", t.colors.muted_foreground, true)) s.month = s.month.addMonths(12);
+        if (ui.iconButton(@src(), t, 5, .chevron_right, "Next month", t.colors.foreground, true)) s.nextMonth();
+        if (ui.iconButton(@src(), t, 6, .chevrons_right, "Next year", t.colors.muted_foreground, true)) s.month = s.month.addMonths(12);
     }
     const cell_w: f32 = if (t.appearance.density == .compact) 24 else 30;
     {
@@ -512,7 +515,7 @@ pub fn fileTree(src: Src, t: *const Tokens, id: usize, f: *tree_m.FileTree) ?usi
         ui.gap(@src(), t, 90, 4, 1);
         const icon = f.icon(i);
         const branch = n.branch;
-        ui.text(@src(), t, 91, if (!branch) " " else if (f.t.isExpanded(i)) "v" else ">", t.colors.muted_foreground, .body, true);
+        if (branch) ui.icon(@src(), t, 91, if (f.t.isExpanded(i)) .chevron_down else .chevron_right, .xs, t.colors.muted_foreground, true) else ui.gap(@src(), t, 91, 12, 12);
         ui.rect(@src(), t, 92, .{ .fill = fileIconColor(t, icon), .radius = if (branch) 2 else 1, .min_w = if (branch) 12 else 9, .min_h = if (branch) 9 else 11, .in_row = true, .margin = ui.Pad.xy(4, 0) });
         const change: tree_m.Change = if (i < f.changes.len) f.changes[i] else .none;
         const fg = switch (change) {
@@ -574,7 +577,7 @@ pub fn attachment(src: Src, t: *const Tokens, id: usize, a: att_m.Attachment, re
             .failed => |msg| ui.text(@src(), t, 3, msg, t.colors.@"error", .body, false),
         }
     }
-    if (removable and a.removable()) return ui.ghost(@src(), t, 2, "x", t.colors.muted_foreground, true);
+    if (removable and a.removable()) return ui.iconButton(@src(), t, 2, .x, "Remove attachment", t.colors.muted_foreground, true);
     return false;
 }
 /// Highlights `ranges` of `text` (search hits, citations); `active` gets the solid tone.
@@ -615,7 +618,7 @@ pub fn trace(src: Src, t: *const Tokens, id: usize, spans: []const trace_m.Span,
             defer name.deinit();
             const has_kids = si + 1 < spans.len and spans[si + 1].depth > s.depth;
             if (has_kids) {
-                if (ui.ghost(@src(), t, 0, if (collapsed[si]) ">" else "v", t.colors.muted_foreground, true)) {
+                if (ui.chevron(@src(), t, 0, !collapsed[si], "Toggle section")) {
                     collapsed[si] = !collapsed[si];
                     changed = true;
                 }

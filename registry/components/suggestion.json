@@ -3,7 +3,7 @@
   "id": "suggestion",
   "name": "Suggestion",
   "category": "AI Elements",
-  "description": "Suggestion (components.ai.suggestion)",
+  "description": "Suggestion — row of prompt chips; clicking fills/sends; horizontal overflow scrolls;",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

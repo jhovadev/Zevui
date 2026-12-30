@@ -10,7 +10,7 @@ class ComponentsF9Tests(unittest.TestCase):
     def test_standard_shadcn_index_separated_from_zig_bundle(self):
         cli = ROOT / 'packages/zevui-cli'
         index = json.loads((cli / 'registry.json').read_text())
-        bundle = json.loads((cli / 'registry-bundle.json').read_text())
+        bundle = json.loads((cli / 'src/registry-bundle.json').read_text())
         self.assertEqual(index['name'], 'zevui')
         self.assertEqual(len(index['items']), len(list((ROOT / 'registry/components').glob('*.json'))))
         self.assertTrue({'action', 'calendar', 'checkbox', 'heatmap', 'input', 'progress', 'separator', 'tokens'} <= {i['name'] for i in index['items']})
@@ -40,6 +40,7 @@ class ComponentsF9Tests(unittest.TestCase):
         paths = [ROOT / 'skills/zevui-components/SKILL.md', ROOT / '.agents/skills/zevui-components/SKILL.md', ROOT / 'packages/zevui-cli/SKILL.md']
         content = paths[0].read_bytes()
         for path in paths: self.assertEqual(path.read_bytes(), content)
+        self.assertTrue(paths[1].is_symlink(), '.agents copy is a symlink to skills/ (python3 tools/sync_skills.py --write)')
         for term in ['name: zevui-components', 'Zig 0.17.1', 'Agent Skill', 'SHA-256', 'dry-run', 'Calendar', 'Heatmap']:
             self.assertIn(term, content.decode())
 
@@ -65,8 +66,8 @@ class ComponentsF9Tests(unittest.TestCase):
         main = (cli / 'src/main.zig').read_text()
         self.assertIn('@embedFile("registry-bundle.json")', main)
         self.assertNotIn('@embedFile("../registry-bundle.json")', main)
-        self.assertEqual((cli / 'src/registry-bundle.json').read_bytes(),
-                         (cli / 'registry-bundle.json').read_bytes())
+        self.assertTrue((cli / 'src/registry-bundle.json').is_file())
+        self.assertFalse((cli / 'registry-bundle.json').exists(), 'single canonical bundle lives in src/')
         generator = (cli / 'scripts/build-registry.mjs').read_text()
         self.assertIn('embeddedTarget', generator)
         self.assertIn('await writeFile(embeddedTarget, out)', generator)
@@ -77,7 +78,7 @@ class ComponentsF9Tests(unittest.TestCase):
         self.assertTrue((cli / 'build.zig.zon').is_file())
         p = json.loads((cli / 'package.json').read_text())
         self.assertIn('src/', p['files'])
-        self.assertIn('registry-bundle.json', p['files'])
+        self.assertNotIn('registry-bundle.json', p['files'])  # shipped inside src/
         self.assertTrue((cli / p['bin']['zevui']).is_file())
 
 if __name__ == '__main__': unittest.main()

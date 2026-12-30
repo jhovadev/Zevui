@@ -3,7 +3,7 @@
   "id": "pagination",
   "name": "Pagination",
   "category": "Navigation",
-  "description": "Pagination (components.navigation.pagination)",
+  "description": "Pagination — page state + compact page list with ellipses (\"1 … 4 5 6 … 20\").",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "kit-primitive-modal",
   "name": "Kit Modal",
   "category": "Kit Primitives",
-  "description": "Modal (primitives.modal)",
+  "description": "Modal lifecycle + dismiss policy + focus trap (Dialog, Alert Dialog, Sheet, Drawer, Command dialog).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

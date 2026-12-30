@@ -3,7 +3,7 @@
   "id": "resizable",
   "name": "Resizable",
   "category": "Layout",
-  "description": "Resizable (components.layout.resizable)",
+  "description": "Resizable — panel group with draggable handles and min/max constraints (percentages).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

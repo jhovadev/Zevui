@@ -28,10 +28,8 @@ for (const filename of manifestNames) {
 if (!items.length) throw Error('Empty components registry');
 const out = JSON.stringify({ $schema: 'https://ui.shadcn.com/schema/registry.json', name: 'zevui',
   homepage: 'https://zevui-initializr.vercel.app/components', items }, null, 2) + '\n';
-const target = resolve(import.meta.dirname, '../registry-bundle.json');
-// Zig 0.17.x @embedFile is restricted to the module root (src/).
-// Keep a byte-identical generated mirror so both `zig run src/main.zig`
-// and `zig build` embed the same offline verified sources.
+// Single canonical bundle: embedded by src/main.zig and shipped via package.json `files: ["src/"]`.
+// Zig 0.17.x @embedFile is restricted to the module root (src/), hence src/ not a root-level file.
 const embeddedTarget = resolve(import.meta.dirname, '../src/registry-bundle.json');
 const indexPath = resolve(import.meta.dirname, '../registry.json');
 const index = JSON.stringify({
@@ -43,14 +41,12 @@ const index = JSON.stringify({
   })),
 }, null, 2) + '\n';
 if (process.argv.includes('--check')) {
-  if (await readFile(target, 'utf8').catch(() => '') !== out ||
-      await readFile(embeddedTarget, 'utf8').catch(() => '') !== out ||
+  if (await readFile(embeddedTarget, 'utf8').catch(() => '') !== out ||
       await readFile(indexPath, 'utf8').catch(() => '') !== index) {
     throw Error('CLI registry is stale: run node scripts/build-registry.mjs');
   }
   console.log(`Verified ${items.length} CLI items against Zig sources`);
 } else {
-  await writeFile(target, out);
   await writeFile(embeddedTarget, out);
   await writeFile(indexPath, index);
   console.log(`Generated ${items.length} CLI items: index + embedded bundle`);

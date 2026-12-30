@@ -3,7 +3,7 @@
   "id": "context",
   "name": "Context",
   "category": "AI Elements",
-  "description": "Context (components.ai.context)",
+  "description": "Context — model context-window usage meter: used/max tokens, breakdown (input, output,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

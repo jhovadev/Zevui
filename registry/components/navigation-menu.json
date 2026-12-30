@@ -3,7 +3,7 @@
   "id": "navigation-menu",
   "name": "Navigation Menu",
   "category": "Navigation",
-  "description": "Navigation Menu (components.navigation.navigation_menu)",
+  "description": "Navigation Menu — top-level site/app navigation with hover-intent flyout panels,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

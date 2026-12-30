@@ -3,7 +3,7 @@
   "id": "checkpoint",
   "name": "Checkpoint",
   "category": "AI Elements",
-  "description": "Checkpoint (components.ai.checkpoint)",
+  "description": "Checkpoint — restorable markers in a conversation/agent run; restore truncates via the",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

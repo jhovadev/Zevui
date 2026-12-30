@@ -3,7 +3,7 @@
   "id": "kit-primitive-disclosure",
   "name": "Kit Disclosure",
   "category": "Kit Primitives",
-  "description": "Disclosure (primitives.disclosure)",
+  "description": "Open/closed state with an animated progress value (Collapsible, Accordion item, Reasoning…).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

@@ -4,6 +4,9 @@
     .version = "0.1.0",
     .fingerprint = 0x4fe248ef6dc0a14b,
     .minimum_zig_version = "0.17.1",
-    .dependencies = .{},
+    .dependencies = .{
+        // Sibling checkout (../zlucide next to the zevui repo); fetched only with -Denable_zlucide=true.
+        .zlucide = .{ .path = "../../zlucide", .lazy = true },
+    },
     .paths = .{ "build.zig", "build.zig.zon", "src", "README.md", "LICENSE" },
 }

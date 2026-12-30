@@ -3,7 +3,7 @@
   "id": "dialog",
   "name": "Dialog",
   "category": "Overlays",
-  "description": "Dialog (components.overlays.dialog)",
+  "description": "Dialog — modal window: overlay, centered content with max width, header/body/footer",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

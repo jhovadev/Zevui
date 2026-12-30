@@ -11,6 +11,8 @@ pub const tokens = @import("core/tokens.zig");
 pub const Tokens = tokens.Tokens;
 pub const style = @import("core/style.zig");
 pub const motion = @import("core/motion.zig");
+pub const icon = @import("core/icon.zig");
+pub const IconId = icon.IconId;
 pub const ports = @import("core/ports.zig");
 pub const enums = @import("core/enums.zig");
 
@@ -142,6 +144,7 @@ test {
     _ = tokens;
     _ = style;
     _ = motion;
+    _ = icon;
     _ = enums;
     _ = render.display_list;
     _ = render.svg;

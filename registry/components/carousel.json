@@ -3,7 +3,7 @@
   "id": "carousel",
   "name": "Carousel",
   "category": "Layout",
-  "description": "Carousel (components.layout.carousel)",
+  "description": "Carousel — paged slides with loop, slides-per-view, drag/swipe threshold and autoplay.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

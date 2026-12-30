@@ -3,7 +3,7 @@
   "id": "trace",
   "name": "Trace",
   "category": "Data Display",
-  "description": "Trace (components.data_display.trace)",
+  "description": "Trace — span waterfall (OpenTelemetry-like): bounds, bar geometry, depth, collapse, slowest span.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

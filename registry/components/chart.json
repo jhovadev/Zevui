@@ -3,7 +3,7 @@
   "id": "chart",
   "name": "Chart",
   "category": "Data Display",
-  "description": "Chart (components.data_display.chart)",
+  "description": "Chart — data model + native geometry for bar, line, area and pie/donut charts.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

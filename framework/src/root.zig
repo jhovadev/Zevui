@@ -27,3 +27,23 @@ pub const ui = struct {
     /// DVUI adapters for the kit. Importing them requires the consumer's `dvui` module.
     pub const kit_dvui = @import("ui/kit/dvui/root.zig");
 };
+
+const kit_options = @import("zevui_kit_options");
+
+/// Optional adapters, compiled only when their build flag is on
+/// (`-Denable_zstack`, `-Denable_zlucide`; both default to true).
+pub const adapters = struct {
+    pub const zstack = if (kit_options.enable_zstack) @import("ui/kit/adapters/zstack/root.zig") else struct {};
+    pub const zlucide = if (kit_options.enable_zlucide) @import("ui/kit/adapters/zlucide/root.zig") else struct {};
+    pub const zlucide_browser = if (kit_options.enable_zlucide) @import("ui/kit/adapters/zlucide/browser.zig") else struct {};
+};
+pub const features = struct {
+    pub const zstack = kit_options.enable_zstack;
+    pub const zlucide = kit_options.enable_zlucide;
+    pub const zstack_data = kit_options.enable_zstack_data;
+};
+
+/// Icon provider for `Tokens.icons`: ZLucide TinyVG when linked, Latin-1 fallbacks otherwise.
+pub fn iconProvider() ui.kit.icon.Provider {
+    return if (kit_options.enable_zlucide) adapters.zlucide.provider else ui.kit.icon.Provider.none;
+}

@@ -3,7 +3,7 @@
   "id": "typography",
   "name": "Typography",
   "category": "Data Display",
-  "description": "Typography (components.data_display.typography)",
+  "description": "Typography — semantic text variants and a greedy word-wrapper parameterized by a measure fn",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

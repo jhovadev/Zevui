@@ -3,7 +3,7 @@
   "id": "badge",
   "name": "Badge",
   "category": "Data Display",
-  "description": "Badge (components.data_display.badge)",
+  "description": "Badge — small status label. Variants: default, secondary, destructive, outline + status tones.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

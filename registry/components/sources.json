@@ -3,7 +3,7 @@
   "id": "sources",
   "name": "Sources",
   "category": "AI Elements",
-  "description": "Sources (components.ai.sources)",
+  "description": "Sources — collapsible \"Used N sources\" list with favicon-host labels and dedupe.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

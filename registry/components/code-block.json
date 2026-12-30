@@ -3,7 +3,7 @@
   "id": "code-block",
   "name": "Code Block",
   "category": "Data Display",
-  "description": "Code Block (components.data_display.code_block)",
+  "description": "Code Block — line-numbered, lightweight syntax tokenizer (Zig, JSON, shell, generic C-like),",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

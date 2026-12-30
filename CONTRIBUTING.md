@@ -63,3 +63,59 @@ Generated-project compatibility sources remain frozen under `templates/compat/` 
 ### F4 addon registry workflow
 
 Edit `addons/<package>/addon.json` (or `registry/planned/<id>.json`), not the generated `registry/catalog.json`. Run `just registry-build`, `just registry-manifests-check`, `just addons-check`, then `just ecosystem-check`. Remote pins come only from `tools/pin_addon.py` invoking a real `zig fetch` against an immutable URL. See `docs/architecture/f4-addon-registry.md`.
+
+## UI kit: layout, boundaries and adding a component
+
+Workspace layout: `zevui/`, `zstack/` and `zlucide/` are sibling checkouts. Never copy ZStack or
+ZLucide into this repo (`.gitignore` blocks `/zstack/` and `/zlucide/`; `tests/test_kit_boundaries.py`
+fails if they appear).
+
+| Path | Rule |
+|---|---|
+| `framework/src/ui/kit/core` | tokens, color, geometry, motion, style, ports, icon port. `std` only. |
+| `kit/primitives`, `kit/components`, `kit/render` | pure Zig models; `std` + kit files only |
+| `kit/dvui` | the only kit files that import `dvui`; icons via `t.icons`, never `zlucide` |
+| `kit/adapters/zstack` | `zstack_*` + kit core/render; no `dvui` |
+| `kit/adapters/zlucide` | `zlucide` + kit core/render; only `browser.zig` may touch the full catalog |
+
+Redundancy rules: one canonical implementation per responsibility; one CLI bundle
+(`packages/zevui-cli/src/registry-bundle.json`); one `SKILL.md` (`skills/zevui-components/`,
+mirrored by `just sync-skills`); generated reports go to `zig-out/`. `just cleanup` (dry run)
+lists stale duplicates and only removes files proven identical.
+
+### Adding a component
+
+1. Model: `kit/components/<category>/<name>.zig` with a `//!` summary line (it becomes the
+   registry description), caller-owned `State`, a `spec()` that resolves all six states, and
+   tests using `std.testing.allocator`.
+2. Icons: use `IconId` (`kit/core/icon.zig`), never inline SVG or glyph strings. Add a new id
+   only if ZLucide has it (`lucide.icons.<snake_case>`); the ZLucide adapter test proves every
+   id resolves.
+3. Engines: if the component needs debounce, hotkeys, forms, virtualization, tables or charts,
+   go through `kit/adapters/zstack/*` and keep a zero-dependency path for
+   `-Denable_zstack=false`.
+4. DVUI: add the adapter in `kit/dvui/`. Icon-only buttons go through `ui.iconButton` with a label.
+5. Gallery: add a page or entry in `examples/ui-kit-gallery/` and run `just gallery-check`.
+6. Sync: `just sync-registry`, `just docs`, `just sync-skills`.
+
+### Verification checklist
+
+```sh
+just kit-test && just build-min && just adapters && just gallery-check
+python3 -m pytest tests/test_kit_boundaries.py tests/test_ui_kit.py tests/test_components_registry.py tests/test_components_f9.py tests/test_build_core.py
+python3 tools/kit_registry.py check && python3 tools/sync_skills.py --check
+just isolation     # native CLI installs each public component into an empty project
+```
+
+## Developer loop
+
+| Need | Command |
+|---|---|
+| Core only (tokens, `sx`, icons, models) | `just test-fast` / `just test-fast sx` |
+| One test anywhere | `just test-one "counter"` (`-Dtest-filter`) |
+| Compile everything, run nothing | `cd framework && zig build check` (shares cache with `test`) |
+| Recompile on save | `just dev` (`check --watch -fincremental`) |
+| Format / verify format | `just fmt` / `just fmt-check` |
+| Build timing budget | `just bench-build` |
+
+New views should prefer `el` + `cls` with theme roles over raw colors; see `docs/el.md`.

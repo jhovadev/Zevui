@@ -3,7 +3,7 @@
   "id": "switch",
   "name": "Switch",
   "category": "Forms",
-  "description": "Switch (components.forms.switch)",
+  "description": "Switch — on/off with animated thumb; geometry for track/thumb.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

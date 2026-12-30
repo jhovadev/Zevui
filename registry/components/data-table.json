@@ -3,7 +3,7 @@
   "id": "data-table",
   "name": "Data Table",
   "category": "Data Display",
-  "description": "Data Table (components.data_display.data_table)",
+  "description": "Data Table — headless table engine: multi-column stable sort, global + per-column filter,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "reasoning",
   "name": "Reasoning",
   "category": "AI Elements",
-  "description": "Reasoning (components.ai.reasoning)",
+  "description": "Reasoning — collapsible panel for an app-supplied, user-facing reasoning SUMMARY.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

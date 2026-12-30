@@ -3,7 +3,7 @@
   "id": "avatar",
   "name": "Avatar",
   "category": "Data Display",
-  "description": "Avatar (components.data_display.avatar)",
+  "description": "Avatar — image with fallback initials, deterministic color, status dot and group stacking.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

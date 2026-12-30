@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "kit-core-sx",
+  "name": "Kit Sx",
+  "category": "Kit Core",
+  "description": "`Sx` — GPUI/Tailwind-style style description for ZevUI elements.",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/core/sx.zig",
+      "target": "src/components/kit/core/sx.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-color",
+    "kit-core-tokens"
+  ],
+  "usage": "const sx = @import(\"components/kit/core/sx.zig\");"
+}

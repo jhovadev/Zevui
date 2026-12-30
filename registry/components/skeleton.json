@@ -3,7 +3,7 @@
   "id": "skeleton",
   "name": "Skeleton",
   "category": "Feedback",
-  "description": "Skeleton (components.feedback.skeleton)",
+  "description": "Skeleton — loading placeholders with a shimmer phase and text-line width variation.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

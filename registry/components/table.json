@@ -3,7 +3,7 @@
   "id": "table",
   "name": "Table",
   "category": "Data Display",
-  "description": "Table (components.data_display.table)",
+  "description": "Table — column sizing (fixed/auto/flex with min/max), alignment, striping and virtual rows.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

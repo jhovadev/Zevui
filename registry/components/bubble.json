@@ -3,7 +3,7 @@
   "id": "bubble",
   "name": "Bubble",
   "category": "Data Display",
-  "description": "Bubble (components.data_display.bubble)",
+  "description": "Bubble — chat bubble: alignment by side, grouping of consecutive messages, corner shaping.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

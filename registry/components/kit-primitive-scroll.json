@@ -3,7 +3,7 @@
   "id": "kit-primitive-scroll",
   "name": "Kit Scroll",
   "category": "Kit Primitives",
-  "description": "Scroll (primitives.scroll)",
+  "description": "Scroll model: clamping, stick-to-bottom (chat/terminal), virtualized row windows and",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

@@ -3,7 +3,7 @@
   "id": "sheet",
   "name": "Sheet",
   "category": "Overlays",
-  "description": "Sheet (components.overlays.sheet)",
+  "description": "Sheet — side panel (top/right/bottom/left) extending Dialog: slide animation, size.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "test-results",
   "name": "Test Results",
   "category": "AI Elements",
-  "description": "Test Results (components.ai.test_results)",
+  "description": "Test Results — suites/tests summary: counts by status, pass rate, duration, filter,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "native-select",
   "name": "Native Select",
   "category": "Forms",
-  "description": "Native Select (components.forms.native_select)",
+  "description": "Native Select — simple, platform-styled select (no search/popover). Optgroups and",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

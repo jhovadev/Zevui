@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "kit-core-icon",
+  "name": "Kit Icon",
+  "category": "Kit Core",
+  "description": "Abstract icon port: semantic icon ids, size/tone contract and accessibility rules.",
+  "status": "experimental",
+  "zig": "0.17.1",
+  "renderer": "Pure Zig (no DVUI)",
+  "source": "native-ui-kit",
+  "files": [
+    {
+      "source": "framework/src/ui/kit/core/icon.zig",
+      "target": "src/components/kit/core/icon.zig"
+    }
+  ],
+  "registryDependencies": [
+    "kit-core-color"
+  ],
+  "usage": "const icon = @import(\"components/kit/core/icon.zig\");"
+}

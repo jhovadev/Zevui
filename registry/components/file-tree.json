@@ -3,7 +3,7 @@
   "id": "file-tree",
   "name": "File Tree",
   "category": "AI Elements",
-  "description": "File Tree (components.ai.file_tree)",
+  "description": "File Tree — hierarchical file browser over the Tree primitive: icons by file kind,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

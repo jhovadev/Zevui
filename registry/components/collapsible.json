@@ -3,7 +3,7 @@
   "id": "collapsible",
   "name": "Collapsible",
   "category": "Layout",
-  "description": "Collapsible (components.layout.collapsible)",
+  "description": "Collapsible — single disclosure with trigger; thin semantic wrapper over Disclosure.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

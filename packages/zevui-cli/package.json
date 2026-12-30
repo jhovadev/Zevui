@@ -5,7 +5,7 @@
   "type": "module",
   "bin": { "zevui": "./bin/zevui.mjs" },
   "engines": { "node": ">=20" },
-  "files": ["bin/", "src/", "registry.json", "registry-bundle.json", "README.md", "LICENSE", "SKILL.md"],
+  "files": ["bin/", "src/", "registry.json", "README.md", "LICENSE", "SKILL.md"],
   "scripts": {
     "registry:build": "node scripts/build-registry.mjs",
     "registry:check": "node scripts/build-registry.mjs --check",

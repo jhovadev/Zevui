@@ -11,6 +11,7 @@ const actions = @import("actions.zig");
 
 pub const FieldOptions = struct {
     label: []const u8,
+    description: []const u8 = "",
     placeholder: []const u8 = "",
     password: bool = false,
     rules: []const field.Rule = &.{},

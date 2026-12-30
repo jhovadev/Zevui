@@ -3,7 +3,7 @@
   "id": "field",
   "name": "Field",
   "category": "Forms",
-  "description": "Field (components.forms.field)",
+  "description": "Field — label + control + description + error, with declarative validation rules and",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

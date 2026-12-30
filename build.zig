@@ -27,7 +27,16 @@ pub fn build(b: *std.Build) void {
     });
     // Public Zevui SDK module comes from a local path package in the monorepo.
     // Swap .path for a pinned .url/.hash when the SDK is published (F4/F5).
-    const sdk_dep = b.dependency("zevui", .{ .target = target, .optimize = optimize });
+    // UI-kit adapters: ZStack (../zstack) and ZLucide (../zlucide) stay external sibling repos.
+    const kit_features = zevui.kitFeatures(b, "../zstack");
+    const sdk_dep = b.dependency("zevui", .{
+        .target = target,
+        .optimize = optimize,
+        .enable_zstack = kit_features.enable_zstack,
+        .enable_zlucide = kit_features.enable_zlucide,
+        .enable_zstack_data = kit_features.enable_zstack_data,
+        .@"zstack-path" = kit_features.zstack_path,
+    });
     const kit = sdk_dep.module("zevui");
     // UI adapters must share the exact DVUI module used by the application.
     const dvui_dep = b.dependency("dvui", .{
@@ -60,4 +69,14 @@ pub fn build(b: *std.Build) void {
     gallery.executable.root_module.addImport("zevui", kit);
     b.step("ui-kit-gallery-build", "Compile the native UI kit gallery").dependOn(&gallery.executable.step);
     b.step("ui-kit-gallery", "Run the native UI kit gallery").dependOn(&b.addRunArtifact(gallery.executable).step);
+
+    const counter_config: zevui.Config = @import("examples/el-counter/zevui.zon");
+    const counter = zevui.addApp(b, counter_config, .{
+        .target = target, .optimize = optimize,
+        .root_source_file = "examples/el-counter/main.zig",
+        .portable_gui = portable, .install = false, .run_step = null,
+    });
+    counter.executable.root_module.addImport("zevui", kit);
+    b.step("el-counter-build", "Compile the GPUI-style `el` counter example").dependOn(&counter.executable.step);
+    b.step("el-counter", "Run the GPUI-style `el` counter example").dependOn(&b.addRunArtifact(counter.executable).step);
 }

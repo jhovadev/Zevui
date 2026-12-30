@@ -3,7 +3,7 @@
   "id": "alert",
   "name": "Alert",
   "category": "Feedback",
-  "description": "Alert (components.feedback.alert)",
+  "description": "Alert — inline callout with tone (default/info/success/warning/destructive), icon slot,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

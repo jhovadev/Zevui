@@ -3,7 +3,7 @@
   "id": "scroll-area",
   "name": "Scroll Area",
   "category": "Layout",
-  "description": "Scroll Area (components.layout.scroll_area)",
+  "description": "Scroll Area — custom-styled scrollbars over the Scroll model, both axes, with thumb dragging.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "terminal",
   "name": "Terminal",
   "category": "AI Elements",
-  "description": "Terminal (components.ai.terminal)",
+  "description": "Terminal — read-only output viewer (no command execution): ring buffer of lines,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

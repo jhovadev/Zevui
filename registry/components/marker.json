@@ -3,7 +3,7 @@
   "id": "marker",
   "name": "Marker",
   "category": "Data Display",
-  "description": "Marker (components.data_display.marker)",
+  "description": "Marker — text highlighting: merges overlapping marked ranges and finds query occurrences,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

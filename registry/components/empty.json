@@ -3,7 +3,7 @@
   "id": "empty",
   "name": "Empty",
   "category": "Data Display",
-  "description": "Empty (components.data_display.empty)",
+  "description": "Empty — empty-state block: media, title, description, primary/secondary actions; centered layout.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

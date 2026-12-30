@@ -17,7 +17,8 @@
   "registryDependencies": [
     "kit-core-color",
     "kit-core-tokens",
-    "kit-core-style"
+    "kit-core-style",
+    "kit-core-icon"
   ],
   "usage": "const ui = @import(\"components/kit/dvui/ui.zig\"); // needs the app's dvui module"
 }

@@ -3,7 +3,7 @@
   "id": "accordion",
   "name": "Accordion",
   "category": "Layout",
-  "description": "Accordion (components.layout.accordion)",
+  "description": "Accordion — vertically stacked disclosures. Single (optionally collapsible) or multiple mode.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "kit-checkbox",
   "name": "Checkbox",
   "category": "Forms",
-  "description": "Checkbox (components.forms.checkbox)",
+  "description": "Checkbox — tri-state (unchecked/checked/indeterminate) with parent/children aggregation.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

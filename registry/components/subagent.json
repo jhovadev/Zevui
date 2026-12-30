@@ -3,7 +3,7 @@
   "id": "subagent",
   "name": "Subagent",
   "category": "AI Elements",
-  "description": "Subagent (components.ai.subagent)",
+  "description": "Subagent — card for a delegated child agent: task, status, elapsed time, tool-call",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "kit-core-tokens",
   "name": "Kit Tokens",
   "category": "Kit Core",
-  "description": "Tokens (core.tokens)",
+  "description": "Semantic design tokens (shadcn/ui naming) + Zevui appearance (theme, accent, density).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",
@@ -16,6 +16,7 @@
   ],
   "registryDependencies": [
     "kit-core-color",
+    "kit-core-icon",
     "kit-core-enums"
   ],
   "usage": "const tokens = @import(\"components/kit/core/tokens.zig\");"

@@ -3,7 +3,7 @@
   "id": "kit-calendar",
   "name": "Calendar",
   "category": "Data Display",
-  "description": "Calendar (components.data_display.calendar)",
+  "description": "Calendar — month grid with single/range/multiple selection, min/max, disabled days,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "kit-core-motion",
   "name": "Kit Motion",
   "category": "Kit Core",
-  "description": "Motion (core.motion)",
+  "description": "Frame-rate independent tweening. Caller stores `Tween` and feeds elapsed microseconds",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

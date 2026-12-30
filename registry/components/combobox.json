@@ -3,7 +3,7 @@
   "id": "combobox",
   "name": "Combobox",
   "category": "Forms",
-  "description": "Combobox (components.forms.combobox)",
+  "description": "Combobox — searchable select: text query + fuzzy filtering + listbox navigation,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

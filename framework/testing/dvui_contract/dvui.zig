@@ -61,14 +61,17 @@ pub const Options = struct {
     margin: ?Rect = null,
     min_size_content: ?Size = null,
     expand: ?enum { none, horizontal, vertical, both } = null,
+    gravity_x: ?f32 = null,
     gravity_y: ?f32 = null,
+    color_fill_hover: ?ColorOrGradient = null,
+    color_fill_press: ?ColorOrGradient = null,
     font: ?Font = null,
     label: ?struct { text: []const u8 } = null,
 };
 
 // ---------------------------------------------------------------- contract checker
 pub const contract = struct {
-    pub const Report = struct { widgets: usize = 0, duplicate_ids: usize = 0, gravity_in_vertical: usize = 0, non_latin1_glyphs: usize = 0, unbalanced: bool = false, first_problem: [160]u8 = @splat(0) };
+    pub const Report = struct { widgets: usize = 0, duplicate_ids: usize = 0, gravity_in_vertical: usize = 0, non_latin1_glyphs: usize = 0, icons: usize = 0, invalid_tvg: usize = 0, unlabeled_icon_buttons: usize = 0, unbalanced: bool = false, first_problem: [160]u8 = @splat(0) };
     const cap = 1 << 14;
     var ids: [cap]u64 = @splat(0);
     var stack: [64]Frame = undefined;
@@ -126,6 +129,13 @@ pub const contract = struct {
     }
     fn pop() void {
         if (depth > 1) depth -= 1;
+    }
+    fn tinyvg(src: std.builtin.SourceLocation, bytes: []const u8) void {
+        rep.icons += 1;
+        if (bytes.len < 8 or bytes[0] != 0x72 or bytes[1] != 0x56 or bytes[2] != 1) {
+            rep.invalid_tvg += 1;
+            note("invalid TinyVG at {s}:{d}", .{ src.file, src.line });
+        }
     }
     fn glyphs(src: std.builtin.SourceLocation, text: []const u8) void {
         var it = (std.unicode.Utf8View.init(text) catch {
@@ -211,12 +221,23 @@ pub fn textEntry(src: std.builtin.SourceLocation, init: TextEntryInit, o: Option
     };
     return &entry_storage;
 }
-pub const IconRenderOptions = struct { fill_color: ?ColorOrGradient = null, stroke_color: ?ColorOrGradient = null };
-pub fn buttonIcon(src: std.builtin.SourceLocation, _: []const u8, _: []const u8, _: struct {}, _: IconRenderOptions, o: Options) bool {
+pub const IconRenderOptions = struct { fill_color: ?ColorOrGradient = null, stroke_color: ?ColorOrGradient = null, stroke_width: ?f32 = null };
+pub fn buttonIcon(src: std.builtin.SourceLocation, name: []const u8, tvg_bytes: []const u8, _: struct {}, _: IconRenderOptions, o: Options) bool {
     _ = contract.register(src, o);
-    return false;
+    contract.tinyvg(src, tvg_bytes);
+    const has_label = if (o.label) |l| std.mem.trim(u8, l.text, " ").len > 0 else std.mem.trim(u8, name, " ").len > 0;
+    if (!has_label) {
+        contract.rep.unlabeled_icon_buttons += 1;
+        contract.note("icon button without accessible label at {s}:{d}", .{ src.file, src.line });
+    }
+    defer contract.buttons += 1;
+    return if (contract.click_index) |k| k == contract.buttons else false;
 }
-pub fn tooltip(src: std.builtin.SourceLocation, _: struct { active_rect: Rect, delay: u32 = 0 }, comptime fmt: []const u8, args: anytype, o: Options) void {
+pub fn icon(src: std.builtin.SourceLocation, _: []const u8, tvg_bytes: []const u8, _: IconRenderOptions, o: Options) void {
+    _ = contract.register(src, o);
+    contract.tinyvg(src, tvg_bytes);
+}
+pub fn tooltip(src: std.builtin.SourceLocation, _: struct { active_rect: Rect, delay: ?i32 = null }, comptime fmt: []const u8, args: anytype, o: Options) void {
     _ = contract.register(src, o);
     var buf: [512]u8 = undefined;
     contract.glyphs(src, std.fmt.bufPrint(&buf, fmt, args) catch buf[0..0]);

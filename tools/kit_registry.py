@@ -22,6 +22,15 @@ CATEGORY = {"actions": "Actions", "layout": "Layout", "data_display": "Data Disp
             "ai": "AI Elements"}
 AI_SHARED = {"message"}
 TITLE = {"otp": "OTP", "ui": "UI", "svg": "SVG", "dvui": "DVUI"}
+# Internal framework layers: installable only as dependency-closure units of public components.
+INTERNAL_PREFIXES = ("kit-core-", "kit-primitive-", "kit-render-", "kit-dvui-")
+# adapters/ bridge external sibling repos (../zstack, ../zlucide); they are linked by build
+# flags, never copied into user projects by the CLI.
+EXCLUDED_DIRS = {"adapters"}
+
+def is_internal(cid: str) -> bool:
+    return cid.startswith(INTERNAL_PREFIXES)
+
 IMPORT = re.compile(r'@import\("([^"]+\.zig)"\)')
 
 
@@ -32,7 +41,7 @@ def title(stem: str) -> str:
 def item_id(rel: str) -> str | None:
     parts = rel.split("/")
     stem = Path(rel).stem.replace("_", "-")
-    if rel == "kit.zig":
+    if rel == "kit.zig" or parts[0] in EXCLUDED_DIRS:
         return None
     if parts[0] == "components":
         return f"kit-{stem}" if stem in LEGACY else stem
@@ -124,7 +133,8 @@ def main(argv: list[str]) -> int:
     if stale or orphans:
         print(f"Kit manifests stale: {stale[:8]} orphans: {orphans[:8]} — run python3 tools/kit_registry.py generate", file=sys.stderr)
         return 1
-    print(f"Verified {len(items)} generated kit manifests")
+    public = sum(1 for c in items if not is_internal(c))
+    print(f"Verified {len(items)} generated kit manifests ({public} public components, {len(items) - public} internal layers)")
     return 0
 
 

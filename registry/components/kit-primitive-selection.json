@@ -3,7 +3,7 @@
   "id": "kit-primitive-selection",
   "name": "Kit Selection",
   "category": "Kit Primitives",
-  "description": "Selection (primitives.selection)",
+  "description": "Index-based selection with anchor (shift-range) semantics. Allocation is explicit.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

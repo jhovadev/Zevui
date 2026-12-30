@@ -12,10 +12,13 @@ const ui = ad.ui;
 const Tokens = kit.Tokens;
 const Color = kit.Color;
 
-pub const Category = enum { overview, actions, forms, data, calendar, layout, overlays, feedback, ai };
-const cat_titles = [_][]const u8{ "Overview", "Actions", "Forms & Inputs", "Data Table & Charts", "Calendar & Date", "Layout & Navigation", "Overlays & Menus", "Feedback", "AI Elements" };
+const wbm = @import("workbench.zig");
+const wbv = @import("workbench_view.zig");
+
+pub const Category = enum { overview, actions, forms, data, calendar, layout, overlays, feedback, ai, workbench };
+const cat_titles = [_][]const u8{ "Overview", "Actions", "Forms & Inputs", "Data Table & Charts", "Calendar & Date", "Layout & Navigation", "Overlays & Menus", "Feedback", "AI Elements", "Workbench" };
 /// Number of pages per category (each page fits a 1120x760 window without scrolling).
-const cat_pages = [_]u8{ 1, 1, 3, 4, 1, 3, 3, 2, 5 };
+const cat_pages = [_]u8{ 1, 1, 3, 4, 1, 3, 3, 2, 5, 1 };
 
 pub const Entry = struct { name: []const u8, cat: Category, page: u8 };
 /// Every unique component and where it is shown (86 entries; Message is shared with AI Elements).
@@ -290,6 +293,7 @@ pub const State = struct {
     test_filter: ?kit.ai.test_results.Status = null,
     show_internal: bool = false,
     files: kit.ai.file_tree.FileTree = undefined,
+    wb: wbm.Workbench = .{},
 
     pub fn init(s: *State, gpa: std.mem.Allocator) !void {
         s.gpa = gpa;
@@ -306,6 +310,7 @@ pub const State = struct {
         _ = s.queue.push("Ship patch", 1) catch {};
         s.term.write("$ zig build test\n\x1b[32mAll 130 tests passed.\x1b[0m\n$ zevui doctor\n\x1b[33mwarning:\x1b[0m 1 file modified locally\n");
         s.reasoning.begin(0);
+        try s.wb.init(gpa);
         s.ready = true;
     }
     pub fn deinit(s: *State) void {
@@ -314,6 +319,7 @@ pub const State = struct {
         s.files.deinit(s.gpa);
         s.chat.deinit(s.gpa);
         s.scroller.deinit(s.gpa);
+        s.wb.deinit();
         s.ready = false;
     }
 };
@@ -324,7 +330,10 @@ pub fn theme(s: *const State) dvui.Theme {
 
 pub fn draw(s: *State) !void {
     s.frame_ms +%= 16;
-    const t = Tokens.resolve(s.appearance);
+    s.wb.appearance = s.appearance;
+    s.wb.tick(16);
+    defer s.appearance = s.wb.appearance;
+    const t = s.wb.tokens(zevui.iconProvider());
     var root = ui.col(@src(), &t, 0, .{ .expand = .both, .fill = t.colors.background, .pad = .{} });
     defer root.deinit();
     header(s, &t);
@@ -346,6 +355,7 @@ pub fn draw(s: *State) !void {
         .overlays => overlaysPage(s, &t),
         .feedback => feedbackPage(s, &t),
         .ai => try aiPage(s, &t),
+        .workbench => try workbenchPage(s, &t),
     }
     ui.spacer(@src(), &t, 9, .vertical);
     var tr = ui.row(@src(), &t, 10, .{ .expand = .horizontal, .pad = .{} });
@@ -366,6 +376,40 @@ fn header(s: *State, t: *const Tokens) void {
     if (ad.actions.button(@src(), t, 6, @tagName(s.appearance.accent), .{ .variant = .outline, .size = .sm }, true)) s.appearance.accent = nextTag(s.appearance.accent);
     if (ad.actions.button(@src(), t, 7, if (s.appearance.density == .compact) "Compact" else "Comfortable", .{ .variant = .outline, .size = .sm }, true))
         s.appearance.density = if (s.appearance.density == .compact) .comfortable else .compact;
+    s.wb.appearance = s.appearance;
+    wbv.toolbar(&s.wb, t);
+    s.appearance = s.wb.appearance;
+}
+
+fn workbenchPage(s: *State, t: *const Tokens) !void {
+    s.page = @min(s.page, wbm.page_titles.len - 1);
+    s.wb.page = @fromBackingInt(@intCast(s.page));
+    switch (s.wb.page) {
+        .icons => try wbv.iconsPage(&s.wb, t),
+        .form => try wbv.formPage(&s.wb, t),
+        .table => try wbv.tablePage(&s.wb, t),
+        .charts => wbv.chartsPage(&s.wb, t),
+        .ai => {
+            var r = cols(t);
+            defer r.deinit();
+            {
+                var c = colBox(@src(), t);
+                defer c.deinit();
+                var card = ad.navigation.card(@src(), t, 0, "Code & files", "code-block + file-tree with ZLucide icons", .{});
+                defer card.deinit();
+                ad.data.codeBlock(@src(), t, 0, "const zevui = @import(\"zevui\");\nconst icon = zevui.iconProvider();", .{ .lang = .zig, .title = "workbench.zig" }, &s.copy);
+                _ = ad.data.fileTree(@src(), t, 1, &s.files);
+            }
+            var c = colBox(@src(), t);
+            defer c.deinit();
+            var card = ad.navigation.card(@src(), t, 1, "More AI elements", "chat, message-scroller, terminal, tool, plan and trace live under AI Elements", .{});
+            defer card.deinit();
+            if (ad.actions.button(@src(), t, 0, "Open AI Elements", .{ .variant = .outline }, false)) {
+                s.category = .ai;
+                s.page = 0;
+            }
+        },
+    }
 }
 
 fn nextTag(v: anytype) @TypeOf(v) {
@@ -408,6 +452,7 @@ fn sideNav(s: *State, t: *const Tokens) void {
     }
     for (cat_titles, 0..) |title, i| {
         const cat: Category = @fromBackingInt(@intCast(i));
+        if (cat == .workbench) continue;
         const active = s.category == cat;
         var r = ui.row(@src(), t, 10 + i, .{ .expand = .horizontal, .fill = if (active) t.colors.accent else null, .radius = t.radius.md, .pad = ui.Pad.xy(2, 0) });
         defer r.deinit();
@@ -420,6 +465,11 @@ fn sideNav(s: *State, t: *const Tokens) void {
             var nb: [8]u8 = undefined;
             ui.muted(@src(), t, 2, ui.fmt(&nb, "{d}", .{countIn(cat)}), true);
         }
+    }
+    ui.hline(@src(), t, 30, t.colors.border);
+    if (wbv.sidebar(&s.wb, t, s.category == .workbench)) {
+        s.category = .workbench;
+        s.page = @backingInt(s.wb.page);
     }
 }
 fn pageHeader(s: *State, t: *const Tokens) void {

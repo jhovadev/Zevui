@@ -35,6 +35,7 @@ test "every page x theme x density renders cleanly" {
                 .data => 4,
                 .feedback => 2,
                 .ai => 5,
+                .workbench => 5,
                 else => 1,
             };
             for (0..pages) |p| {
@@ -88,4 +89,29 @@ test "typing into every text entry mirrors into the models" {
         try frameOk(&s);
     };
     try std.testing.expectEqualStrings("zig", s.name.text());
+}
+
+test "workbench: palette overlay, icon provider and every workbench page render cleanly" {
+    var s: gallery.State = .{};
+    try s.init(std.testing.allocator);
+    defer s.deinit();
+    s.category = .workbench;
+    for (0..5) |p| {
+        s.page = @intCast(p);
+        try frameOk(&s);
+        dvui.contract.click_index = 0;
+        try frameOk(&s);
+        dvui.contract.click_index = null;
+    }
+    s.wb.openPalette();
+    try frameOk(&s);
+    try std.testing.expect(s.wb.palette_open);
+    s.wb.closePalette();
+    if (zevui.features.zlucide) {
+        dvui.contract.beginFrame();
+        try gallery.draw(&s);
+        try std.testing.expect(dvui.contract.report().icons > 0);
+        try std.testing.expectEqual(@as(usize, 0), dvui.contract.report().unlabeled_icon_buttons);
+        try std.testing.expectEqual(@as(usize, 0), dvui.contract.report().invalid_tvg);
+    }
 }

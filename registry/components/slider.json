@@ -3,7 +3,7 @@
   "id": "slider",
   "name": "Slider",
   "category": "Forms",
-  "description": "Slider (components.forms.slider)",
+  "description": "Slider — single or range (two thumbs) with step snapping, min distance, keyboard",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

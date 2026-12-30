@@ -3,7 +3,7 @@
   "id": "task",
   "name": "Task",
   "category": "AI Elements",
-  "description": "Task (components.ai.task)",
+  "description": "Task — collapsible task with sub-items (each may reference files), status and progress.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

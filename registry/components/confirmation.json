@@ -3,7 +3,7 @@
   "id": "confirmation",
   "name": "Confirmation",
   "category": "AI Elements",
-  "description": "Confirmation (components.ai.confirmation)",
+  "description": "Confirmation — human-in-the-loop approval for a tool action: request → approve/deny",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

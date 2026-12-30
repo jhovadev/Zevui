@@ -68,8 +68,8 @@ pub fn input(src: Src, t: *const Tokens, id: usize, edit: []u8, state: anytype, 
         state.stepBy(o, 1);
         ui.setZ(edit, state.text());
     }
-    if (o.type == .password and ui.ghost(@src(), t, 4, if (state.revealed) "Hide" else "Show", t.colors.muted_foreground, true)) state.revealed = !state.revealed;
-    if (state.showClear(o) and ui.ghost(@src(), t, 5, "Clear", t.colors.muted_foreground, true)) {
+    if (o.type == .password and ui.iconButton(@src(), t, 4, if (state.revealed) .eye_off else .eye, if (state.revealed) "Hide password" else "Show password", t.colors.muted_foreground, true)) state.revealed = !state.revealed;
+    if (state.showClear(o) and ui.iconButton(@src(), t, 5, .x, "Clear", t.colors.muted_foreground, true)) {
         state.clear();
         ui.setZ(edit, "");
     }
@@ -244,7 +244,7 @@ pub fn slider(src: Src, t: *const Tokens, id: usize, state: anytype, o: slider_m
     var r = ui.row(src, t, id, .{});
     defer r.deinit();
     const before = state.values[0];
-    if (!o.disabled and ui.ghost(@src(), t, 0, "-", t.colors.muted_foreground, true)) state.key(o, 0, .dec);
+    if (!o.disabled and ui.iconButton(@src(), t, 0, .minus, "Decrease", t.colors.muted_foreground, true)) state.key(o, 0, .dec);
     {
         const n: usize = 24;
         const seg = width / @as(f32, @floatFromInt(n));
@@ -267,7 +267,7 @@ pub fn slider(src: Src, t: *const Tokens, id: usize, state: anytype, o: slider_m
             }
         }
     }
-    if (!o.disabled and ui.ghost(@src(), t, 2, "+", t.colors.muted_foreground, true)) state.key(o, 0, .inc);
+    if (!o.disabled and ui.iconButton(@src(), t, 2, .plus, "Increase", t.colors.muted_foreground, true)) state.key(o, 0, .inc);
     var vb: [16]u8 = undefined;
     ui.muted(@src(), t, 3, ui.fmt(&vb, "{d}", .{state.values[0]}), true);
     return state.values[0] != before;
@@ -311,11 +311,11 @@ pub fn nativeSelect(src: Src, t: *const Tokens, id: usize, state: *nselect_m.Sta
     var r = ui.row(src, t, id, .{ .border = t.colors.input, .radius = t.radius.md, .pad = ui.Pad.xy(4, 0), .fill = t.colors.background });
     defer r.deinit();
     const before = state.selected;
-    if (ui.ghost(@src(), t, 0, "<", t.colors.muted_foreground, true)) state.cycle(options, -1);
+    if (ui.iconButton(@src(), t, 0, .chevron_left, "Previous option", t.colors.muted_foreground, true)) state.cycle(options, -1);
     var b = ui.row(@src(), t, 1, .{ .min_w = 120, .pad = ui.Pad.xy(6, 4), .in_row = true });
     ui.text(@src(), t, 0, state.selectedLabel(options, placeholder), t.colors.foreground, .body, true);
     b.deinit();
-    if (ui.ghost(@src(), t, 2, ">", t.colors.muted_foreground, true)) state.cycle(options, 1);
+    if (ui.iconButton(@src(), t, 2, .chevron_right, "Next option", t.colors.muted_foreground, true)) state.cycle(options, 1);
     return !std.meta.eql(before, state.selected);
 }
 

@@ -3,7 +3,7 @@
   "id": "alert-dialog",
   "name": "Alert Dialog",
   "category": "Overlays",
-  "description": "Alert Dialog (components.overlays.alert_dialog)",
+  "description": "Alert Dialog — interrupting confirmation. Outside click never dismisses; Escape = cancel;",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

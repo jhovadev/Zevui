@@ -3,7 +3,7 @@
   "id": "sidebar",
   "name": "Sidebar",
   "category": "Navigation",
-  "description": "Sidebar (components.navigation.sidebar)",
+  "description": "Sidebar — app shell navigation: expanded / icon-collapsed / offcanvas, keyboard toggle",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

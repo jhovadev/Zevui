@@ -3,7 +3,7 @@
   "id": "kit-input",
   "name": "Input",
   "category": "Forms",
-  "description": "Input (components.forms.input)",
+  "description": "Input — single-line text field: types (text/password/number/email/search), placeholder,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

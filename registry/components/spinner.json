@@ -3,7 +3,7 @@
   "id": "spinner",
   "name": "Spinner",
   "category": "Feedback",
-  "description": "Spinner (components.feedback.spinner)",
+  "description": "Spinner — rotating arc (and dots variant) driven by time; sizes follow icon tokens.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

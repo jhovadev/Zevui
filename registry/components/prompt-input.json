@@ -3,7 +3,7 @@
   "id": "prompt-input",
   "name": "Prompt Input",
   "category": "AI Elements",
-  "description": "Prompt Input (components.ai.prompt_input)",
+  "description": "Prompt Input — chat composer: multiline text, attachments, submit/stop button state,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

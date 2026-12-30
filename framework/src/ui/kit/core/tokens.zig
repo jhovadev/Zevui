@@ -2,6 +2,7 @@
 //! Single source of truth: components never hardcode colors; they resolve from `Tokens`.
 const std = @import("std");
 const Color = @import("color.zig").Color;
+const icon_port = @import("icon.zig");
 
 pub const ThemeName = enum {
     graphite,
@@ -61,7 +62,8 @@ pub const SemanticColors = struct {
 
 pub const Spacing = struct {
     // 4px base scale: 0,1,2,3,4,5,6,8,10,12,16 → index into `scale`.
-    scale: [11]f32 = .{ 0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64 },
+    pub const scale_default: [11]f32 = .{ 0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64 };
+    scale: [11]f32 = scale_default,
     pub fn at(s: Spacing, step: usize) f32 {
         return s.scale[@min(step, s.scale.len - 1)];
     }
@@ -120,6 +122,7 @@ pub const Motion = struct {
     tooltip_delay_ms: u32 = 500,
     hover_card_open_ms: u32 = 600,
     hover_card_close_ms: u32 = 250,
+    reduced_motion: bool = false,
 };
 
 pub const Appearance = struct {
@@ -137,6 +140,8 @@ pub const Tokens = struct {
     metrics: Metrics,
     elevation: Elevation = .{},
     motion: Motion = .{},
+    /// Icon port injected by the composition root (ZLucide adapter or text fallback).
+    icons: icon_port.Provider = icon_port.Provider.none,
 
     /// Pure, allocation-free. Call once when appearance changes and keep the result.
     pub fn resolve(a: Appearance) Tokens {
@@ -380,4 +385,102 @@ test "accent keeps semantic status colors" {
     const b = Tokens.resolve(.{ .accent = .neutral });
     try std.testing.expect(a.colors.success.eql(b.colors.success));
     try std.testing.expect(!a.colors.primary.eql(b.colors.primary));
+}
+
+/// Elevation ladder: canvas < surface < elevated < popover, plus 1px hairline borders.
+pub const Surfaces = struct {
+    bg_canvas: Color,
+    bg_surface: Color,
+    bg_elevated: Color,
+    bg_popover: Color,
+    border_subtle: Color,
+    border_default: Color,
+    border_focus: Color,
+    fg_primary: Color,
+    fg_muted: Color,
+};
+
+pub fn surfaces(t: *const Tokens) Surfaces {
+    const c = t.colors;
+    const light = t.appearance.theme.isLight();
+    const toward = if (light) Color.hex(0x000000) else Color.hex(0xffffff);
+    const canvas = c.background;
+    const surface = if (c.card.eql(canvas)) canvas.mix(toward, if (light) 0.015 else 0.03) else c.card;
+    const elevated = surface.mix(toward, if (light) 0.02 else 0.035);
+    const popover = if (c.popover.eql(canvas) or c.popover.eql(surface)) elevated.mix(toward, if (light) 0.0 else 0.02) else c.popover;
+    return .{
+        .bg_canvas = canvas,
+        .bg_surface = surface,
+        .bg_elevated = elevated,
+        .bg_popover = popover,
+        .border_subtle = canvas.mix(c.border, 0.6),
+        .border_default = c.border,
+        .border_focus = c.ring,
+        .fg_primary = c.foreground,
+        .fg_muted = c.muted_foreground,
+    };
+}
+
+/// Semantic typography roles mapped onto the existing scale.
+pub const TypeRole = enum { display, heading, title, body, caption, mono };
+
+pub fn typeRole(t: *const Tokens, role: TypeRole) TextStyle {
+    return switch (role) {
+        .display => t.type.h1,
+        .heading => t.type.h2,
+        .title => t.type.h4,
+        .body => t.type.body,
+        .caption => t.type.small,
+        .mono => t.type.code,
+    };
+}
+
+/// Explicit, allocation-free theme overrides (no global mutable state).
+pub const Overrides = struct {
+    accent: ?Color = null,
+    radius: ?Radius = null,
+    reduced_motion: ?bool = null,
+    colors: ?SemanticColors = null,
+    icons: ?icon_port.Provider = null,
+};
+
+pub fn resolveWith(a: Appearance, o: Overrides) Tokens {
+    var t = Tokens.resolve(a);
+    if (o.colors) |c| t.colors = c;
+    if (o.accent) |col| applyCustomAccent(&t.colors, a.theme, col);
+    if (o.radius) |r| t.radius = r;
+    if (o.reduced_motion) |rm| t.motion.reduced_motion = rm;
+    if (o.icons) |p| t.icons = p;
+    return t;
+}
+
+test "surface ladder steps are distinct and borders are hairline-visible on dark and light" {
+    const E = @import("enums.zig");
+    for (E.values(ThemeName)) |th| {
+        const t = Tokens.resolve(.{ .theme = th });
+        const s = surfaces(&t);
+        if (th != .contrast) {
+            try std.testing.expect(!s.bg_surface.eql(s.bg_canvas));
+            try std.testing.expect(!s.bg_elevated.eql(s.bg_surface));
+        }
+        try std.testing.expect(s.fg_primary.contrastRatio(s.bg_popover) >= 7.0);
+        try std.testing.expect(s.fg_muted.contrastRatio(s.bg_elevated) >= 4.0);
+        try std.testing.expect(s.border_default.contrastRatio(s.bg_canvas) >= 1.15);
+    }
+}
+
+test "spacing is a strict 4px grid and type roles are ordered" {
+    for (Spacing.scale_default) |v| try std.testing.expectEqual(@as(f32, 0), @mod(v, 4));
+    const t = Tokens.resolve(.{ .density = .comfortable });
+    try std.testing.expect(typeRole(&t, .display).size > typeRole(&t, .heading).size);
+    try std.testing.expect(typeRole(&t, .heading).size > typeRole(&t, .body).size);
+    try std.testing.expect(typeRole(&t, .body).size >= typeRole(&t, .caption).size);
+    try std.testing.expect(typeRole(&t, .mono).mono);
+}
+
+test "overrides are explicit and keep primary legible" {
+    const t = resolveWith(.{ .theme = .light }, .{ .accent = Color.hex(0x7c3aed), .reduced_motion = true });
+    try std.testing.expect(t.motion.reduced_motion);
+    try std.testing.expect(t.colors.primary.eql(Color.hex(0x7c3aed)));
+    try std.testing.expect(t.colors.primary_foreground.contrastRatio(t.colors.primary) >= 4.5);
 }

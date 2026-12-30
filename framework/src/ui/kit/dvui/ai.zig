@@ -43,7 +43,7 @@ fn statusChip(t: *const Tokens, id: usize, label: []const u8, tone: style.Tone) 
 fn sectionHeader(t: *const Tokens, id: usize, open: bool, title: []const u8) bool {
     var r = ui.row(@src(), t, id, .{ .expand = .horizontal });
     defer r.deinit();
-    const a = ui.ghost(@src(), t, 0, if (open) "v" else ">", t.colors.muted_foreground, true);
+    const a = ui.chevron(@src(), t, 0, open, "Toggle details");
     const b = ui.ghost(@src(), t, 1, title, t.colors.foreground, true);
     return a or b;
 }
@@ -201,7 +201,7 @@ pub fn reasoning(src: Src, t: *const Tokens, id: usize, s: *reason_m.State, summ
     {
         var r = ui.row(@src(), t, 0, .{ .expand = .horizontal });
         defer r.deinit();
-        if (ui.ghost(@src(), t, 0, if (s.d.open) "v" else ">", t.colors.muted_foreground, true)) s.toggle();
+        if (ui.chevron(@src(), t, 0, s.d.open, "Toggle details")) s.toggle();
         if (ui.ghost(@src(), t, 1, s.header(&hb), t.colors.muted_foreground, true)) s.toggle();
         if (s.streaming) actions.spinnerDots(@src(), t, 2, t.colors.muted_foreground, 5, now_ms);
     }
@@ -284,7 +284,7 @@ pub fn tool(src: Src, t: *const Tokens, id: usize, v: *tool_m.View, call: tool_m
     {
         var r = ui.row(@src(), t, 0, .{ .expand = .horizontal });
         defer r.deinit();
-        if (ui.ghost(@src(), t, 0, if (v.d.open) "v" else ">", t.colors.muted_foreground, true)) v.toggle();
+        if (ui.chevron(@src(), t, 0, v.d.open, "Toggle details")) v.toggle();
         data.badge(@src(), t, 1, call.name, .outline);
         ui.spacer(@src(), t, 2, .horizontal);
         statusChip(t, 3, tool_m.statusLabel(call.phase), tool_m.statusTone(call.phase));
@@ -310,7 +310,7 @@ pub fn subagent(src: Src, t: *const Tokens, id: usize, s: *sub_m.State, a: sub_m
     {
         var r = ui.row(@src(), t, 0, .{ .expand = .horizontal });
         defer r.deinit();
-        if (ui.ghost(@src(), t, 0, if (s.d.open) "v" else ">", t.colors.muted_foreground, true)) s.d.toggle();
+        if (ui.chevron(@src(), t, 0, s.d.open, "Toggle details")) s.d.toggle();
         ui.text(@src(), t, 1, a.name, t.colors.foreground, .body, true);
         statusChip(t, 2, sub_m.statusLabel(st), switch (st) {
             .completed => .success,
@@ -464,10 +464,10 @@ pub fn inlineCitation(src: Src, t: *const Tokens, id: usize, s: *cite_m.State, l
         if (list.len > 1) {
             var nr = ui.row(@src(), t, 3, .{});
             defer nr.deinit();
-            if (ui.ghost(@src(), t, 0, "<", t.colors.muted_foreground, true)) s.prev(list.len);
+            if (ui.iconButton(@src(), t, 0, .chevron_left, "Previous", t.colors.muted_foreground, true)) s.prev(list.len);
             var nb: [16]u8 = undefined;
             ui.muted(@src(), t, 1, ui.fmt(&nb, "{d}/{d}", .{ s.page + 1, list.len }), true);
-            if (ui.ghost(@src(), t, 2, ">", t.colors.muted_foreground, true)) s.next(list.len);
+            if (ui.iconButton(@src(), t, 2, .chevron_right, "Next", t.colors.muted_foreground, true)) s.next(list.len);
         }
     }
     if (s.intent.pending_since != null) ui.refresh();
@@ -490,15 +490,15 @@ pub fn queue(src: Src, t: *const Tokens, id: usize, q: anytype) void {
             target = it.id;
         }
         ui.spacer(@src(), t, 1, .horizontal);
-        if (ui.ghost(@src(), t, 2, "up", t.colors.muted_foreground, true)) {
+        if (ui.iconButton(@src(), t, 2, .arrow_up, "Move up", t.colors.muted_foreground, true)) {
             op = .up;
             target = it.id;
         }
-        if (ui.ghost(@src(), t, 3, "down", t.colors.muted_foreground, true)) {
+        if (ui.iconButton(@src(), t, 3, .arrow_down, "Move down", t.colors.muted_foreground, true)) {
             op = .down;
             target = it.id;
         }
-        if (ui.ghost(@src(), t, 4, "x", t.colors.muted_foreground, true)) {
+        if (ui.iconButton(@src(), t, 4, .x, "Remove", t.colors.muted_foreground, true)) {
             op = .remove;
             target = it.id;
         }

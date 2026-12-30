@@ -3,7 +3,7 @@
   "id": "kit-primitive-placement",
   "name": "Kit Placement",
   "category": "Kit Primitives",
-  "description": "Placement (primitives.placement)",
+  "description": "Floating-surface placement with flip + shift (Popover, Tooltip, Hover Card, menus, Select).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

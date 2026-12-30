@@ -3,7 +3,7 @@
   "id": "kit-render-svg",
   "name": "Kit SVG",
   "category": "Kit Render",
-  "description": "SVG (render.svg)",
+  "description": "SVG backend for the display list (headless showcase, docs images, visual tests).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

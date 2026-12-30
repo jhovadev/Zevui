@@ -3,7 +3,7 @@
   "id": "chat",
   "name": "Chat",
   "category": "AI Elements",
-  "description": "Chat (components.ai.chat)",
+  "description": "Chat — composition of Message + Message Scroller + Prompt Input over a chat store.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

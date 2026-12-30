@@ -3,7 +3,7 @@
   "id": "questionnaire",
   "name": "Questionnaire",
   "category": "Forms",
-  "description": "Questionnaire (components.forms.questionnaire)",
+  "description": "Questionnaire — multi-step form/survey: typed questions (single, multiple, text, rating,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

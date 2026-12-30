@@ -3,7 +3,7 @@
   "id": "kit-primitive-hover-intent",
   "name": "Kit Hover Intent",
   "category": "Kit Primitives",
-  "description": "Hover Intent (primitives.hover_intent)",
+  "description": "Delayed open/close for pointer-hover surfaces (Tooltip, Hover Card, Navigation Menu).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

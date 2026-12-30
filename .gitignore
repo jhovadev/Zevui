@@ -43,3 +43,11 @@ packages/initializr-core/dist/
 .vercel/
 apps/initializr/.vercel/
 apps/initializr/.zevui-server-assets/
+
+# Mutable reports and local caches (regenerate, never commit).
+tests/kit-isolation-results.txt
+zig-out/kit-isolation-results.txt
+.pytest_cache/
+# External sibling repos must never be vendored into zevui.
+/zstack/
+/zlucide/

@@ -3,7 +3,7 @@
   "id": "kit-core-style",
   "name": "Kit Style",
   "category": "Kit Core",
-  "description": "Style (core.style)",
+  "description": "Variant × interaction-state → paint resolution. Shared by every component so hover,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

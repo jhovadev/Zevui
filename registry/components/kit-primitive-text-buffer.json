@@ -3,7 +3,7 @@
   "id": "kit-primitive-text-buffer",
   "name": "Kit Text Buffer",
   "category": "Kit Primitives",
-  "description": "Text Buffer (primitives.text_buffer)",
+  "description": "Fixed-capacity UTF-8 edit buffer with cursor/selection. No heap; capacity is comptime.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

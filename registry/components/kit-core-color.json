@@ -3,7 +3,7 @@
   "id": "kit-core-color",
   "name": "Kit Color",
   "category": "Kit Core",
-  "description": "Color (core.color)",
+  "description": "Backend-independent RGBA color. Converted to `dvui.Color` by the adapter layer.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

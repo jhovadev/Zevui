@@ -3,7 +3,7 @@
   "id": "hover-card",
   "name": "Hover Card",
   "category": "Overlays",
-  "description": "Hover Card (components.overlays.hover_card)",
+  "description": "Hover Card — rich preview on hover with open/close delays; stays open while the pointer",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

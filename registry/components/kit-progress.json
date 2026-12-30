@@ -3,7 +3,7 @@
   "id": "kit-progress",
   "name": "Progress",
   "category": "Feedback",
-  "description": "Progress (components.feedback.progress)",
+  "description": "Progress — determinate (smoothed) or indeterminate bar; ETA estimate; label formatting.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

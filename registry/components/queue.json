@@ -3,7 +3,7 @@
   "id": "queue",
   "name": "Queue",
   "category": "AI Elements",
-  "description": "Queue (components.ai.queue)",
+  "description": "Queue — pending items (queued prompts / todo items) with sections, reorder, remove,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "button-group",
   "name": "Button Group",
   "category": "Actions",
-  "description": "Button Group (components.actions.button_group)",
+  "description": "Button Group — joins adjacent buttons; outer corners rounded, inner borders shared.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

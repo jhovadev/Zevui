@@ -3,7 +3,7 @@
   "id": "kit-separator",
   "name": "Separator",
   "category": "Layout",
-  "description": "Separator (components.layout.separator)",
+  "description": "Separator — 1px divider, horizontal or vertical, decorative or semantic.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

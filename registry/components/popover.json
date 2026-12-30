@@ -3,7 +3,7 @@
   "id": "popover",
   "name": "Popover",
   "category": "Overlays",
-  "description": "Popover (components.overlays.popover)",
+  "description": "Popover — anchored floating panel with flip/shift placement, arrow position, dismiss on",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

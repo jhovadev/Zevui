@@ -3,7 +3,7 @@
   "id": "label",
   "name": "Label",
   "category": "Forms",
-  "description": "Label (components.forms.label)",
+  "description": "Label — text bound to a control id; required marker; disabled peer dimming; click focuses target.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "kit-primitive-menu",
   "name": "Kit Menu",
   "category": "Kit Primitives",
-  "description": "Menu (primitives.menu)",
+  "description": "Menu model shared by Dropdown Menu, Context Menu, Menubar and Command-like menus:",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

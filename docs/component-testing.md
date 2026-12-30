@@ -12,4 +12,4 @@
 
 **Limit:** the contract checks API *shape*, not rendering or input semantics. Visual and
 interaction verification needs `just ui-kit-gallery` in a graphical session with the pinned
-DVUI fetched. Results from the authoring environment are in `tests/kit-isolation-results.txt`.
+DVUI fetched. The report is written to `zig-out/kit-isolation-results.txt` (ignored build output, never committed).

@@ -3,7 +3,7 @@
   "id": "select",
   "name": "Select",
   "category": "Forms",
-  "description": "Select (components.forms.select)",
+  "description": "Select — popover listbox with groups, typeahead, optional search, placement and",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -59,7 +59,7 @@ fn header(t: *const Tokens, title: []const u8, description: []const u8, closable
         if (description.len > 0) ui.muted(@src(), t, 1, description, false);
     }
     ui.spacer(@src(), t, 1, .horizontal);
-    return closable and ui.ghost(@src(), t, 2, "x", t.colors.muted_foreground, true);
+    return closable and ui.iconButton(@src(), t, 2, .x, "Close", t.colors.muted_foreground, true);
 }
 
 // ------------------------------------------------------------------ Dialog / Alert Dialog

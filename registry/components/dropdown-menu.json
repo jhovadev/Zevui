@@ -3,7 +3,7 @@
   "id": "dropdown-menu",
   "name": "Dropdown Menu",
   "category": "Overlays",
-  "description": "Dropdown Menu (components.overlays.dropdown_menu)",
+  "description": "Dropdown Menu — trigger-anchored menu with checkbox/radio items, submenus (stack),",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -56,8 +56,8 @@ fn trigger(src: Src, t: *const Tokens, id: usize, open: bool, title: []const u8,
     defer r.deinit();
     const hit = ui.ghost(@src(), t, 0, title, t.colors.foreground, true);
     ui.spacer(@src(), t, 1, .horizontal);
-    // Chevron: ASCII, rotates between ">" (closed) and "v" (open).
-    const hit2 = ui.ghost(@src(), t, 2, if (open) "v" else ">", t.colors.muted_foreground, true);
+    // Chevron icon (TinyVG when zlucide is linked, Latin-1 fallback otherwise).
+    const hit2 = ui.chevron(@src(), t, 2, open, "Toggle section");
     return hit or hit2;
 }
 pub fn collapsible(src: Src, t: *const Tokens, id: usize, s: *coll_m.State, title: []const u8) bool {
@@ -150,7 +150,7 @@ pub fn sidebar(src: Src, t: *const Tokens, id: usize, s: *side_m.State, o: side_
     var c = ui.col(src, t, id, .{ .fill = t.colors.card, .border = t.colors.border, .bw = .{ .r = 1 }, .min_w = w, .expand = .vertical, .pad = ui.Pad.all(8) });
     defer c.deinit();
     var clicked: ?u32 = null;
-    if (ui.ghost(@src(), t, 0, if (s.showLabels()) "<< Collapse" else ">>", t.colors.muted_foreground, false)) s.toggle(o, window_w);
+    if (ui.iconButton(@src(), t, 0, .panel_left, if (s.showLabels()) "Collapse sidebar" else "Expand sidebar", t.colors.muted_foreground, false)) s.toggle(o, window_w);
     for (groups, 0..) |g, gi| {
         const gid: u6 = @intCast(gi);
         if (s.showLabels()) {
@@ -200,8 +200,8 @@ pub fn resizable(src: Src, t: *const Tokens, id: usize, group: anytype, total_w:
         if (i > 0) {
             var h = ui.col(@src(), t, 100 + i, .{ .fill = t.colors.muted, .min_h = height, .pad = .{}, .border = t.colors.border, .bw = .{ .l = 1, .r = 1 } });
             defer h.deinit();
-            if (ui.ghost(@src(), t, 0, "<", t.colors.muted_foreground, false)) group.keyStep(i - 1, -5);
-            if (ui.ghost(@src(), t, 1, ">", t.colors.muted_foreground, false)) group.keyStep(i - 1, 5);
+            if (ui.iconButton(@src(), t, 0, .chevron_left, "Shrink panel", t.colors.muted_foreground, false)) group.keyStep(i - 1, -5);
+            if (ui.iconButton(@src(), t, 1, .chevron_right, "Grow panel", t.colors.muted_foreground, false)) group.keyStep(i - 1, 5);
         }
         var c = ui.col(@src(), t, i, .{ .min_w = @max(0, total_w * p.size / 100 - 12), .min_h = height, .pad = ui.Pad.all(8) });
         defer c.deinit();
@@ -281,7 +281,7 @@ pub fn menuPanel(src: Src, t: *const Tokens, id: usize, items: []const menu_m.It
         }
         ui.spacer(@src(), t, 2, .horizontal);
         if (it.shortcut.len > 0) ui.muted(@src(), t, 3, it.shortcut, true);
-        if (it.kind == .submenu) ui.muted(@src(), t, 4, ">", true);
+        if (it.kind == .submenu) ui.icon(@src(), t, 4, .chevron_right, .xs, t.colors.muted_foreground, true);
     }
     return ev;
 }
@@ -319,7 +319,8 @@ pub fn navigationMenu(src: Src, t: *const Tokens, id: usize, s: *navmenu_m.State
             var b = ui.row(@src(), t, i, .{ .radius = t.radius.md, .fill = if (s.current == i) t.colors.accent else null, .pad = .{}, .in_row = true });
             if (ui.hovered(&b)) hot = i;
             var lb: [64]u8 = undefined;
-            if (ui.ghost(@src(), t, 0, if (it.has_panel) ui.fmt(&lb, "{s}  v", .{it.label}) else it.label, if (it.active) t.colors.primary else t.colors.foreground, true)) s.clickTrigger(i);
+            if (ui.ghost(@src(), t, 0, ui.fmt(&lb, "{s}", .{it.label}), if (it.active) t.colors.primary else t.colors.foreground, true)) s.clickTrigger(i);
+            if (it.has_panel) ui.icon(@src(), t, 1, .chevron_down, .xs, t.colors.muted_foreground, true);
             b.deinit();
         }
     }

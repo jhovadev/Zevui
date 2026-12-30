@@ -1,0 +1,14 @@
+.{
+    .identity = .{
+        .name = "zevui-el-counter",
+        .title = "Zevui | el Counter",
+        .display_name = "Zevui el Counter",
+        .short_name = "ZEVUI",
+        .screen_name = "Counter",
+        .version = "0.6.0-dev",
+        .organization = "dev.jhovadev",
+        .application = "zevui-el-counter",
+    },
+    .window = .{ .width = 360, .height = 260, .min_width = 280, .min_height = 200 },
+    .modules = .{ .zdata = false },
+}

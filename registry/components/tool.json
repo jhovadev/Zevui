@@ -3,7 +3,7 @@
   "id": "tool",
   "name": "Tool",
   "category": "AI Elements",
-  "description": "Tool (components.ai.tool)",
+  "description": "Tool — presentation of one tool invocation: lifecycle state, status badge, typed",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

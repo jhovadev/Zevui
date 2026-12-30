@@ -3,7 +3,7 @@
   "id": "breadcrumb",
   "name": "Breadcrumb",
   "category": "Navigation",
-  "description": "Breadcrumb (components.navigation.breadcrumb)",
+  "description": "Breadcrumb — path trail; collapses middle items into an ellipsis menu when too many.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

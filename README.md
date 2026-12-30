@@ -11,6 +11,35 @@ Zevui is an **independent community SDK and example-driven template**, not a rep
 
 > **Status:** F7 Initializr publicly deployed · **Zig 0.17.1** · native desktop UI · MIT. SQLite is validated on Linux; Windows/macOS SQLite targets remain experimental pending native verification. Names and APIs are subject to change.
 
+## UI kit at a glance — ZevUI ↔ ZStack ↔ ZLucide
+
+ZevUI owns **design tokens, motion, layout/overlay systems, visual primitives and DVUI
+adapters**. Headless engines (store, pacing, hotkeys, forms, virtualization, tables, charts)
+come from **[ZStack](../zstack)**, and icons from **[ZLucide](../zlucide)**. Both are *sibling
+checkouts* linked through opt-in build flags, and they are never vendored here.
+
+```text
+workspace/
+├── zevui/    ← this repo           kit/core ← kit/dvui ← app
+├── zstack/   ← headless engines    kit/adapters/zstack  (-Denable_zstack, default on)
+└── zlucide/  ← TinyVG icons        kit/adapters/zlucide (-Denable_zlucide, default on)
+```
+
+```sh
+git clone <zevui> && git clone <zstack> && git clone <zlucide>   # side by side
+cd zevui
+just kit-test        # framework: core + DVUI contract + kit + ZStack + ZLucide adapters
+just build-min       # same without ZStack/ZLucide (text-icon fallbacks)
+just adapters        # flag matrix
+just gallery-check   # gallery + workbench rendered headlessly against the DVUI contract
+just gallery         # native gallery / workbench (DVUI + SDL3)
+```
+
+Flags: `-Denable_zstack`, `-Denable_zlucide`, `-Denable_zstack_data` (query/db, default
+off), `-Dzstack-path=<dir>`. Details are in [component architecture](docs/component-architecture.md),
+[design system](docs/design-system.md), [component API](docs/component-api.md) and
+[CONTRIBUTING](CONTRIBUTING.md).
+
 ## Initializr website deployment
 
 **Live site:** https://zevui-initializr.vercel.app/
@@ -180,17 +209,22 @@ For spacing, grid affordances and interaction conventions, see [UI guidelines](d
 
 ```text
 framework/                 Publishable Zig SDK package, build helper and UI kit
-  build.zig(.zon)          Standalone SDK, no ZData/CSV dependency
+  build.zig(.zon)          Standalone SDK, no ZData/CSV dependency; kit flags + lazy ../../zlucide
+  src/ui/kit/              core · primitives · components · render · dvui · adapters/{zstack,zlucide}
+  testing/                 DVUI contract shim + binary-size probe
   src/root.zig            Public @import("zevui") module
   src/ui/                 Tokens, state handles, DVUI adapters and SVG icons
   src/storage.zig         Storage capabilities (no backend implementation)
 examples/csv-explorer/     CSV application, tests and benchmarks
 examples/minimal/          Independent DVUI-only app, Zevui SDK consumer
-addons/                    Addon prototypes (F4 package extraction pending)
+examples/ui-kit/           Headless display-list/SVG showcase and benchmarks (no DVUI)
+examples/ui-kit-gallery/   Native DVUI gallery + Workbench (icons, form, 10k table, charts, Ctrl+K)
+tools/                     Generators (kit root, registry, docs), isolation, sync_skills, repo_cleanup
+addons/                    Addon packages (F4); source of registry/catalog.json
 registry/                  Official addon metadata
 packages/initializr-core/  TypeScript planner, renderer, ZIP executor
 apps/initializr/           SolidStart project generator website
-templates/compat/          Frozen F2 project sources until F5
+templates/compat/          Frozen F2 project sources until F5 (still referenced by tests)
 build.zig(.zon)            Workspace build; local framework path dependency
 zevui.zon                  App configuration and platform overrides
 ```
@@ -311,3 +345,11 @@ zig run packages/zevui-cli/src/main.zig -O ReleaseSafe -- list
 See [the component contract](docs/components.md) and
 [the agent skill](skills/zevui-components/SKILL.md). The npm package is
 **not yet published**, and native compilation must be tested with Zig 0.17.1.
+
+## Declarative views (`el`) and developer loop
+
+- `zevui.ui.kit_dvui.el` gives GPUI-style views on DVUI: `el.div(cls("flex gap-2 p-4 bg-surface"), .{ ... })`,
+  listeners `fn (*V, *el.Cx(V)) void` and `cx.notify()`. See [docs/el.md](docs/el.md) and `examples/el-counter/`.
+- Fast loop: `just test-fast [filter]` (core only), `just test-one <name>`, `just el`, `just dev` (`check --watch`),
+  `just fmt` / `just fmt-check`, `just bench-build` (cold/warm/edit timings).
+- Build options for every test target: `-Dtest-filter=<substr>` (repeatable), `-Duse-llvm=<bool>`.

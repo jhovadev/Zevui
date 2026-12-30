@@ -3,7 +3,7 @@
   "id": "kit-core-enums",
   "name": "Kit Enums",
   "category": "Kit Core",
-  "description": "Enums (core.enums)",
+  "description": "Zig 0.17 enum reflection helper (std.meta.fields was removed).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

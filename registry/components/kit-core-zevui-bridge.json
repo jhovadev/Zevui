@@ -3,7 +3,7 @@
   "id": "kit-core-zevui-bridge",
   "name": "Kit Zevui Bridge",
   "category": "Kit Core",
-  "description": "Zevui Bridge (core.zevui_bridge)",
+  "description": "Bridge from Zevui's existing Appearance (Graphite/Light/Contrast, Lavanda..Ambar, Compact/Comfortable) to kit Tokens.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

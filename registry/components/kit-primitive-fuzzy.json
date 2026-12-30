@@ -3,7 +3,7 @@
   "id": "kit-primitive-fuzzy",
   "name": "Kit Fuzzy",
   "category": "Kit Primitives",
-  "description": "Fuzzy (primitives.fuzzy)",
+  "description": "Subsequence fuzzy matcher (Command, Combobox, Model Selector, Select search).",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

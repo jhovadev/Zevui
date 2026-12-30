@@ -3,7 +3,7 @@
   "id": "direction",
   "name": "Direction",
   "category": "Utilities",
-  "description": "Direction (components.utilities.direction)",
+  "description": "Direction — LTR/RTL context: mirrors horizontal geometry, sides, alignment and arrow keys.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

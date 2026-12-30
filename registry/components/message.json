@@ -3,7 +3,7 @@
   "id": "message",
   "name": "Message",
   "category": "Data Display · AI Elements",
-  "description": "Message (components.data_display.message)",
+  "description": "Message — shared between general components and AI Elements. A typed message model with",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

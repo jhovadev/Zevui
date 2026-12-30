@@ -3,7 +3,7 @@
   "id": "date-picker",
   "name": "Date Picker",
   "category": "Forms",
-  "description": "Date Picker (components.forms.date_picker)",
+  "description": "Date Picker — composition: trigger button / text input + Popover + Calendar. Parses typed",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

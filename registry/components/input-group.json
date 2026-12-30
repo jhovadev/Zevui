@@ -3,7 +3,7 @@
   "id": "input-group",
   "name": "Input Group",
   "category": "Forms",
-  "description": "Input Group (components.forms.input_group)",
+  "description": "Input Group — input with leading/trailing addons (icon, text, button, kbd) sharing one border.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

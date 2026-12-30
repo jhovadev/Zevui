@@ -132,3 +132,66 @@ Avoid `@embedFile("../../assets/...")`: it escapes the module root.
 These compile-time defaults are passed as `zevui_config` to the CSV example;
 all user interactions continue modifying the in-memory `tokens.Appearance`.
 There is no automatic persistence yet, and ZON is **not** a user settings file.
+
+## Tokens v2 — surfaces, roles, motion and icons
+
+### Surface ladder
+
+`kit.tokens.surfaces(&t)` derives a four-step ladder from any theme:
+`bg_canvas` → `bg_surface` → `bg_elevated` → `bg_popover`, plus 1px hairlines
+`border_subtle`, `border_default`, `border_focus` and the text roles `fg_primary`,
+`fg_muted`. Tests assert that every step is distinct (except the high-contrast theme), body text
+keeps ≥ 7:1 on popovers, and muted text keeps ≥ 4:1 on elevated surfaces.
+
+### Spacing and typography
+
+Spacing is a strict 4px grid (`Spacing.scale_default`, tested). `kit.tokens.typeRole(&t, role)`
+maps the semantic roles `display`, `heading`, `title`, `body`, `caption`, `mono` onto the
+density-aware scale (`compact` / `comfortable`).
+
+### Overrides
+
+`kit.tokens.resolveWith(appearance, .{ .accent, .radius, .colors, .reduced_motion, .icons })`
+returns a fully resolved `Tokens` value. Nothing is global or mutable.
+
+### Motion
+
+`kit.motion.Transition` (`color` 90ms, `fade` 120ms, `scale` 140ms, `slide`/`collapse`
+160ms) and `kit.motion.duration(ms, reduced)` clamp every animation into 90–160ms.
+`OneShot.step()` returns `false` as soon as it settles, so idle UIs request no frames.
+Reduced motion snaps to the target without a frame.
+
+### Icon contract
+
+| Size | px | Use |
+|---|---|---|
+| `xs` | 12 | inline status, sort arrows, tree chevrons |
+| `sm` | 14 | compact controls, menu items |
+| `md` | 16 | default control icon |
+| `lg` | 20 | toolbar / comfortable density |
+| `xl` | 24 | empty states, browser grid |
+
+`Size.forControl(control_h)` picks the largest size that leaves 8px of vertical room.
+Tones (`fg_primary`, `fg_muted`, `accent`, `on_accent`, `danger`, `success`, `warning`,
+`info`) inherit theme colors and keep ≥ 3:1 contrast. Decorative icons (`ui.icon`) expose no
+accessible name. Icon-only buttons (`ui.iconButton`, `ui.chevron`) **require** a label,
+which becomes the accessible name and tooltip. The DVUI contract test counts unlabeled icon
+buttons and invalid TinyVG data, and must report zero.
+
+### Six-state contract
+
+Every interactive component resolves `default`, `hover`, `active/pressed`,
+`focus-visible` (ring in `t.colors.ring`), `disabled` (50% paint, no focus ring), and
+`loading`/`error`/`empty` through `kit.style.control` and its component spec. Disclosure
+chevrons, sort indicators and tree carets reserve a fixed slot (an icon or a same-size gap),
+so toggling them doesn't shift layout.
+
+### Overlays, focus and keyboard scopes
+
+Overlays (`dialog`, `alert-dialog`, `sheet`, `drawer`, `popover`, `dropdown-menu`,
+`context-menu`, `hover-card`, `tooltip`, `command`) use the `primitives/modal.zig` +
+`primitives/placement.zig` stack: viewport-clamped placement, focus trap/restore, click-outside
+and layered `Esc`. With ZStack enabled, `adapters/zstack/hotkeys.zig` mirrors that stack as
+scopes: `global` → `modal`/`menu` (exclusive: they block global shortcuts) → `table`/`editor`.
+`Mod+K` opens the command palette, and `Esc` pops one layer. Keycaps are formatted
+per platform in Latin-1 (`Cmd+K`, `Ctrl+K`) for `kbd`, menus and the palette.

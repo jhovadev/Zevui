@@ -6,7 +6,7 @@
     {
       "name": "accordion",
       "title": "Accordion",
-      "description": "Accordion (components.layout.accordion)",
+      "description": "Accordion — vertically stacked disclosures. Single (optionally collapsible) or multiple mode.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-disclosure",
@@ -47,7 +47,7 @@
     {
       "name": "alert-dialog",
       "title": "Alert Dialog",
-      "description": "Alert Dialog (components.overlays.alert_dialog)",
+      "description": "Alert Dialog — interrupting confirmation. Outside click never dismisses; Escape = cancel;",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-modal"
@@ -63,7 +63,7 @@
     {
       "name": "alert",
       "title": "Alert",
-      "description": "Alert (components.feedback.alert)",
+      "description": "Alert — inline callout with tone (default/info/success/warning/destructive), icon slot,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style",
@@ -80,7 +80,7 @@
     {
       "name": "aspect-ratio",
       "title": "Aspect Ratio",
-      "description": "Aspect Ratio (components.layout.aspect_ratio)",
+      "description": "Aspect Ratio — computes a content rect of a fixed ratio inside available space.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-geometry"
@@ -96,7 +96,7 @@
     {
       "name": "attachment",
       "title": "Attachment",
-      "description": "Attachment (components.data_display.attachment)",
+      "description": "Attachment — file chip: kind detection, size label, upload progress/error, removal.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-format"
@@ -112,7 +112,7 @@
     {
       "name": "avatar",
       "title": "Avatar",
-      "description": "Avatar (components.data_display.avatar)",
+      "description": "Avatar — image with fallback initials, deterministic color, status dot and group stacking.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-format",
@@ -130,7 +130,7 @@
     {
       "name": "badge",
       "title": "Badge",
-      "description": "Badge (components.data_display.badge)",
+      "description": "Badge — small status label. Variants: default, secondary, destructive, outline + status tones.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style",
@@ -147,7 +147,7 @@
     {
       "name": "breadcrumb",
       "title": "Breadcrumb",
-      "description": "Breadcrumb (components.navigation.breadcrumb)",
+      "description": "Breadcrumb — path trail; collapses middle items into an ellipsis menu when too many.",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -161,7 +161,7 @@
     {
       "name": "bubble",
       "title": "Bubble",
-      "description": "Bubble (components.data_display.bubble)",
+      "description": "Bubble — chat bubble: alignment by side, grouping of consecutive messages, corner shaping.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style",
@@ -178,7 +178,7 @@
     {
       "name": "button-group",
       "title": "Button Group",
-      "description": "Button Group (components.actions.button_group)",
+      "description": "Button Group — joins adjacent buttons; outer corners rounded, inner borders shared.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-geometry"
@@ -194,7 +194,7 @@
     {
       "name": "button",
       "title": "Button",
-      "description": "Button (components.actions.button)",
+      "description": "Button — primary action control. Variants: default, destructive, outline, secondary, ghost, link.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style",
@@ -230,7 +230,7 @@
     {
       "name": "card",
       "title": "Card",
-      "description": "Card (components.layout.card)",
+      "description": "Card — surface with optional header (title/description/action), content and footer.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style",
@@ -248,7 +248,7 @@
     {
       "name": "carousel",
       "title": "Carousel",
-      "description": "Carousel (components.layout.carousel)",
+      "description": "Carousel — paged slides with loop, slides-per-view, drag/swipe threshold and autoplay.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-motion"
@@ -264,7 +264,7 @@
     {
       "name": "chain-of-thought",
       "title": "Chain Of Thought",
-      "description": "Chain Of Thought (components.ai.chain_of_thought)",
+      "description": "Chain of Thought — step-by-step *progress display* of an agent's visible work (searching,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-disclosure"
@@ -280,7 +280,7 @@
     {
       "name": "chart",
       "title": "Chart",
-      "description": "Chart (components.data_display.chart)",
+      "description": "Chart — data model + native geometry for bar, line, area and pie/donut charts.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-geometry"
@@ -296,7 +296,7 @@
     {
       "name": "chat",
       "title": "Chat",
-      "description": "Chat (components.ai.chat)",
+      "description": "Chat — composition of Message + Message Scroller + Prompt Input over a chat store.",
       "type": "registry:ui",
       "registryDependencies": [
         "message",
@@ -328,7 +328,7 @@
     {
       "name": "checkpoint",
       "title": "Checkpoint",
-      "description": "Checkpoint (components.ai.checkpoint)",
+      "description": "Checkpoint — restorable markers in a conversation/agent run; restore truncates via the",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -342,7 +342,7 @@
     {
       "name": "code-block",
       "title": "Code Block",
-      "description": "Code Block (components.data_display.code_block)",
+      "description": "Code Block — line-numbered, lightweight syntax tokenizer (Zig, JSON, shell, generic C-like),",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-ports"
@@ -358,7 +358,7 @@
     {
       "name": "collapsible",
       "title": "Collapsible",
-      "description": "Collapsible (components.layout.collapsible)",
+      "description": "Collapsible — single disclosure with trigger; thin semantic wrapper over Disclosure.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-disclosure"
@@ -374,7 +374,7 @@
     {
       "name": "combobox",
       "title": "Combobox",
-      "description": "Combobox (components.forms.combobox)",
+      "description": "Combobox — searchable select: text query + fuzzy filtering + listbox navigation,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-fuzzy",
@@ -392,7 +392,7 @@
     {
       "name": "command",
       "title": "Command",
-      "description": "Command (components.navigation.command)",
+      "description": "Command — command palette: fuzzy-ranked items across groups, keyboard navigation,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-fuzzy",
@@ -410,7 +410,7 @@
     {
       "name": "confirmation",
       "title": "Confirmation",
-      "description": "Confirmation (components.ai.confirmation)",
+      "description": "Confirmation — human-in-the-loop approval for a tool action: request → approve/deny",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -424,7 +424,7 @@
     {
       "name": "context-menu",
       "title": "Context Menu",
-      "description": "Context Menu (components.overlays.context_menu)",
+      "description": "Context Menu — right-click / Shift+F10 / Menu-key menu at the pointer; clamps into the",
       "type": "registry:ui",
       "registryDependencies": [
         "dropdown-menu",
@@ -441,7 +441,7 @@
     {
       "name": "context",
       "title": "Context",
-      "description": "Context (components.ai.context)",
+      "description": "Context — model context-window usage meter: used/max tokens, breakdown (input, output,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style",
@@ -458,7 +458,7 @@
     {
       "name": "data-table",
       "title": "Data Table",
-      "description": "Data Table (components.data_display.data_table)",
+      "description": "Data Table — headless table engine: multi-column stable sort, global + per-column filter,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-selection",
@@ -476,7 +476,7 @@
     {
       "name": "date-picker",
       "title": "Date Picker",
-      "description": "Date Picker (components.forms.date_picker)",
+      "description": "Date Picker — composition: trigger button / text input + Popover + Calendar. Parses typed",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-calendar",
@@ -494,7 +494,7 @@
     {
       "name": "dialog",
       "title": "Dialog",
-      "description": "Dialog (components.overlays.dialog)",
+      "description": "Dialog — modal window: overlay, centered content with max width, header/body/footer",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-modal",
@@ -512,7 +512,7 @@
     {
       "name": "direction",
       "title": "Direction",
-      "description": "Direction (components.utilities.direction)",
+      "description": "Direction — LTR/RTL context: mirrors horizontal geometry, sides, alignment and arrow keys.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-geometry"
@@ -528,7 +528,7 @@
     {
       "name": "drawer",
       "title": "Drawer",
-      "description": "Drawer (components.overlays.drawer)",
+      "description": "Drawer — bottom (or side) panel with drag handle, snap points, velocity-aware dismiss",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-modal"
@@ -544,7 +544,7 @@
     {
       "name": "dropdown-menu",
       "title": "Dropdown Menu",
-      "description": "Dropdown Menu (components.overlays.dropdown_menu)",
+      "description": "Dropdown Menu — trigger-anchored menu with checkbox/radio items, submenus (stack),",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-menu",
@@ -562,7 +562,7 @@
     {
       "name": "empty",
       "title": "Empty",
-      "description": "Empty (components.data_display.empty)",
+      "description": "Empty — empty-state block: media, title, description, primary/secondary actions; centered layout.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-geometry",
@@ -579,7 +579,7 @@
     {
       "name": "field",
       "title": "Field",
-      "description": "Field (components.forms.field)",
+      "description": "Field — label + control + description + error, with declarative validation rules and",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -593,7 +593,7 @@
     {
       "name": "file-tree",
       "title": "File Tree",
-      "description": "File Tree (components.ai.file_tree)",
+      "description": "File Tree — hierarchical file browser over the Tree primitive: icons by file kind,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-tree",
@@ -629,7 +629,7 @@
     {
       "name": "hover-card",
       "title": "Hover Card",
-      "description": "Hover Card (components.overlays.hover_card)",
+      "description": "Hover Card — rich preview on hover with open/close delays; stays open while the pointer",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-hover-intent",
@@ -646,7 +646,7 @@
     {
       "name": "inline-citation",
       "title": "Inline Citation",
-      "description": "Inline Citation (components.ai.inline_citation)",
+      "description": "Inline Citation — numbered citation pill inside text; hover card with a pager over the",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-hover-intent"
@@ -662,7 +662,7 @@
     {
       "name": "input-group",
       "title": "Input Group",
-      "description": "Input Group (components.forms.input_group)",
+      "description": "Input Group — input with leading/trailing addons (icon, text, button, kbd) sharing one border.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-geometry",
@@ -679,7 +679,7 @@
     {
       "name": "input-otp",
       "title": "Input OTP",
-      "description": "Input OTP (components.forms.input_otp)",
+      "description": "Input OTP — N slots, one char each: charset filtering, auto-advance, backspace-to-previous,",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -707,7 +707,7 @@
     {
       "name": "item",
       "title": "Item",
-      "description": "Item (components.layout.item)",
+      "description": "Item — flexible list row: media | title+description | actions. Variants: default, outline, muted.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style",
@@ -725,7 +725,7 @@
     {
       "name": "kbd",
       "title": "Kbd",
-      "description": "Kbd (components.actions.kbd)",
+      "description": "Kbd — keyboard shortcut display. Parses \"Ctrl+Shift+K\" into keys and renders per platform.",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -739,7 +739,7 @@
     {
       "name": "kit-calendar",
       "title": "Calendar",
-      "description": "Calendar (components.data_display.calendar)",
+      "description": "Calendar — month grid with single/range/multiple selection, min/max, disabled days,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-date"
@@ -755,7 +755,7 @@
     {
       "name": "kit-checkbox",
       "title": "Checkbox",
-      "description": "Checkbox (components.forms.checkbox)",
+      "description": "Checkbox — tri-state (unchecked/checked/indeterminate) with parent/children aggregation.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style",
@@ -772,7 +772,7 @@
     {
       "name": "kit-core-color",
       "title": "Kit Color",
-      "description": "Color (core.color)",
+      "description": "Backend-independent RGBA color. Converted to `dvui.Color` by the adapter layer.",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -786,7 +786,7 @@
     {
       "name": "kit-core-enums",
       "title": "Kit Enums",
-      "description": "Enums (core.enums)",
+      "description": "Zig 0.17 enum reflection helper (std.meta.fields was removed).",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -800,7 +800,7 @@
     {
       "name": "kit-core-geometry",
       "title": "Kit Geometry",
-      "description": "Geometry (core.geometry)",
+      "description": "Pure geometry used by component models (placement, aspect ratio, hit testing).",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -812,9 +812,25 @@
       ]
     },
     {
+      "name": "kit-core-icon",
+      "title": "Kit Icon",
+      "description": "Abstract icon port: semantic icon ids, size/tone contract and accessibility rules.",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-color"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/core/icon.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/core/icon.zig"
+        }
+      ]
+    },
+    {
       "name": "kit-core-motion",
       "title": "Kit Motion",
-      "description": "Motion (core.motion)",
+      "description": "Frame-rate independent tweening. Caller stores `Tween` and feeds elapsed microseconds",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -828,7 +844,7 @@
     {
       "name": "kit-core-ports",
       "title": "Kit Ports",
-      "description": "Ports (core.ports)",
+      "description": "Ports: the only external capabilities component models need. Adapters provide them.",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -842,7 +858,7 @@
     {
       "name": "kit-core-style",
       "title": "Kit Style",
-      "description": "Style (core.style)",
+      "description": "Variant × interaction-state → paint resolution. Shared by every component so hover,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-color",
@@ -858,12 +874,30 @@
       ]
     },
     {
-      "name": "kit-core-tokens",
-      "title": "Kit Tokens",
-      "description": "Tokens (core.tokens)",
+      "name": "kit-core-sx",
+      "title": "Kit Sx",
+      "description": "`Sx` — GPUI/Tailwind-style style description for ZevUI elements.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-color",
+        "kit-core-tokens"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/core/sx.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/core/sx.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-core-tokens",
+      "title": "Kit Tokens",
+      "description": "Semantic design tokens (shadcn/ui naming) + Zevui appearance (theme, accent, density).",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-core-color",
+        "kit-core-icon",
         "kit-core-enums"
       ],
       "files": [
@@ -877,7 +911,7 @@
     {
       "name": "kit-core-zevui-bridge",
       "title": "Kit Zevui Bridge",
-      "description": "Zevui Bridge (core.zevui_bridge)",
+      "description": "Bridge from Zevui's existing Appearance (Graphite/Light/Contrast, Lavanda..Ambar, Compact/Comfortable) to kit Tokens.",
       "type": "registry:ui",
       "registryDependencies": [
         "tokens",
@@ -1030,6 +1064,26 @@
           "path": "framework/src/ui/kit/dvui/data.zig",
           "type": "registry:ui",
           "target": "src/components/kit/dvui/data.zig"
+        }
+      ]
+    },
+    {
+      "name": "kit-dvui-el",
+      "title": "Kit El",
+      "description": "`el` — a GPUI-flavoured declarative element layer on top of DVUI.",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "kit-dvui-ui",
+        "kit-core-sx",
+        "kit-core-tokens",
+        "kit-core-color",
+        "kit-core-icon"
+      ],
+      "files": [
+        {
+          "path": "framework/src/ui/kit/dvui/el.zig",
+          "type": "registry:ui",
+          "target": "src/components/kit/dvui/el.zig"
         }
       ]
     },
@@ -1246,6 +1300,7 @@
       "type": "registry:ui",
       "registryDependencies": [
         "kit-dvui-ui",
+        "kit-dvui-el",
         "kit-dvui-actions",
         "kit-dvui-inputs",
         "kit-dvui-data",
@@ -1276,7 +1331,8 @@
       "registryDependencies": [
         "kit-core-color",
         "kit-core-tokens",
-        "kit-core-style"
+        "kit-core-style",
+        "kit-core-icon"
       ],
       "files": [
         {
@@ -1289,7 +1345,7 @@
     {
       "name": "kit-input",
       "title": "Input",
-      "description": "Input (components.forms.input)",
+      "description": "Input — single-line text field: types (text/password/number/email/search), placeholder,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-text-buffer",
@@ -1307,7 +1363,7 @@
     {
       "name": "kit-primitive-date",
       "title": "Kit Date",
-      "description": "Date (primitives.date)",
+      "description": "Proleptic Gregorian civil dates (Calendar, Date Picker). Pure and allocation-free.",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1321,7 +1377,7 @@
     {
       "name": "kit-primitive-disclosure",
       "title": "Kit Disclosure",
-      "description": "Disclosure (primitives.disclosure)",
+      "description": "Open/closed state with an animated progress value (Collapsible, Accordion item, Reasoning…).",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-motion"
@@ -1337,7 +1393,7 @@
     {
       "name": "kit-primitive-format",
       "title": "Kit Format",
-      "description": "Format (primitives.format)",
+      "description": "Small, allocation-free formatters shared by components.",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1351,7 +1407,7 @@
     {
       "name": "kit-primitive-fuzzy",
       "title": "Kit Fuzzy",
-      "description": "Fuzzy (primitives.fuzzy)",
+      "description": "Subsequence fuzzy matcher (Command, Combobox, Model Selector, Select search).",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1365,7 +1421,7 @@
     {
       "name": "kit-primitive-hover-intent",
       "title": "Kit Hover Intent",
-      "description": "Hover Intent (primitives.hover_intent)",
+      "description": "Delayed open/close for pointer-hover surfaces (Tooltip, Hover Card, Navigation Menu).",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1379,7 +1435,7 @@
     {
       "name": "kit-primitive-list-nav",
       "title": "Kit List Nav",
-      "description": "List Nav (primitives.list_nav)",
+      "description": "Keyboard highlight navigation for lists/menus/radio groups/tabs, skipping disabled items,",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1393,7 +1449,7 @@
     {
       "name": "kit-primitive-menu",
       "title": "Kit Menu",
-      "description": "Menu (primitives.menu)",
+      "description": "Menu model shared by Dropdown Menu, Context Menu, Menubar and Command-like menus:",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-list-nav"
@@ -1409,7 +1465,7 @@
     {
       "name": "kit-primitive-modal",
       "title": "Kit Modal",
-      "description": "Modal (primitives.modal)",
+      "description": "Modal lifecycle + dismiss policy + focus trap (Dialog, Alert Dialog, Sheet, Drawer, Command dialog).",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-disclosure"
@@ -1425,7 +1481,7 @@
     {
       "name": "kit-primitive-placement",
       "title": "Kit Placement",
-      "description": "Placement (primitives.placement)",
+      "description": "Floating-surface placement with flip + shift (Popover, Tooltip, Hover Card, menus, Select).",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-geometry"
@@ -1441,7 +1497,7 @@
     {
       "name": "kit-primitive-scroll",
       "title": "Kit Scroll",
-      "description": "Scroll (primitives.scroll)",
+      "description": "Scroll model: clamping, stick-to-bottom (chat/terminal), virtualized row windows and",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1455,7 +1511,7 @@
     {
       "name": "kit-primitive-selection",
       "title": "Kit Selection",
-      "description": "Selection (primitives.selection)",
+      "description": "Index-based selection with anchor (shift-range) semantics. Allocation is explicit.",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1469,7 +1525,7 @@
     {
       "name": "kit-primitive-text-buffer",
       "title": "Kit Text Buffer",
-      "description": "Text Buffer (primitives.text_buffer)",
+      "description": "Fixed-capacity UTF-8 edit buffer with cursor/selection. No heap; capacity is comptime.",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1483,7 +1539,7 @@
     {
       "name": "kit-primitive-tree",
       "title": "Kit Tree",
-      "description": "Tree (primitives.tree)",
+      "description": "Flat pre-order tree with expansion state (File Tree, Sidebar groups, nested menus).",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1497,7 +1553,7 @@
     {
       "name": "kit-progress",
       "title": "Progress",
-      "description": "Progress (components.feedback.progress)",
+      "description": "Progress — determinate (smoothed) or indeterminate bar; ETA estimate; label formatting.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-motion"
@@ -1513,7 +1569,7 @@
     {
       "name": "kit-render-display-list",
       "title": "Kit Display List",
-      "description": "Display List (render.display_list)",
+      "description": "Display list — backend-neutral draw commands produced by component painters.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-color",
@@ -1532,7 +1588,7 @@
     {
       "name": "kit-render-svg",
       "title": "Kit SVG",
-      "description": "SVG (render.svg)",
+      "description": "SVG backend for the display list (headless showcase, docs images, visual tests).",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-render-display-list",
@@ -1549,7 +1605,7 @@
     {
       "name": "kit-separator",
       "title": "Separator",
-      "description": "Separator (components.layout.separator)",
+      "description": "Separator — 1px divider, horizontal or vertical, decorative or semantic.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-geometry",
@@ -1567,7 +1623,7 @@
     {
       "name": "label",
       "title": "Label",
-      "description": "Label (components.forms.label)",
+      "description": "Label — text bound to a control id; required marker; disabled peer dimming; click focuses target.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-tokens",
@@ -1584,7 +1640,7 @@
     {
       "name": "marker",
       "title": "Marker",
-      "description": "Marker (components.data_display.marker)",
+      "description": "Marker — text highlighting: merges overlapping marked ranges and finds query occurrences,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style"
@@ -1600,7 +1656,7 @@
     {
       "name": "menubar",
       "title": "Menubar",
-      "description": "Menubar (components.navigation.menubar)",
+      "description": "Menubar — horizontal row of menus (File, Edit…). Left/Right move between menus while open;",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-menu"
@@ -1616,7 +1672,7 @@
     {
       "name": "message-scroller",
       "title": "Message Scroller",
-      "description": "Message Scroller (components.data_display.message_scroller)",
+      "description": "Message Scroller — variable-height virtualized message list with stick-to-bottom,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-scroll"
@@ -1632,7 +1688,7 @@
     {
       "name": "message",
       "title": "Message",
-      "description": "Message (components.data_display.message)",
+      "description": "Message — shared between general components and AI Elements. A typed message model with",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1646,7 +1702,7 @@
     {
       "name": "model-selector",
       "title": "Model Selector",
-      "description": "Model Selector (components.ai.model_selector)",
+      "description": "Model Selector — searchable model picker grouped by provider, with capability filters",
       "type": "registry:ui",
       "registryDependencies": [
         "command",
@@ -1663,7 +1719,7 @@
     {
       "name": "native-select",
       "title": "Native Select",
-      "description": "Native Select (components.forms.native_select)",
+      "description": "Native Select — simple, platform-styled select (no search/popover). Optgroups and",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1677,7 +1733,7 @@
     {
       "name": "navigation-menu",
       "title": "Navigation Menu",
-      "description": "Navigation Menu (components.navigation.navigation_menu)",
+      "description": "Navigation Menu — top-level site/app navigation with hover-intent flyout panels,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-hover-intent",
@@ -1694,7 +1750,7 @@
     {
       "name": "pagination",
       "title": "Pagination",
-      "description": "Pagination (components.navigation.pagination)",
+      "description": "Pagination — page state + compact page list with ellipses (\"1 … 4 5 6 … 20\").",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1708,7 +1764,7 @@
     {
       "name": "plan",
       "title": "Plan",
-      "description": "Plan (components.ai.plan)",
+      "description": "Plan — agent plan card: title, description, ordered steps with status, progress,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-disclosure"
@@ -1724,7 +1780,7 @@
     {
       "name": "popover",
       "title": "Popover",
-      "description": "Popover (components.overlays.popover)",
+      "description": "Popover — anchored floating panel with flip/shift placement, arrow position, dismiss on",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-placement",
@@ -1756,7 +1812,7 @@
     {
       "name": "prompt-input",
       "title": "Prompt Input",
-      "description": "Prompt Input (components.ai.prompt_input)",
+      "description": "Prompt Input — chat composer: multiline text, attachments, submit/stop button state,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-text-buffer",
@@ -1773,7 +1829,7 @@
     {
       "name": "questionnaire",
       "title": "Questionnaire",
-      "description": "Questionnaire (components.forms.questionnaire)",
+      "description": "Questionnaire — multi-step form/survey: typed questions (single, multiple, text, rating,",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1787,7 +1843,7 @@
     {
       "name": "queue",
       "title": "Queue",
-      "description": "Queue (components.ai.queue)",
+      "description": "Queue — pending items (queued prompts / todo items) with sections, reorder, remove,",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1801,7 +1857,7 @@
     {
       "name": "radio-group",
       "title": "Radio Group",
-      "description": "Radio Group (components.forms.radio_group)",
+      "description": "Radio Group — single choice; arrow keys move AND select (WAI-ARIA), skipping disabled.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-list-nav",
@@ -1818,7 +1874,7 @@
     {
       "name": "reasoning",
       "title": "Reasoning",
-      "description": "Reasoning (components.ai.reasoning)",
+      "description": "Reasoning — collapsible panel for an app-supplied, user-facing reasoning SUMMARY.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-disclosure"
@@ -1834,7 +1890,7 @@
     {
       "name": "resizable",
       "title": "Resizable",
-      "description": "Resizable (components.layout.resizable)",
+      "description": "Resizable — panel group with draggable handles and min/max constraints (percentages).",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1848,7 +1904,7 @@
     {
       "name": "scroll-area",
       "title": "Scroll Area",
-      "description": "Scroll Area (components.layout.scroll_area)",
+      "description": "Scroll Area — custom-styled scrollbars over the Scroll model, both axes, with thumb dragging.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-scroll"
@@ -1864,7 +1920,7 @@
     {
       "name": "select",
       "title": "Select",
-      "description": "Select (components.forms.select)",
+      "description": "Select — popover listbox with groups, typeahead, optional search, placement and",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-list-nav",
@@ -1896,7 +1952,7 @@
     {
       "name": "sheet",
       "title": "Sheet",
-      "description": "Sheet (components.overlays.sheet)",
+      "description": "Sheet — side panel (top/right/bottom/left) extending Dialog: slide animation, size.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-modal",
@@ -1913,7 +1969,7 @@
     {
       "name": "sidebar",
       "title": "Sidebar",
-      "description": "Sidebar (components.navigation.sidebar)",
+      "description": "Sidebar — app shell navigation: expanded / icon-collapsed / offcanvas, keyboard toggle",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-motion"
@@ -1929,7 +1985,7 @@
     {
       "name": "skeleton",
       "title": "Skeleton",
-      "description": "Skeleton (components.feedback.skeleton)",
+      "description": "Skeleton — loading placeholders with a shimmer phase and text-line width variation.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-tokens",
@@ -1946,7 +2002,7 @@
     {
       "name": "slider",
       "title": "Slider",
-      "description": "Slider (components.forms.slider)",
+      "description": "Slider — single or range (two thumbs) with step snapping, min distance, keyboard",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -1960,7 +2016,7 @@
     {
       "name": "sources",
       "title": "Sources",
-      "description": "Sources (components.ai.sources)",
+      "description": "Sources — collapsible \"Used N sources\" list with favicon-host labels and dedupe.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-disclosure",
@@ -1977,7 +2033,7 @@
     {
       "name": "spinner",
       "title": "Spinner",
-      "description": "Spinner (components.feedback.spinner)",
+      "description": "Spinner — rotating arc (and dots variant) driven by time; sizes follow icon tokens.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-tokens"
@@ -1993,7 +2049,7 @@
     {
       "name": "stack-trace",
       "title": "Stack Trace",
-      "description": "Stack Trace (components.ai.stack_trace)",
+      "description": "Stack Trace — parses Zig, Python, JavaScript/Node and JVM traces into frames",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -2007,7 +2063,7 @@
     {
       "name": "subagent",
       "title": "Subagent",
-      "description": "Subagent (components.ai.subagent)",
+      "description": "Subagent — card for a delegated child agent: task, status, elapsed time, tool-call",
       "type": "registry:ui",
       "registryDependencies": [
         "tool",
@@ -2025,7 +2081,7 @@
     {
       "name": "suggestion",
       "title": "Suggestion",
-      "description": "Suggestion (components.ai.suggestion)",
+      "description": "Suggestion — row of prompt chips; clicking fills/sends; horizontal overflow scrolls;",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-list-nav",
@@ -2042,7 +2098,7 @@
     {
       "name": "switch",
       "title": "Switch",
-      "description": "Switch (components.forms.switch)",
+      "description": "Switch — on/off with animated thumb; geometry for track/thumb.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-motion",
@@ -2060,7 +2116,7 @@
     {
       "name": "table",
       "title": "Table",
-      "description": "Table (components.data_display.table)",
+      "description": "Table — column sizing (fixed/auto/flex with min/max), alignment, striping and virtual rows.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-scroll"
@@ -2076,7 +2132,7 @@
     {
       "name": "tabs",
       "title": "Tabs",
-      "description": "Tabs (components.navigation.tabs)",
+      "description": "Tabs — tab list with automatic or manual activation, disabled tabs, orientation and",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-list-nav",
@@ -2093,7 +2149,7 @@
     {
       "name": "task",
       "title": "Task",
-      "description": "Task (components.ai.task)",
+      "description": "Task — collapsible task with sub-items (each may reference files), status and progress.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-disclosure"
@@ -2109,7 +2165,7 @@
     {
       "name": "terminal",
       "title": "Terminal",
-      "description": "Terminal (components.ai.terminal)",
+      "description": "Terminal — read-only output viewer (no command execution): ring buffer of lines,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-scroll"
@@ -2125,7 +2181,7 @@
     {
       "name": "test-results",
       "title": "Test Results",
-      "description": "Test Results (components.ai.test_results)",
+      "description": "Test Results — suites/tests summary: counts by status, pass rate, duration, filter,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-format"
@@ -2141,7 +2197,7 @@
     {
       "name": "textarea",
       "title": "Textarea",
-      "description": "Textarea (components.forms.textarea)",
+      "description": "Textarea — multiline editing with line/column, vertical navigation, auto-resize rows",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-text-buffer"
@@ -2157,7 +2213,7 @@
     {
       "name": "toast",
       "title": "Toast",
-      "description": "Toast (components.feedback.toast)",
+      "description": "Toast — notification queue (Sonner-like): types, durations, pause on hover / window blur,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style"
@@ -2173,7 +2229,7 @@
     {
       "name": "toggle-group",
       "title": "Toggle Group",
-      "description": "Toggle Group (components.actions.toggle_group)",
+      "description": "Toggle Group — set of toggles with single or multiple selection and roving focus.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-list-nav"
@@ -2189,7 +2245,7 @@
     {
       "name": "toggle",
       "title": "Toggle",
-      "description": "Toggle (components.actions.toggle)",
+      "description": "Toggle — two-state pressed button (e.g. Bold). Variants: default (ghost), outline.",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style",
@@ -2220,7 +2276,7 @@
     {
       "name": "tool",
       "title": "Tool",
-      "description": "Tool (components.ai.tool)",
+      "description": "Tool — presentation of one tool invocation: lifecycle state, status badge, typed",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-style",
@@ -2238,7 +2294,7 @@
     {
       "name": "tooltip",
       "title": "Tooltip",
-      "description": "Tooltip (components.overlays.tooltip)",
+      "description": "Tooltip — short label on hover (delay) or focus (instant), skip-delay between siblings,",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-primitive-hover-intent",
@@ -2256,7 +2312,7 @@
     {
       "name": "trace",
       "title": "Trace",
-      "description": "Trace (components.data_display.trace)",
+      "description": "Trace — span waterfall (OpenTelemetry-like): bounds, bar geometry, depth, collapse, slowest span.",
       "type": "registry:ui",
       "registryDependencies": [],
       "files": [
@@ -2270,7 +2326,7 @@
     {
       "name": "typography",
       "title": "Typography",
-      "description": "Typography (components.data_display.typography)",
+      "description": "Typography — semantic text variants and a greedy word-wrapper parameterized by a measure fn",
       "type": "registry:ui",
       "registryDependencies": [
         "kit-core-tokens",

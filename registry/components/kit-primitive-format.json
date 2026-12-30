@@ -3,7 +3,7 @@
   "id": "kit-primitive-format",
   "name": "Kit Format",
   "category": "Kit Primitives",
-  "description": "Format (primitives.format)",
+  "description": "Small, allocation-free formatters shared by components.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

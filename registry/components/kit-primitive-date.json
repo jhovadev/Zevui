@@ -3,7 +3,7 @@
   "id": "kit-primitive-date",
   "name": "Kit Date",
   "category": "Kit Primitives",
-  "description": "Date (primitives.date)",
+  "description": "Proleptic Gregorian civil dates (Calendar, Date Picker). Pure and allocation-free.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

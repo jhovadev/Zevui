@@ -3,7 +3,7 @@
   "id": "kbd",
   "name": "Kbd",
   "category": "Actions",
-  "description": "Kbd (components.actions.kbd)",
+  "description": "Kbd — keyboard shortcut display. Parses \"Ctrl+Shift+K\" into keys and renders per platform.",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",

@@ -3,7 +3,7 @@
   "id": "kit-primitive-list-nav",
   "name": "Kit List Nav",
   "category": "Kit Primitives",
-  "description": "List Nav (primitives.list_nav)",
+  "description": "Keyboard highlight navigation for lists/menus/radio groups/tabs, skipping disabled items,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig (no DVUI)",

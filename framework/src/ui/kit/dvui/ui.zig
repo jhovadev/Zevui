@@ -251,3 +251,56 @@ pub fn toneColor(t: *const Tokens, k: style.Tone) Color {
 pub fn fmt(buf: []u8, comptime f: []const u8, args: anytype) []const u8 {
     return std.fmt.bufPrint(buf, f, args) catch buf[0..0];
 }
+
+// --- Icons -----------------------------------------------------------------------------
+// Vector bytes come from `t.icons` (the icon port injected at the composition root);
+// without a provider every icon degrades to its Latin-1 fallback text.
+const icon_port = @import("../core/icon.zig");
+pub const IconId = icon_port.IconId;
+pub const IconSize = icon_port.Size;
+pub const IconTone = icon_port.Tone;
+
+fn iconColor(t: *const Tokens, c: Color) dvui.ColorOrGradient {
+    return dc(t, c);
+}
+
+/// Decorative icon (hidden from the accessible tree; pair it with visible text).
+pub fn icon(src: Src, t: *const Tokens, id: usize, which: IconId, size: IconSize, c: Color, in_row: bool) void {
+    if (t.icons.bytes(which)) |bytes| {
+        var o = opts(t, id, .{ .min_w = size.px(), .min_h = size.px(), .in_row = in_row });
+        o.label = null;
+        dvui.icon(src, which.name(), bytes, .{ .stroke_color = iconColor(t, c), .fill_color = iconColor(t, c) }, o);
+    } else text(src, t, id, which.fallback(), c, .body, in_row);
+}
+
+/// Icon-only button. `label` is the accessible name (and tooltip text); it must not be empty.
+pub fn iconButton(src: Src, t: *const Tokens, id: usize, which: IconId, label: []const u8, c: Color, in_row: bool) bool {
+    std.debug.assert(std.mem.trim(u8, label, " ").len > 0);
+    if (t.icons.bytes(which)) |bytes| {
+        var o = opts(t, id, .{ .radius = t.radius.sm, .pad = Pad.all(4), .in_row = in_row });
+        o.label = .{ .text = label };
+        return dvui.buttonIcon(src, label, bytes, .{}, .{ .stroke_color = iconColor(t, c), .fill_color = iconColor(t, c) }, o);
+    }
+    return ghost(src, t, id, which.fallback(), c, in_row);
+}
+
+/// Disclosure chevron used by accordion, collapsible, tree rows and AI panels.
+pub fn chevron(src: Src, t: *const Tokens, id: usize, open: bool, label: []const u8) bool {
+    return iconButton(src, t, id, if (open) .chevron_down else .chevron_right, label, t.colors.muted_foreground, true);
+}
+
+/// Icon button for dynamic TinyVG bytes (icon browsers, pickers). `label` is required.
+pub fn iconButtonBytes(src: Src, t: *const Tokens, id: usize, name: []const u8, bytes: []const u8, label: []const u8, c: Color, size: IconSize) bool {
+    std.debug.assert(std.mem.trim(u8, label, " ").len > 0);
+    var o = opts(t, id, .{ .radius = t.radius.sm, .pad = Pad.all(6), .min_w = size.px(), .min_h = size.px() });
+    o.label = .{ .text = label };
+    return dvui.buttonIcon(src, name, bytes, .{}, .{ .stroke_color = iconColor(t, c), .fill_color = iconColor(t, c) }, o);
+}
+
+/// Pointer position relative to `b` when hovering it (chart tooltips, hit-testing).
+pub fn localMouse(b: *Box) ?struct { x: f32, y: f32 } {
+    const r = rectOf(b);
+    const m = dvui.currentWindow().mouse_pt;
+    if (!r.intersect(dvui.clipGet()).contains(m)) return null;
+    return .{ .x = m.x - r.x, .y = m.y - r.y };
+}

@@ -3,7 +3,7 @@
   "id": "input-otp",
   "name": "Input OTP",
   "category": "Forms",
-  "description": "Input OTP (components.forms.input_otp)",
+  "description": "Input OTP — N slots, one char each: charset filtering, auto-advance, backspace-to-previous,",
   "status": "experimental",
   "zig": "0.17.1",
   "renderer": "Pure Zig model (headless); DVUI adapter where kit-dvui-* provides one",
